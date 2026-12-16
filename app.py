@@ -39,6 +39,7 @@ pages = {
         st.Page("pages/4_attendance.py", title="Attendance", icon=":material/event_available:"),
         st.Page("pages/5_exam_results.py", title="Exam results", icon=":material/school:"),
         st.Page("pages/6_admissions.py", title="Admissions and enquiries", icon=":material/campaign:"),
+        st.Page("pages/10_ai_report.py", title="AI report", icon=":material/auto_awesome:"),
     ],
     "For the office": [
         st.Page("pages/7_data_entry.py", title="Data entry", icon=":material/edit_note:"),

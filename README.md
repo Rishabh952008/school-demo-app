@@ -62,6 +62,12 @@ database or sheet instead, set `backend = "postgres"` (Supabase) or `backend = "
 `.streamlit/secrets.toml`. Step-by-step instructions, including the Google Cloud keys, are in
 [SETUP_DATA_SOURCES.md](SETUP_DATA_SOURCES.md).
 
+## AI report
+
+The "AI report" page asks Claude (Anthropic) to write a one-page management report from the
+app's numbers. Add `ANTHROPIC_API_KEY` to your secrets to switch it on; see "AI report" in
+[SETUP_DATA_SOURCES.md](SETUP_DATA_SOURCES.md). Without the key the page explains how to set it up.
+
 ## Regenerate the data
 
 ```bash
@@ -76,9 +82,10 @@ list) to change the story. The CSVs are committed so the hosted app starts fast.
 
 ```
 app.py                    entry point: page config, sidebar (institution + As-of date), st.navigation
-pages/1_owner_dashboard.py … pages/8_about.py   one file per page
+pages/1_owner_dashboard.py … pages/10_ai_report.py   one file per page
 utils/data.py             cached loaders and every shared calculation (dues, attendance, …)
 utils/backend.py          where data lives: CSV, Supabase (Postgres) or Google Sheets
+utils/report.py           AI report: key numbers for Claude and the report format
 utils/ui.py               brand header, metric rows, ₹ and date formatting, chart style, footer
 scripts/generate_data.py  creates data/*.csv
 scripts/load_to_database.py, load_to_sheets.py   copy the data into Supabase or a Google Sheet

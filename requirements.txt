@@ -7,3 +7,4 @@ SQLAlchemy==2.1.10
 psycopg[binary]==3.3.10
 gspread==6.2.1
 google-auth==2.63.7
+anthropic==2.21.0

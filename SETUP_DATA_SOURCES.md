@@ -152,3 +152,26 @@ Requests are saved to a `health_check_requests` table, kept apart from school da
 
 With none of these, the page still works: it opens WhatsApp to +91 90279 61898 with the answers filled in.
 The table is created automatically on the first request. See new requests in Supabase → Table Editor.
+
+## AI report (the "AI report" page)
+
+The AI report page sends this institution's key numbers (totals, percentages, class and batch
+names; no student or parent names or phone numbers) to Claude, Anthropic's AI, which writes a
+one-page report in a fixed format: Summary, Fees and dues, Attendance, Exam results, Admissions
+and enquiries, Top 5 actions this week, Watch list. It can write in English or Telugu.
+
+1. Go to console.anthropic.com > API keys > Create key. Copy it.
+2. Put it in `.streamlit/secrets.toml` on your laptop, near the top, above any `[section]`:
+   `ANTHROPIC_API_KEY = "sk-ant-..."`
+   On Streamlit Cloud: app menu > Settings > Secrets, add the same line at the top, Save.
+3. Restart the app. Open "AI report" and tap "Write the report".
+
+Never paste the key into chat, code or GitHub. `secrets.toml` is already in `.gitignore`.
+
+Cost: the app uses Claude Opus 5.5 (US$4 per million input tokens, US$20 per million output
+tokens). One report uses about 3,000 input and 2,000 to 5,000 output tokens, so roughly
+US$0.05 to 0.12 (about ₹4 to ₹10). The page shows the exact tokens after each report. A report
+is kept for the session, so switching pages does not pay for it again.
+
+If Claude declines a request for safety reasons, the app automatically retries on another
+Claude model (server-side fallback).

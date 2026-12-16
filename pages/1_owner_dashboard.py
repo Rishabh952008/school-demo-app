@@ -83,4 +83,5 @@ if len(low):
 else:
     st.markdown("All above 85%. 👍")
 
+st.page_link("pages/10_ai_report.py", label="Get this month as a one-page AI report", icon=":material/auto_awesome:")
 ui.footer()

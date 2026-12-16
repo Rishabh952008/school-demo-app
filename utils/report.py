@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 
 import pandas as pd
 import streamlit as st
@@ -217,5 +218,159 @@ LANGS = {
 
 
 def messages(f: dict, lang: str) -> list[dict]:
+    return [{"role": "user", "content": (
+        f"<facts>\n{json.dumps(f, ensure_ascii=False, indent=1)}\n</facts>\n\n{LANGS[lang]}")}]
+
+
+# ---------------------------------------------------------------------------
+# Calling Claude (shared by the AI report and the Health Check report)
+# ---------------------------------------------------------------------------
+
+def small_headings(md: str) -> str:
+    """Phone-sized headings on screen (# becomes ###, ## becomes ####). Downloads keep the original."""
+    return re.sub(r"^(#{1,2}) ", lambda m: "#" * (len(m.group(1)) + 2) + " ", md, flags=re.M)
+
+
+def _chain(first, rest):
+    if first:
+        yield first
+    yield from rest
+
+
+def write(system: str, msgs: list[dict], key: str, usage_key: str) -> str | None:
+    """Stream Claude's report into the page. Returns the full text, or None after showing an error."""
+    import anthropic
+
+    client = anthropic.Anthropic(api_key=key, max_retries=2, timeout=180)
+    try:
+        with st.container(border=True):
+            with client.beta.messages.stream(
+                model=MODEL,
+                max_tokens=16000,
+                thinking={"type": "adaptive"},
+                output_config={"effort": "medium"},
+                betas=["server-side-fallback-2026-07-01"],
+                fallbacks="default",  # if Claude declines, the API retries on another Claude model
+                system=system,
+                messages=msgs,
+            ) as stream:
+                with st.spinner("Claude is reading the numbers…"):
+                    first = next(iter(stream.text_stream), "")
+                text = st.write_stream(_chain(first, stream.text_stream))
+                msg = stream.get_final_message()
+    except anthropic.AuthenticationError:
+        st.error("The Anthropic API key was not accepted. Check `ANTHROPIC_API_KEY` in the secrets.")
+        return None
+    except anthropic.PermissionDeniedError:
+        st.error("This API key is not allowed to use this model. Check the key's workspace in the Anthropic Console.")
+        return None
+    except anthropic.RateLimitError:
+        st.error("Too many requests just now. Wait a minute and try again.")
+        return None
+    except anthropic.BadRequestError as e:
+        st.error("Your Anthropic credit balance is too low. Add credits in the Anthropic Console."
+                 if "credit" in str(e).lower() else f"The request was refused: {e.message}")
+        return None
+    except anthropic.APIStatusError as e:
+        st.error(f"Claude is busy or unavailable right now (error {e.status_code}). Try again in a minute.")
+        return None
+    except anthropic.APIConnectionError:
+        st.error("Could not reach Claude. Check the internet connection and try again.")
+        return None
+
+    if msg.stop_reason == "refusal":
+        st.warning("Claude declined to write this report. Try again.")
+        return None
+    if msg.stop_reason == "max_tokens":
+        st.caption("The report was cut short.")
+    st.session_state[usage_key] = (msg.usage.input_tokens, msg.usage.output_tokens)
+    return text if isinstance(text, str) else "".join(text)
+
+
+def usage_caption(usage_key: str) -> None:
+    if (u := st.session_state.get(usage_key)):
+        cost = (u[0] * 4 + u[1] * 20) / 1e6
+        st.caption(f"Last report used {u[0]:,} input and {u[1]:,} output tokens (about ${cost:.2f}).")
+
+
+def to_html(md: str, title: str) -> str:
+    """A branded, printable HTML page (open it and use Print > Save as PDF)."""
+    import html as _h
+
+    import markdown
+
+    body = markdown.markdown(md, extensions=["sane_lists"])
+    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>{_h.escape(title)}</title>
+<style>
+body{{font-family:"Noto Sans","Noto Sans Telugu","Segoe UI",Arial,sans-serif;color:#1f2937;max-width:760px;
+  margin:0 auto;padding:28px 22px;line-height:1.55;font-size:15px}}
+.brand{{display:flex;align-items:baseline;gap:10px;border-bottom:3px solid {ui.ACCENT};padding-bottom:8px;margin-bottom:18px}}
+.brand b{{font-size:20px;color:{ui.NAVY}}} .brand b span{{color:{ui.ACCENT}}} .brand i{{color:#64748b;font-style:normal}}
+h1{{color:{ui.NAVY};font-size:24px;line-height:1.25;margin:.2em 0}}
+h2{{color:{ui.NAVY};font-size:17px;margin:1.4em 0 .4em;padding-bottom:4px;border-bottom:1px solid #e2e8f0}}
+strong{{color:{ui.NAVY}}} li{{margin:.25em 0}}
+.foot{{margin-top:28px;padding-top:10px;border-top:1px solid #e2e8f0;color:#64748b;font-size:12.5px}}
+@media print{{body{{padding:0}} h2{{break-after:avoid}}}}
+</style></head><body>
+<div class="brand"><b>Rishabh<span>.</span>Data</b><i>Registers to results.</i></div>
+{body}
+<div class="foot">Rishabh.Data, Warangal · WhatsApp +91 90279 61898</div>
+</body></html>"""
+
+
+# ---------------------------------------------------------------------------
+# Data Health Check report (for a school or coaching centre that is not using the app yet)
+# ---------------------------------------------------------------------------
+
+HEALTH_SYSTEM = """You are writing a Data Health Check report that Rishabh.Data, a small data consultancy in Warangal,
+hands to the owner or principal of an Indian school or coaching centre after looking at their records.
+The reader is busy and not technical, and reads on a phone or a printout. The report should leave them
+feeling that their records were looked at carefully, that the problems are clear and fixable, and that
+Rishabh.Data knows what to do next. It must never make them feel embarrassed or blamed.
+
+You get a JSON block of facts: details about the institution, answers to a short questionnaire, notes from
+the visit, a score worked out by fixed rules, and a list of findings from checking their own files.
+Use only those facts. Never invent a number, a rupee amount, a time saving, a cause, or a problem that is not
+in the facts. Quote counts as "22 of 307 students (7%)". Write dates like 16 Dec 2026. Do not change the
+scores. If no files were checked, say the score is based on the questionnaire only and that a file check
+gives the full picture.
+
+Write in Markdown, in exactly this structure and order, with these headings:
+
+# Data Health Check: {institution}
+_{report date} · {type}, {area} · prepared by Rishabh.Data_
+
+## Your score
+First line: **{overall score} / 100: {grade}**, then one plain sentence on what that means.
+Then one bullet per area score given (Complete, Correct, No duplicates, Consistent, Ways of working) with
+its score and a few words on why.
+
+## What we found
+4 to 6 bullets, most important first. Each with the count, which file and column, and one short example
+where an example is given. Start with one bullet on something that is already good.
+
+## What this means day to day
+3 bullets on practical effects of the findings for this institution, for example fee reminders that cannot
+reach parents, totals that do not match, or time lost searching registers. Qualitative only, no made-up figures.
+
+## Fix first
+A numbered list of exactly five fixes, most valuable first. Each one: what to do, who in the office
+should do it, and how long it takes: Quick (one day), One week, or One month.
+
+## How Rishabh.Data can help
+Three short bullets, tied to what was found: a one-time clean-up of the existing registers, one simple
+phone dashboard for fees, attendance and results, and WhatsApp fee reminders that reach the right parent.
+No prices, no promises of exact results.
+
+## Next step
+One line inviting them to a 30-minute follow-up on WhatsApp +91 90279 61898.
+
+Style: plain everyday English (or the language asked for), short sentences, warm and professional, no
+jargon such as data quality, KPI, schema or dataset (say "records", "registers", "files"), no emojis, no
+tables, no sign-off. Stay under 500 words."""
+
+
+def health_messages(f: dict, lang: str) -> list[dict]:
     return [{"role": "user", "content": (
         f"<facts>\n{json.dumps(f, ensure_ascii=False, indent=1)}\n</facts>\n\n{LANGS[lang]}")}]

@@ -96,13 +96,14 @@ def fdate_short(d) -> str:
     return f"{d.day} {d:%b}"
 
 
-def header(title: str, question: str) -> None:
+def header(title: str, question: str, chip: str | None = None) -> None:
     st.markdown(CSS, unsafe_allow_html=True)
     i = data.info()
+    chip = chip or f"{i['name']}, {i['place']} · as of {fdate(data.as_of())}"
     st.markdown(
         f"""<div class="rd-brand"><span class="logo">Rishabh<span>.</span>Data</span>
         <span class="tag">Registers to results.</span>
-        <span class="inst">{i['name']}, {i['place']} · as of {fdate(data.as_of())}</span></div>
+        <span class="inst">{chip}</span></div>
         <h1 class="rd-title">{title}</h1><div class="rd-q">{question}</div>""",
         unsafe_allow_html=True,
     )

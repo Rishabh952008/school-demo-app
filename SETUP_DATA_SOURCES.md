@@ -175,3 +175,20 @@ is kept for the session, so switching pages does not pay for it again.
 
 If Claude declines a request for safety reasons, the app automatically retries on another
 Claude model (server-side fallback).
+
+## Health Check report (the "Health Check report" page)
+
+Use this during or after a free Health Check visit.
+
+1. Fill in the institution's name, how they keep records, and what you noticed.
+2. Upload their Excel or CSV files (student list, fee receipts, attendance; any columns). The app reads
+   column names like Mobile, Adm No, Date, Amount, Class and checks for blanks, invalid mobile numbers,
+   bad dates, duplicate students or receipts, and the same value spelt differently.
+   Files are only read in memory and are not saved. With no files, switch on the sample messy files for a demo.
+3. The score out of 100 is worked out by fixed rules (75% file checks, 25% ways of working).
+4. Tap "Write the Health Check report". Claude writes it in a fixed format (Your score, What we found,
+   What this means day to day, Fix first, How Rishabh.Data can help, Next step). Only counts, column
+   names and short examples go to Claude, never phone numbers.
+5. Download the .html file, open it, and Print > Save as PDF to send it on WhatsApp.
+
+It needs the same `ANTHROPIC_API_KEY` as the AI report.

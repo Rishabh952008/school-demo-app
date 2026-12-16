@@ -153,10 +153,12 @@ Requests are saved to a `health_check_requests` table, kept apart from school da
 With none of these, the page still works: it opens WhatsApp to +91 90279 61898 with the answers filled in.
 The table is created automatically on the first request. See new requests in Supabase → Table Editor.
 
-Each row has the contact details, the overall `score`, `area_scores` (Records and systems, Fees and
-collections, Students and results, Admissions and growth), `pain_points` (the weak areas) and `answers`
+Each row has the contact details, the overall `score`, `area_scores` (Fee collection, Admissions and
+growth, Student results, Parent connect, Records and systems), `pain_points` (the weak areas),
+`key_metrics` (the 5 numbers suggested to them) and `answers`
 (every answer, as JSON). To change the questions, edit `utils/checkup.py`: each question has its options,
 when it shows (coaching, school or both), its points and the tip shown when the answer scores low.
+`DETAIL` holds what each weak answer means for the business, and `METRICS` the numbers to track.
 New questions get their own column automatically.
 
 ## AI report (the "AI report" page)

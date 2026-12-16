@@ -28,7 +28,7 @@ def go(step: int) -> None:
 if S["cu_step"] == -1:
     st.markdown(
         "Answer a few quick questions about how you run fees, attendance, results and admissions. "
-        "You get an **instant score out of 100**, the **3 things to fix first**, and a free 30-minute "
+        "You get an **instant score**, **where you are lagging and how to improve**, the **5 numbers you should track**, and a free 30-minute "
         "visit if you want one.")
     st.markdown("<ul class='rd-list'><li>About 30 questions, mostly one tap</li>"
                 "<li>Different questions for coaching and for schools</li>"
@@ -44,19 +44,40 @@ step = S["cu_step"]
 # --- Result ---------------------------------------------------------------------------
 if step >= len(cu.STEPS):
     r = cu.result(A)
+    lag = cu.lagging(A)
+    kms = cu.key_metrics(A)
     name = A.get("name", "your institution")
     st.markdown(f"#### Your result, {name}")
-    ui.metrics([("Overall score", f"{r['overall']} / 100", cu.grade(r["overall"]), "off")])
-    for area, v in r["areas"].items():
-        st.progress(v / 100, text=f"{area}: **{v} / 100**")
-    if r["gaps"]:
-        ui.subhead("Fix these first")
-        st.markdown("<ol class='rd-list'>" + "".join(f"<li><b>{g[2]}:</b> {g[3]}</li>" for g in r["gaps"][:3])
-                    + "</ol>", unsafe_allow_html=True)
-        if len(r["gaps"]) > 3:
-            st.caption(f"We found {len(r['gaps']) - 3} more things to improve. We'll go through them in the free visit.")
+    ui.metrics([("Overall score", f"{r['overall']} / 100", cu.grade(r["overall"]), "off")]
+               + [(area, f"{v} / 100", cu.grade(v), "off") for area, v in r["areas"].items()])
+
+    # Where you are lagging, and how to improve
+    weak_areas = sorted([k for k in r["areas"] if lag.get(k)], key=lambda k: r["areas"][k])
+    if weak_areas:
+        ui.subhead("Where you are lagging, and how to improve")
+        for area in weak_areas:
+            with st.expander(f"**{area}** · {r['areas'][area]} / 100", expanded=area == weak_areas[0]):
+                st.caption(cu.AREA_GROWTH[area])
+                for g in lag[area][:3]:
+                    st.markdown(f"**{g['gap']}**  \n{g['why']}  \n:material/arrow_forward: *How to improve:* {g['fix']}")
     else:
         st.success("Your systems look healthy. A visit can still find quick wins in the data itself.")
+
+    # The numbers to track
+    ui.subhead(f"{len(kms)} numbers to start tracking")
+    st.caption("Institutions that grow steadily watch a few numbers every week. These are the ones that matter "
+               "most for you. Rishabh.Data sets them up from your own registers and Excel, on your phone.")
+    for k, m in enumerate(kms, 1):
+        with st.container(border=True):
+            st.markdown(f"**{k}. {m['name']}**  \n{m['what']}")
+            if m["because"]:
+                st.markdown(f":orange[Why for you: {m['because'][0].lower()}.]")
+            st.markdown(f":material/flag: Aim for: {m['aim']}  \n:material/build: How we help: {m['help']}")
+
+    good = cu.strengths(A)
+    if good:
+        with st.expander(f"What you already do well ({len(good)})"):
+            st.markdown("\n".join(f"- {x}" for x in good))
 
     if not S.get("cu_saved"):
         row = dict(
@@ -65,6 +86,7 @@ if step >= len(cu.STEPS):
             contact_name=A.get("person", ""), role=A.get("role", ""), phone=A.get("phone", ""),
             area=A.get("city", ""), students=A.get("students", ""), records_today=A.get("records", ""),
             pain_points=", ".join(dict.fromkeys(g[2] for g in r["gaps"])), best_time=A.get("slot", ""),
+            key_metrics=", ".join(m["name"] for m in kms),
             status="New", score=r["overall"],
             area_scores=json.dumps(r["areas"]), answers=json.dumps(A, ensure_ascii=False),
         )
@@ -80,6 +102,7 @@ if step >= len(cu.STEPS):
            f"{A.get('name')} ({A.get('type_other') or A.get('type')}), {A.get('city') or ''}\n"
            f"{A.get('person')}, {A.get('role')} · {A.get('phone')}\n"
            f"Score: {r['overall']}/100 · " + ", ".join(f"{k} {v}" for k, v in r["areas"].items()) + "\n"
+           "Numbers to track: " + ", ".join(m["name"] for m in kms) + "\n"
            f"Best time for a visit: {A.get('slot')}\n\n" + "\n".join("• " + x for x in cu.summary_lines(A)[2:]))
     if S.get("cu_saved") == "ok":
         st.success(f"Thank you, {A.get('person')}! Rishabh will call you on {A.get('phone')} within a day "

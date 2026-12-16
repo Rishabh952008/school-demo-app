@@ -86,7 +86,8 @@ pages/1_owner_dashboard.py … pages/11_health_report.py   one file per page
 utils/data.py             cached loaders and every shared calculation (dues, attendance, …)
 utils/backend.py          where data lives: CSV, Supabase (Postgres) or Google Sheets
 utils/report.py           AI reports: key numbers for Claude, report formats, the Claude call
-utils/healthcheck.py      Health Check: checks uploaded Excel/CSV files and scores them
+utils/checkup.py          Free health check-up: questions, branching and the instant score
+utils/healthcheck.py      Health Check report: checks uploaded Excel/CSV files and scores them
 utils/ui.py               brand header, metric rows, ₹ and date formatting, chart style, footer
 scripts/generate_data.py  creates data/*.csv
 scripts/load_to_database.py, load_to_sheets.py   copy the data into Supabase or a Google Sheet

@@ -181,8 +181,23 @@ def save_lead(row: dict) -> None:
             ws = sh.add_worksheet(title=LEADS_TABLE, rows=1, cols=len(row))
             ws.append_row(list(row.keys()), value_input_option="RAW")
         header = ws.row_values(1)
+        missing = [k for k in row if k not in header]
+        if missing:  # new questions added since the tab was made: add their columns
+            if ws.col_count < len(header) + len(missing):
+                ws.add_cols(len(header) + len(missing) - ws.col_count)
+            ws.update([header + missing], "A1", value_input_option="RAW")
+            header = header + missing
         ws.append_row([_cell(row.get(h, "")) for h in header], value_input_option="RAW")
         return
+    import sqlalchemy as sa
+
     conn = st.connection(target, type="sql")
     with conn.engine.begin() as cx:
-        pd.DataFrame([row]).to_sql(LEADS_TABLE, cx, if_exists="append", index=False)
+        insp = sa.inspect(cx)
+        if insp.has_table(LEADS_TABLE):  # add columns for any new questions, as text
+            have = {c["name"] for c in insp.get_columns(LEADS_TABLE)}
+            for k in row:
+                if k not in have:
+                    cx.execute(sa.text(f'ALTER TABLE {LEADS_TABLE} ADD COLUMN "{k}" TEXT'))
+        pd.DataFrame([{k: (str(v) if v is not None else None) for k, v in row.items()}]).to_sql(
+            LEADS_TABLE, cx, if_exists="append", index=False)

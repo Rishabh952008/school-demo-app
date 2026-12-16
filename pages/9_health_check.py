@@ -1,81 +1,155 @@
+"""Free health check-up: a step-by-step questionnaire with an instant score, then a free visit booking."""
 import datetime as dt
+import json
 import re
 from urllib.parse import quote
 
 import streamlit as st
 
 from utils import backend, ui
+from utils import checkup as cu
 
 WHATSAPP = "919027961898"
+S = st.session_state
+S.setdefault("cu_step", -1)
+S.setdefault("cu_answers", {})
+A: dict = S["cu_answers"]
 
-ui.header("Book a free Data Health Check", "30 minutes, free. I look at your registers and show what to fix first.")
+ui.header("Free health check-up", "Want a free health check-up now for your coaching or school?",
+          chip="Free · 3 minutes · by Rishabh.Data")
 
-st.markdown(
-    "Fill this in and I'll call you within a day to fix a time. "
-    "No cost, no obligation, and your data stays with you."
-)
 
-AREAS = ["Hanamkonda", "Kazipet", "Warangal", "Other"]
-SIZES = ["Under 200", "200 to 500", "500 to 1,000", "Over 1,000"]
-RECORDS = ["Paper registers", "Excel or Google Sheets", "School software", "A mix of these"]
-PAINS = ["Fee dues", "Attendance", "Exam results", "Admissions follow-up", "Finding records quickly"]
-SLOTS = ["Weekday morning", "Weekday afternoon", "Saturday", "Any time"]
+def go(step: int) -> None:
+    S["cu_step"] = step
+    st.rerun()
 
-with st.form("health_check", clear_on_submit=False):
-    inst = st.text_input("School or coaching centre name *")
-    kind = st.radio("Type", ["School", "Coaching centre"], horizontal=True)
-    person = st.text_input("Your name *")
-    role = st.radio("Your role", ["Principal", "Owner", "Admin", "Other"], horizontal=True)
-    phone = st.text_input("Phone / WhatsApp number *", max_chars=13, placeholder="10-digit mobile number")
-    area = st.selectbox("Area", AREAS)
-    size = st.radio("Number of students", SIZES, horizontal=True)
-    records = st.radio("How are records kept today?", RECORDS)
-    pains = st.multiselect("What takes the most time? (tick any)", PAINS)
-    slot = st.radio("Best time for the 30-minute visit", SLOTS, horizontal=True)
-    sent = st.form_submit_button("Book my free Health Check", type="primary", width="stretch")
 
-if sent:
-    digits = re.sub(r"\D", "", phone)[-10:]
+# --- Start ----------------------------------------------------------------------------
+if S["cu_step"] == -1:
+    st.markdown(
+        "Answer a few quick questions about how you run fees, attendance, results and admissions. "
+        "You get an **instant score out of 100**, the **3 things to fix first**, and a free 30-minute "
+        "visit if you want one.")
+    st.markdown("<ul class='rd-list'><li>About 30 questions, mostly one tap</li>"
+                "<li>Different questions for coaching and for schools</li>"
+                "<li>No cost, no obligation. Your answers stay with Rishabh.Data.</li></ul>",
+                unsafe_allow_html=True)
+    if st.button("Start my free check-up", type="primary", icon=":material/play_arrow:", width="stretch"):
+        go(0)
+    ui.footer()
+    st.stop()
+
+step = S["cu_step"]
+
+# --- Result ---------------------------------------------------------------------------
+if step >= len(cu.STEPS):
+    r = cu.result(A)
+    name = A.get("name", "your institution")
+    st.markdown(f"#### Your result, {name}")
+    ui.metrics([("Overall score", f"{r['overall']} / 100", cu.grade(r["overall"]), "off")])
+    for area, v in r["areas"].items():
+        st.progress(v / 100, text=f"{area}: **{v} / 100**")
+    if r["gaps"]:
+        ui.subhead("Fix these first")
+        st.markdown("<ol class='rd-list'>" + "".join(f"<li><b>{g[2]}:</b> {g[3]}</li>" for g in r["gaps"][:3])
+                    + "</ol>", unsafe_allow_html=True)
+        if len(r["gaps"]) > 3:
+            st.caption(f"We found {len(r['gaps']) - 3} more things to improve. We'll go through them in the free visit.")
+    else:
+        st.success("Your systems look healthy. A visit can still find quick wins in the data itself.")
+
+    if not S.get("cu_saved"):
+        row = dict(
+            request_id=backend.new_id("H"), submitted_at=dt.datetime.now().isoformat(timespec="seconds"),
+            institution=A.get("name", ""), type=A.get("type_other") or A.get("type", ""),
+            contact_name=A.get("person", ""), role=A.get("role", ""), phone=A.get("phone", ""),
+            area=A.get("city", ""), students=A.get("students", ""), records_today=A.get("records", ""),
+            pain_points=", ".join(dict.fromkeys(g[2] for g in r["gaps"])), best_time=A.get("slot", ""),
+            status="New", score=r["overall"],
+            area_scores=json.dumps(r["areas"]), answers=json.dumps(A, ensure_ascii=False),
+        )
+        S["cu_saved"] = "none"
+        if backend.leads_target():
+            try:
+                backend.save_lead(row)
+                S["cu_saved"] = "ok"
+            except Exception as exc:
+                st.warning(f"Could not save your answers ({exc}). Please send them on WhatsApp below.")
+
+    msg = ("Hi Rishabh, I did the free health check-up.\n"
+           f"{A.get('name')} ({A.get('type_other') or A.get('type')}), {A.get('city') or ''}\n"
+           f"{A.get('person')}, {A.get('role')} · {A.get('phone')}\n"
+           f"Score: {r['overall']}/100 · " + ", ".join(f"{k} {v}" for k, v in r["areas"].items()) + "\n"
+           f"Best time for a visit: {A.get('slot')}\n\n" + "\n".join("• " + x for x in cu.summary_lines(A)[2:]))
+    if S.get("cu_saved") == "ok":
+        st.success(f"Thank you, {A.get('person')}! Rishabh will call you on {A.get('phone')} within a day "
+                   "to fix your free visit.", icon=":material/check_circle:")
+        st.caption("Want a faster reply? Send it on WhatsApp too:")
+    else:
+        st.info("Tap below to send your answers on WhatsApp and book your free 30-minute visit.")
+    st.link_button("Book my free visit on WhatsApp", f"https://wa.me/{WHATSAPP}?text={quote(msg[:3500])}",
+                   type="primary", icon=":material/chat:", width="stretch")
+    if st.button("Start again", icon=":material/restart_alt:", width="stretch"):
+        S["cu_answers"], S["cu_saved"] = {}, None
+        go(-1)
+    ui.footer()
+    st.stop()
+
+# --- Questions ------------------------------------------------------------------------
+title, sub = cu.STEPS[step]
+st.progress((step + 1) / len(cu.STEPS), text=f"Step {step + 1} of {len(cu.STEPS)}: **{title}**")
+st.caption(sub)
+
+cur = dict(A)  # answers so far + what is on screen now (so follow-up questions appear straight away)
+shown = []
+for q in cu.Q:
+    if q["step"] != step or not q.get("show", lambda _: True)(cur):
+        continue
+    shown.append(q)
+    label = cu.text_of(q, cur) + ("" if q.get("optional") or q["kind"] == "multi" else " *")
+    key, old = f"cu_{q['id']}", A.get(q["id"])
+    if q["kind"] == "radio":
+        v = st.radio(label, q["options"], index=q["options"].index(old) if old in q["options"] else None, key=key)
+    elif q["kind"] == "multi":
+        v = st.pills(label, q["options"], selection_mode="multi", default=old or [], key=key)
+    elif q["kind"] == "phone":
+        v = st.text_input(label, value=old or "", max_chars=14, placeholder="10-digit mobile number", key=key)
+    else:
+        v = st.text_input(label, value=old or "", key=key)
+    cur[q["id"]] = v
+
+c1, c2 = st.columns(2)
+back = c1.button("Back", icon=":material/arrow_back:", width="stretch")
+last = step == len(cu.STEPS) - 1
+nxt = c2.button("See my result" if last else "Next", type="primary", width="stretch",
+                icon=":material/check:" if last else ":material/arrow_forward:")
+
+if back:
+    A.update({q["id"]: cur[q["id"]] for q in shown})
+    go(step - 1)
+if nxt:
     errors = []
-    if len(inst.strip()) < 3:
-        errors.append("Enter the school or coaching centre name.")
-    if len(person.strip()) < 2:
-        errors.append("Enter your name.")
-    if not re.fullmatch(r"[6-9]\d{9}", digits):
-        errors.append("Enter a 10-digit mobile number starting with 6, 7, 8 or 9.")
+    for q in shown:
+        v = cur[q["id"]]
+        if isinstance(v, str):
+            v = v.strip()
+            cur[q["id"]] = v
+        if q["kind"] == "phone":
+            d = re.sub(r"\D", "", v or "")[-10:]
+            if not re.fullmatch(r"[6-9]\d{9}", d):
+                errors.append("Enter a 10-digit mobile number starting with 6, 7, 8 or 9.")
+            cur[q["id"]] = d
+        elif not q.get("optional") and q["kind"] != "multi" and not v:
+            errors.append(f"Please answer: {cu.text_of(q, cur)}")
     if errors:
         for e in errors:
             st.error(e)
-        st.stop()
-
-    row = dict(
-        request_id=backend.new_id("H"), submitted_at=dt.datetime.now().isoformat(timespec="seconds"),
-        institution=inst.strip(), type=kind, contact_name=person.strip(), role=role, phone=digits,
-        area=area, students=size, records_today=records, pain_points=", ".join(pains), best_time=slot,
-        status="New",
-    )
-    saved = False
-    if backend.leads_target():
-        try:
-            backend.save_lead(row)
-            saved = True
-        except Exception as exc:  # still let them send it on WhatsApp
-            st.warning(f"Could not save the request ({exc}). Please send it on WhatsApp below.")
-
-    msg = (f"Hi Rishabh, I'd like a free Data Health Check.\n"
-           f"{row['institution']} ({kind}), {area}\n"
-           f"{row['contact_name']}, {role} · {digits}\n"
-           f"Students: {size} · Records: {records}\n"
-           f"Needs help with: {row['pain_points'] or 'not sure yet'}\n"
-           f"Best time: {slot}")
-    if saved:
-        st.success(f"Thank you, {row['contact_name']}! Your request is booked. Rishabh will call you on "
-                   f"{digits} within a day.", icon=":material/check_circle:")
-        st.caption("Want a faster reply? Send it on WhatsApp too:")
     else:
-        st.success("Almost done: tap the button below to send your request on WhatsApp.",
-                   icon=":material/check_circle:")
-    st.link_button("Send on WhatsApp", f"https://wa.me/{WHATSAPP}?text={quote(msg)}", type="primary",
-                   icon=":material/chat:", width="stretch")
+        A.update({q["id"]: cur[q["id"]] for q in shown})
+        # drop answers to questions that no longer apply (e.g. type changed from school to coaching)
+        for q in cu.Q:
+            if q["id"] in A and not q.get("show", lambda _: True)(A):
+                A.pop(q["id"])
+        go(step + 1)
 
 ui.footer()

@@ -36,7 +36,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.page_link("pages/9_health_check.py", label="Book a free Data Health Check", icon=":material/event:")
+st.page_link("pages/9_health_check.py", label="Want a free health check-up now for your coaching or school?", icon=":material/health_and_safety:")
 st.markdown(
     f"<style>a[data-testid='stPageLink-NavLink']{{background:{ui.ACCENT};border-radius:8px;justify-content:center;}}"
     "a[data-testid='stPageLink-NavLink'] p, a[data-testid='stPageLink-NavLink'] span{color:white !important;"

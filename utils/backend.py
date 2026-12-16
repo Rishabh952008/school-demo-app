@@ -201,3 +201,27 @@ def save_lead(row: dict) -> None:
                     cx.execute(sa.text(f'ALTER TABLE {LEADS_TABLE} ADD COLUMN "{k}" TEXT'))
         pd.DataFrame([{k: (str(v) if v is not None else None) for k, v in row.items()}]).to_sql(
             LEADS_TABLE, cx, if_exists="append", index=False)
+
+
+@st.cache_data(ttl=60, show_spinner=False)
+def load_leads() -> pd.DataFrame:
+    """Saved health check-ups, newest first. Empty if nothing is set up or nothing is saved yet."""
+    target = leads_target()
+    if target is None:
+        return pd.DataFrame()
+    if target == "sheets":
+        try:
+            df = pd.DataFrame(_spreadsheet().worksheet(LEADS_TABLE).get_all_records())
+        except Exception:
+            return pd.DataFrame()
+    else:
+        import sqlalchemy as sa
+
+        conn = st.connection(target, type="sql")
+        with conn.engine.connect() as cx:
+            if not sa.inspect(cx).has_table(LEADS_TABLE):
+                return pd.DataFrame()
+            df = pd.read_sql(sa.text(f"SELECT * FROM {LEADS_TABLE}"), cx)
+    if df.empty or "submitted_at" not in df:
+        return df
+    return df.sort_values("submitted_at", ascending=False).reset_index(drop=True)

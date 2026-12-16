@@ -200,3 +200,7 @@ Use this during or after a free Health Check visit.
 5. Download the .html file, open it, and Print > Save as PDF to send it on WhatsApp.
 
 It needs the same `ANTHROPIC_API_KEY` as the AI report.
+
+If check-up answers are being saved (Supabase or Google Sheet, see above), the page starts with
+"Start from a free check-up": pick the institution and their name, area, size, record keeping, backups
+and weak areas fill in by themselves, and their check-up answers also go into Claude's report.

@@ -2,18 +2,97 @@
 import datetime as dt
 import html
 
+import json
+
 import pandas as pd
 import streamlit as st
 
+from utils import backend, ui
+from utils import checkup as cu
 from utils import healthcheck as hc
-from utils import report, ui
+from utils import report
 
 TODAY = dt.date.today()
+S = st.session_state
 ui.header("Data Health Check report", "How healthy are this school's records, and what should they fix first?",
           chip=f"For Rishabh.Data · {ui.fdate(TODAY)}")
 
 st.markdown("Fill this in during or after the visit, add their Excel or CSV files, and get a scored report "
             "to share with the owner. Files are checked in memory and are not saved anywhere.")
+
+# --- 0. Start from a free check-up ----------------------------------------
+SIZES = ["Under 100", "100 to 300", "300 to 700", "More than 700"]
+TO_RECORDS = {"Paper registers only": "Paper registers", "Excel only": "Excel or Google Sheets",
+              "Both registers and Excel": "A mix of these", "Software for school / coaching": "School software",
+              "Cloud (Google Sheets or an online app)": "Excel or Google Sheets"}
+TO_BACKUP = {"Yes, every week": "Every week", "Sometimes": "Sometimes", "No / not sure": "Never"}
+TO_PAIN = {"Fee collection": "Fee dues", "Student results": "Exam results", "Parent connect": "Attendance",
+           "Admissions and growth": "Admissions follow-up", "Records and systems": "Finding records quickly"}
+
+try:
+    leads = backend.load_leads()
+except Exception as exc:
+    leads = pd.DataFrame()
+    st.caption(f"Could not load saved check-ups ({exc}).")
+
+
+def lead_label(i: int) -> str:
+    r = leads.iloc[i]
+    when = str(r.get("submitted_at", ""))[:10]
+    sc = r.get("score")
+    return f"{r.get('institution') or 'No name'} · {r.get('area') or ''} · {when}" + (f" · {sc}/100" if pd.notna(sc) and sc != "" else "")
+
+
+def fill_from_checkup() -> None:
+    i = S.get("hc_lead")
+    if i is None:
+        S.pop("hc_checkup", None)
+        return
+    r = leads.iloc[i]
+    try:
+        a = json.loads(r.get("answers") or "{}")
+    except (TypeError, ValueError):
+        a = {}
+    S["hc_name"] = str(r.get("institution") or a.get("name") or "")
+    S["hc_area"] = str(r.get("area") or a.get("city") or "")
+    S["hc_kind"] = "School" if a.get("type", r.get("type")) == cu.SCHOOL else "Coaching centre"
+    if a.get("students") in SIZES:
+        S["hc_size"] = a["students"]
+    if a.get("records") in TO_RECORDS:
+        S["hc_records"] = TO_RECORDS[a["records"]]
+    if a.get("backup") in TO_BACKUP:
+        S["hc_backups"] = TO_BACKUP[a["backup"]]
+    S["hc_one"] = a.get("keeper") in ("One office person", "I do it myself")
+    res = cu.result(a) if a else {"overall": None, "areas": {}}
+    lag = cu.lagging(a) if a else {}
+    S["hc_pains"] = [TO_PAIN[k] for k, v in lag.items() if v and k in TO_PAIN]
+    S["hc_checkup"] = {
+        "check_up_date": ui.fdate(pd.to_datetime(r.get("submitted_at")).date()) if r.get("submitted_at") else "",
+        "contact": f"{r.get('contact_name') or ''}, {r.get('role') or ''}".strip(", "),
+        "type_as_they_said": a.get("type_other") or a.get("type"),
+        "years_running": a.get("years"), "students": a.get("students"), "branches": a.get("branches"),
+        "courses": a.get("courses"), "board": a.get("board"),
+        "check_up_score": res["overall"], "check_up_area_scores": res["areas"],
+        "weak_points_they_reported": [g["gap"] for v in lag.values() for g in v],
+        "suggested_numbers_to_track": [m["name"] for m in cu.key_metrics(a)] if a else [],
+        "pending_fees_they_estimated": a.get("dues_amount") or "not given",
+    }
+    S["hc_notes"] = (f"From their online check-up on {S['hc_checkup']['check_up_date']}: score "
+                     f"{res['overall']}/100. Weak areas: {', '.join(k for k, v in lag.items() if v) or 'none'}.")
+
+
+if not leads.empty:
+    ui.subhead("Start from a free check-up")
+    st.selectbox("Pick an institution that did the check-up", range(len(leads)), index=None,
+                 format_func=lead_label, key="hc_lead", on_change=fill_from_checkup,
+                 placeholder="Choose one to fill in their answers")
+    if S.get("hc_checkup"):
+        c = S["hc_checkup"]
+        st.caption(f"Filled in from the check-up by {c['contact'] or 'them'}: score {c['check_up_score']}/100. "
+                   "Their answers and weak points will also go into the report.")
+elif backend.leads_target() is None:
+    st.caption("Tip: set up Supabase or a Google Sheet for check-up answers, and you can pick a school here "
+               "to fill this page in automatically.")
 
 # --- 1. About the institution ---------------------------------------------
 ui.subhead("1. About the institution")
@@ -21,8 +100,7 @@ c1, c2 = st.columns(2)
 name = c1.text_input("Name *", key="hc_name", placeholder="Sri Sai Vidyalaya")
 area = c2.text_input("Area", key="hc_area", placeholder="Hanamkonda")
 kind = st.radio("Type", ["School", "Coaching centre"], horizontal=True, key="hc_kind")
-size = st.radio("Number of students", ["Under 200", "200 to 500", "500 to 1,000", "Over 1,000"],
-                horizontal=True, key="hc_size")
+size = st.radio("Number of students", SIZES, horizontal=True, key="hc_size")
 records = st.radio("How are records kept today?", list(hc.RECORD_SCORES), key="hc_records")
 backups = st.radio("Is there a backup copy of the records?", ["Every week", "Sometimes", "Never"],
                    horizontal=True, key="hc_backups")
@@ -99,6 +177,8 @@ def facts() -> dict:
     }
     if use_sample and not files:
         f["note"] = "These are sample files made up for a demo."
+    if S.get("hc_checkup"):
+        f["their_online_check_up"] = S["hc_checkup"]
     return f
 
 

@@ -3,7 +3,7 @@ import datetime as dt
 
 import streamlit as st
 
-from utils import data
+from utils import backend, data
 
 st.set_page_config(
     page_title="Rishabh.Data School Demo",
@@ -18,7 +18,8 @@ _q = st.query_params.get("inst")
 if _q in data.INSTITUTIONS and _q != st.session_state.get("_inst_param"):
     st.session_state["institution"] = _q
     st.session_state["_inst_param"] = _q
-st.session_state.setdefault("institution", "school")
+if st.session_state.get("institution") not in data.visible_institutions():
+    st.session_state["institution"] = data.visible_institutions()[0]
 # ...?asof=2026-10-31 opens the app as it stood on that date.
 _a = st.query_params.get("asof")
 if _a and _a != st.session_state.get("_asof_param"):
@@ -50,12 +51,13 @@ pages = {
 with st.sidebar:
     st.markdown("### Rishabh.Data")
     st.caption("Registers to results.")
-    st.radio(
-        "Institution",
-        options=list(data.INSTITUTIONS),
-        format_func=lambda k: data.INSTITUTIONS[k]["label"],
-        key="institution",
-    )
+    if len(data.visible_institutions()) > 1:
+        st.radio(
+            "Institution",
+            options=data.visible_institutions(),
+            format_func=lambda k: data.INSTITUTIONS[k]["label"],
+            key="institution",
+        )
     st.date_input(
         "As of",
         min_value=data.MIN_AS_OF,
@@ -64,7 +66,10 @@ with st.sidebar:
         key="as_of",
         help="See the numbers as they stood on an earlier date.",
     )
-    st.caption("All data is made up for this demo.")
+    if backend.kind() == "csv":
+        st.caption("All data is made up for this demo.")
+    else:
+        st.caption(f"Data source: {backend.label()}")
 
 nav = st.navigation(pages)
 nav.run()

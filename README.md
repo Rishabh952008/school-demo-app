@@ -55,6 +55,13 @@ streamlit run app.py
 (If `py -3.12` is not found, use the full path to a Python installed on D, or `python -m venv .venv`.)
 After installing you can delete `D:\Rishabh.Data\.pip-cache` to save space. Python itself stays wherever it is installed.
 
+## Real data: Supabase or Google Sheets
+
+By default the app shows the made-up demo data from `data/*.csv`. To read and write a real
+database or sheet instead, set `backend = "postgres"` (Supabase) or `backend = "sheets"` in
+`.streamlit/secrets.toml`. Step-by-step instructions, including the Google Cloud keys, are in
+[SETUP_DATA_SOURCES.md](SETUP_DATA_SOURCES.md).
+
 ## Regenerate the data
 
 ```bash
@@ -70,9 +77,11 @@ list) to change the story. The CSVs are committed so the hosted app starts fast.
 ```
 app.py                    entry point: page config, sidebar (institution + As-of date), st.navigation
 pages/1_owner_dashboard.py … pages/8_about.py   one file per page
-utils/data.py             cached CSV loaders and every shared calculation (dues, attendance, …)
+utils/data.py             cached loaders and every shared calculation (dues, attendance, …)
+utils/backend.py          where data lives: CSV, Supabase (Postgres) or Google Sheets
 utils/ui.py               brand header, metric rows, ₹ and date formatting, chart style, footer
 scripts/generate_data.py  creates data/*.csv
+scripts/load_to_database.py, load_to_sheets.py   copy the data into Supabase or a Google Sheet
 data/                     school_*.csv and coaching_*.csv
 .streamlit/config.toml    theme (navy #16294D, accent #B45309)
 ```

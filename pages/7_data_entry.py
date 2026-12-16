@@ -4,14 +4,20 @@ import re
 import pandas as pd
 import streamlit as st
 
-from utils import data, ui
+from utils import backend, data, ui
 
 k, on = data.inst(), data.as_of()
 i = data.info()
 ui.header("Data entry", "How would my office staff enter a fee payment?")
 who = "school's" if k == "school" else "centre's"
-st.info(f"In this demo, entries are kept only in this browser session. In the real version they are saved "
-        f"to the {who} own Google Sheet, and every page updates straight away.", icon=":material/info:")
+LIVE = backend.writable()
+if LIVE:
+    st.success(f"Connected to the {who} {backend.label()}. Entries are saved there and every page updates "
+               "straight away.", icon=":material/cloud_done:")
+else:
+    st.info(f"In this demo, entries are kept only in this browser session. In the real version they are saved "
+            f"to the {who} own Supabase database or Google Sheet, and every page updates straight away.",
+            icon=":material/info:")
 
 tab_fee, tab_enq = st.tabs(["Fee payment", "New enquiry"])
 
@@ -48,11 +54,21 @@ with tab_fee:
         elif amount > due_left:
             st.error(f"Amount is more than the pending {ui.inr(due_left)} for {item}.")
         else:
-            n = len(st.session_state.get("extra_payments", {}).get(k, [])) + 1
-            rno = f"NEW{n:03d}"
-            data.add_payment(k, dict(receipt_no=rno, date=pdate.isoformat(), student_id=sid, item=item,
-                                     amount=int(amount), mode=mode))
+            row = dict(date=pdate.isoformat(), student_id=sid, item=item, amount=int(amount), mode=mode)
+            if LIVE:
+                rno = backend.new_id("W")
+                try:
+                    backend.write_rows(f"{k}_fee_payments", [dict(receipt_no=rno, **row)])
+                except Exception as exc:  # show the reason instead of a crash
+                    st.error(f"Could not save to the {backend.label()}: {exc}")
+                    st.stop()
+            else:
+                n = len(st.session_state.get("extra_payments", {}).get(k, [])) + 1
+                rno = f"NEW{n:03d}"
+                data.add_payment(k, dict(receipt_no=rno, **row))
             new_bal = int(data.dues(k, on, data.extra_payments_key(k)).query("student_id == @sid").balance.sum())
+            if LIVE:
+                st.session_state.setdefault(f"de_saved_{k}", []).append(rno)
             st.session_state[f"de_msg_{k}"] = (f"Saved receipt {rno}: {ui.inr(amount)} by {mode} for "
                                                f"{stu.set_index('student_id').at[sid, 'name']} ({item}). "
                                                f"Balance now **{ui.inr(new_bal)}**.")
@@ -69,6 +85,9 @@ with tab_fee:
         ui.table(pd.DataFrame({"Receipt": a.receipt_no, "Student": a.student_id.map(names),
                                "Amount": a.amount.map(ui.inr), "Mode": a["mode"]}))
         st.caption("These payments already show on the dashboard, student lookup and fees pages.")
+    if LIVE and st.session_state.get(f"de_saved_{k}"):
+        ui.subhead("Saved in this session")
+        st.caption(", ".join(st.session_state[f"de_saved_{k}"]))
 
 # ---------------------------------------------------------------------------
 with tab_enq:
@@ -91,11 +110,19 @@ with tab_enq:
             for er in errors:
                 st.error(er)
         else:
-            n = len(st.session_state.get("extra_enquiries", {}).get(k, [])) + 1
-            data.add_enquiry(k, dict(enquiry_id=f"NEW{n:03d}", date=on.isoformat(), child_name=name.strip().title(),
-                                     gender="", parent_name=parent.strip().title(), phone=phone.strip(),
-                                     source=source, sought=sought, status="New", visited=False,
-                                     next_followup=nxt.isoformat(), student_id=""))
+            row = dict(date=on.isoformat(), child_name=name.strip().title(),
+                       gender="", parent_name=parent.strip().title(), phone=phone.strip(),
+                       source=source, sought=sought, status="New", visited=False,
+                       next_followup=nxt.isoformat(), student_id="")
+            if LIVE:
+                try:
+                    backend.write_rows(f"{k}_enquiries", [dict(enquiry_id=backend.new_id("E"), **row)])
+                except Exception as exc:
+                    st.error(f"Could not save to the {backend.label()}: {exc}")
+                    st.stop()
+            else:
+                n = len(st.session_state.get("extra_enquiries", {}).get(k, [])) + 1
+                data.add_enquiry(k, dict(enquiry_id=f"NEW{n:03d}", **row))
             st.success(f"Saved. {name.strip().title()} is now in the enquiry list with a follow-up on "
                        f"{ui.fdate(nxt)}. See it on the Admissions page.", icon=":material/check_circle:")
 

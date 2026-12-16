@@ -11,9 +11,17 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+from utils import backend
+
 DATA = Path(__file__).resolve().parent.parent / "data"
-DEFAULT_AS_OF = dt.date(2026, 12, 16)
-MIN_AS_OF = dt.date(2026, 7, 1)
+if backend.kind() == "csv":
+    # The demo story is told as of 16 Dec 2026.
+    DEFAULT_AS_OF = dt.date(2026, 12, 16)
+    MIN_AS_OF = dt.date(2026, 7, 1)
+else:
+    # A real school: today, and up to a year back.
+    DEFAULT_AS_OF = dt.date.today()
+    MIN_AS_OF = DEFAULT_AS_OF - dt.timedelta(days=365)
 
 INSTITUTIONS = {
     "school": dict(
@@ -29,12 +37,40 @@ INSTITUTIONS = {
 }
 
 
+def _apply_secrets() -> None:
+    """Optional overrides in secrets.toml for a real deployment:
+
+        institutions = ["school"]        # show only these (default: both)
+        [school]                         # or [coaching]
+        name = "Sri Sai Vidyalaya"
+        place = "Hanamkonda"
+        name_te = "శ్రీ సాయి విద్యాలయ"
+    """
+    for key, cfg in INSTITUTIONS.items():
+        over = backend._secret(key) or {}
+        for f in ("name", "place", "name_te"):
+            if f in over:
+                cfg[f] = str(over[f])
+        kind_word = "School" if key == "school" else "Coaching"
+        cfg["label"] = f"{cfg['name']}, {cfg['place']} ({kind_word})"
+
+
+_apply_secrets()
+
+
+def visible_institutions() -> list[str]:
+    show = backend._secret("institutions")
+    keys = [k for k in (list(show) if show else INSTITUTIONS) if k in INSTITUTIONS]
+    return keys or list(INSTITUTIONS)
+
+
 # ---------------------------------------------------------------------------
 # Session helpers
 # ---------------------------------------------------------------------------
 
 def inst() -> str:
-    return st.session_state.get("institution", "school")
+    k = st.session_state.get("institution", visible_institutions()[0])
+    return k if k in visible_institutions() else visible_institutions()[0]
 
 
 def info(key: str | None = None) -> dict:
@@ -68,7 +104,8 @@ def add_enquiry(key: str, row: dict) -> None:
 
 @st.cache_data(show_spinner=False)
 def _csv(name: str, dates: tuple[str, ...] = ()) -> pd.DataFrame:
-    df = pd.read_csv(DATA / f"{name}.csv", dtype={"parent_phone": str, "phone": str, "student_id": str})
+    """One table from the active data source (CSV, Supabase or Google Sheet), with dates parsed."""
+    df = backend.read_table(name)
     for c in dates:
         df[c] = pd.to_datetime(df[c], errors="coerce")
     return df

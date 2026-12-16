@@ -1,0 +1,401 @@
+enquiry_id,date,child_name,gender,parent_name,phone,source,sought,status,visited,next_followup,student_id
+CE0001,2026-04-01,Tejaswini Goud,Girl,Ramesh Goud,8878404883,Walk-in,Spoken English,Admitted,True,,CA2001
+CE0002,2026-04-01,Manasa Netha,Girl,Sudhakar Netha,7298946491,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0003,2026-04-02,Sai Charan Babu,Boy,Suresh Babu,8948257897,Parent referral,JEE Mains,Lost,True,,
+CE0004,2026-04-04,Sravani Mudiraj,Girl,Anjaiah Mudiraj,9365883858,Instagram,NEET BiPC,Admitted,True,,CA2002
+CE0005,2026-04-05,Lasya Gupta,Girl,Mohan Gupta,7922179385,Pamphlet,TSPSC Group-2,Admitted,True,,CA2003
+CE0006,2026-04-05,Ajay Mudiraj,Boy,Venkataiah Mudiraj,9572253268,WhatsApp,JEE Mains,Admitted,True,,CA2004
+CE0007,2026-04-05,Deepika Goud,Girl,Satyanarayana Goud,9597375015,Pamphlet,NEET BiPC,Visited,True,2026-12-19,
+CE0008,2026-04-05,Anil Achari,Boy,Odelu Achari,9300829554,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0009,2026-04-06,Srinivas Gupta,Boy,Narsimha Gupta,9801384759,Walk-in,TSPSC Group-2,Admitted,True,,CA2005
+CE0010,2026-04-06,Anil Gupta,Boy,Kishan Gupta,8489953280,WhatsApp,JEE Mains,Follow-up,False,2026-12-15,
+CE0011,2026-04-06,Sindhu Achari,Girl,Kishan Achari,8387104093,WhatsApp,JEE Mains,Admitted,True,,CA2006
+CE0012,2026-04-07,Lavanya Mudiraj,Girl,Raju Mudiraj,7889959348,Pamphlet,NEET BiPC,Admitted,True,,CA2007
+CE0013,2026-04-07,Sathvik Rathod,Boy,Suresh Rathod,9501746633,Walk-in,NEET BiPC,Lost,False,,
+CE0014,2026-04-08,Bharath Varma,Boy,Ramulu Varma,8161047156,Walk-in,NEET BiPC,Lost,False,,
+CE0015,2026-04-08,Ramya Chowdary,Girl,Narsimha Chowdary,8427176726,Instagram,EAMCET MPC,Lost,False,,
+CE0016,2026-04-08,Sahithi Rathod,Girl,Mohan Rathod,9599326492,WhatsApp,Spoken English,Lost,False,,
+CE0017,2026-04-09,Navya Goud,Girl,Rajender Goud,9734255326,Parent referral,EAMCET MPC,Admitted,True,,CA2008
+CE0018,2026-04-09,Pooja Varma,Girl,Chandraiah Varma,7149317426,Pamphlet,JEE Mains,Lost,False,,
+CE0019,2026-04-09,Ganesh Raju,Boy,Chandraiah Raju,9506165827,Pamphlet,JEE Mains,Lost,True,,
+CE0020,2026-04-11,Sai Charan Goud,Boy,Ravinder Goud,7683145225,Parent referral,EAMCET MPC,Admitted,True,,CA2009
+CE0021,2026-04-11,Divya Chary,Girl,Sudhakar Chary,9083770702,Walk-in,JEE Mains,Admitted,True,,CA2010
+CE0022,2026-04-11,Divya Shetty,Girl,Suresh Shetty,9826894232,Walk-in,JEE Mains,Admitted,True,,CA2011
+CE0023,2026-04-14,Shreya Chowdary,Girl,Mallesh Chowdary,9175606318,WhatsApp,JEE Mains,Admitted,True,,CA2012
+CE0024,2026-04-14,Pallavi Netha,Girl,Bhaskar Netha,7657681237,Parent referral,TSPSC Group-2,Admitted,True,,CA2013
+CE0025,2026-04-14,Vamshi Kumar,Boy,Mohan Kumar,8802049617,Pamphlet,Spoken English,Lost,False,,
+CE0026,2026-04-14,Pranathi Raju,Girl,Rajender Raju,9742157190,Parent referral,TSPSC Group-2,Admitted,True,,CA2014
+CE0027,2026-04-14,Varun Shetty,Boy,Raju Shetty,9870572083,Walk-in,EAMCET MPC,Lost,False,,
+CE0028,2026-04-16,Srinivas Kumar,Boy,Sammaiah Kumar,7001196736,WhatsApp,EAMCET MPC,Admitted,True,,CA2015
+CE0029,2026-04-16,Rishi Reddy,Boy,Anjaiah Reddy,9370639514,Walk-in,EAMCET MPC,Admitted,True,,CA2016
+CE0030,2026-04-17,Bharath Shetty,Boy,Kishan Shetty,7194935612,Walk-in,TSPSC Group-2,Admitted,True,,CA2017
+CE0031,2026-04-17,Lavanya Sharma,Girl,Prakash Sharma,9606613867,Pamphlet,JEE Mains,Lost,False,,
+CE0032,2026-04-17,Raju Goud,Boy,Srinivas Goud,9639915231,Pamphlet,Spoken English,Lost,False,,
+CE0033,2026-04-17,Chandana Naidu,Girl,Chandraiah Naidu,7758837423,Walk-in,TSPSC Group-2,Admitted,True,,CA2018
+CE0034,2026-04-17,Pallavi Raju,Girl,Prakash Raju,9260119180,Walk-in,JEE Mains,Admitted,True,,CA2019
+CE0035,2026-04-18,Karthik Naidu,Boy,Odelu Naidu,9676174824,Walk-in,EAMCET MPC,Admitted,True,,CA2020
+CE0036,2026-04-19,Vishnu Patel,Boy,Yadagiri Patel,9306284389,Instagram,TSPSC Group-2,Admitted,True,,CA2021
+CE0037,2026-04-19,Mahesh Netha,Boy,Kishan Netha,8347709717,Pamphlet,Spoken English,Follow-up,False,2026-12-16,
+CE0038,2026-04-20,Raju Chary,Boy,Mohan Chary,7653074017,Parent referral,TSPSC Group-2,Visited,True,2026-12-12,
+CE0039,2026-04-20,Anusha Yadav,Girl,Shankar Yadav,7371264419,WhatsApp,EAMCET MPC,Follow-up,False,2026-12-21,
+CE0040,2026-04-20,Abhiram Varma,Boy,Chandraiah Varma,9390149362,Pamphlet,TSPSC Group-2,Admitted,True,,CA2022
+CE0041,2026-04-20,Ramya Patel,Girl,Mohan Patel,9596070957,Walk-in,EAMCET MPC,Lost,False,,
+CE0042,2026-04-20,Uday Chary,Boy,Mallesh Chary,8356780065,Pamphlet,EAMCET MPC,Visited,True,2026-12-16,
+CE0043,2026-04-20,Hasini Kumar,Girl,Venkataiah Kumar,9450525084,Walk-in,NEET BiPC,Admitted,True,,CA2023
+CE0044,2026-04-20,Sindhu Goud,Girl,Venkataiah Goud,8219474843,Walk-in,JEE Mains,Admitted,True,,CA2024
+CE0045,2026-04-24,Hasini Shetty,Girl,Prakash Shetty,9608058772,Walk-in,JEE Mains,Admitted,True,,CA2025
+CE0046,2026-04-25,Sushma Naidu,Girl,Ramesh Naidu,7582496660,Instagram,NEET BiPC,Lost,False,,
+CE0047,2026-04-25,Vamshi Patel,Boy,Rajender Patel,8506961597,Walk-in,EAMCET MPC,Visited,True,2026-12-17,
+CE0048,2026-04-26,Rishi Kumar,Boy,Satyanarayana Kumar,9043196796,Walk-in,EAMCET MPC,Admitted,True,,CA2026
+CE0049,2026-04-26,Yashwanth Chary,Boy,Kishan Chary,9937217651,Parent referral,NEET BiPC,Visited,True,2026-12-17,
+CE0050,2026-04-26,Chandana Rao,Girl,Mohan Rao,9954534426,Pamphlet,EAMCET MPC,Lost,False,,
+CE0051,2026-04-27,Harshitha Rao,Girl,Chandraiah Rao,9204817183,Pamphlet,Spoken English,Admitted,True,,CA2027
+CE0052,2026-04-27,Sindhu Patel,Girl,Raju Patel,9616470141,Parent referral,NEET BiPC,Follow-up,False,2026-12-19,
+CE0053,2026-04-27,Akhil Chowdary,Boy,Srinivas Chowdary,9963666584,Parent referral,JEE Mains,Visited,True,2026-12-15,
+CE0054,2026-04-27,Harish Chary,Boy,Krishna Chary,9914196559,Instagram,NEET BiPC,Lost,False,,
+CE0055,2026-04-27,Shiva Kumar,Boy,Kumaraswamy Kumar,7221784713,Parent referral,NEET BiPC,Lost,False,,
+CE0056,2026-04-28,Akhil Netha,Boy,Satyanarayana Netha,7456612157,WhatsApp,TSPSC Group-2,Admitted,True,,CA2028
+CE0057,2026-04-28,Deepika Shetty,Girl,Sudhakar Shetty,7848581755,Walk-in,NEET BiPC,Admitted,True,,CA2029
+CE0058,2026-04-28,Siddharth Kumar,Boy,Anjaiah Kumar,8596739635,WhatsApp,TSPSC Group-2,Visited,True,2026-12-21,
+CE0059,2026-04-28,Chandana Naidu,Girl,Shankar Naidu,9740717109,Parent referral,JEE Mains,Admitted,True,,CA2030
+CE0060,2026-04-29,Sai Charan Netha,Boy,Kumaraswamy Netha,7214130312,Walk-in,Spoken English,Admitted,True,,CA2031
+CE0061,2026-04-29,Rakesh Rathod,Boy,Kumaraswamy Rathod,7079258230,Parent referral,EAMCET MPC,Admitted,True,,CA2032
+CE0062,2026-04-29,Srinivas Rao,Boy,Prakash Rao,9465976546,Walk-in,JEE Mains,Admitted,True,,CA2033
+CE0063,2026-04-29,Harshitha Yadav,Girl,Sudhakar Yadav,7851726197,WhatsApp,JEE Mains,Admitted,True,,CA2034
+CE0064,2026-04-30,Shreya Raju,Girl,Suresh Raju,9809440518,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0065,2026-05-01,Lasya Mudiraj,Girl,Ramulu Mudiraj,9830320231,Instagram,Spoken English,Lost,False,,
+CE0066,2026-05-01,Sravani Shetty,Girl,Mohan Shetty,8079239517,Walk-in,JEE Mains,Admitted,True,,CA2035
+CE0067,2026-05-01,Teja Rathod,Boy,Raju Rathod,9881697980,WhatsApp,NEET BiPC,Admitted,True,,CA2036
+CE0068,2026-05-01,Harshitha Yadav,Girl,Venkataiah Yadav,8900878847,WhatsApp,TSPSC Group-2,Admitted,True,,CA2037
+CE0069,2026-05-03,Sindhu Rathod,Girl,Mohan Rathod,8039695423,Pamphlet,EAMCET MPC,Lost,False,,
+CE0070,2026-05-03,Aditya Yadav,Boy,Raju Yadav,7084741118,Instagram,JEE Mains,Lost,False,,
+CE0071,2026-05-03,Tejaswini Rathod,Girl,Satyanarayana Rathod,9719092125,WhatsApp,EAMCET MPC,Admitted,True,,CA2038
+CE0072,2026-05-04,Lasya Babu,Girl,Ravinder Babu,9809992707,Pamphlet,EAMCET MPC,Visited,True,2026-12-18,
+CE0073,2026-05-04,Akhil Shetty,Boy,Suresh Shetty,9127756641,Instagram,EAMCET MPC,Lost,True,,
+CE0074,2026-05-05,Venkatesh Mudiraj,Boy,Kishan Mudiraj,9175337680,Walk-in,EAMCET MPC,Admitted,True,,CA2039
+CE0075,2026-05-05,Tejaswini Goud,Girl,Rajender Goud,7400710525,WhatsApp,EAMCET MPC,Admitted,True,,CA2040
+CE0076,2026-05-05,Meghana Shetty,Girl,Prakash Shetty,7867096092,Pamphlet,NEET BiPC,Admitted,True,,CA2041
+CE0077,2026-05-06,Swathi Chary,Girl,Anjaiah Chary,9775627396,Instagram,TSPSC Group-2,Follow-up,False,2026-12-19,
+CE0078,2026-05-06,Vishnu Reddy,Boy,Chandraiah Reddy,8062190738,Pamphlet,JEE Mains,Lost,False,,
+CE0079,2026-05-07,Lasya Shetty,Girl,Srinivas Shetty,7647540240,Pamphlet,EAMCET MPC,Lost,False,,
+CE0080,2026-05-07,Vishnu Patel,Boy,Anjaiah Patel,9761282453,WhatsApp,Spoken English,Admitted,True,,CA2042
+CE0081,2026-05-07,Akhil Yadav,Boy,Rajender Yadav,8197759166,Pamphlet,Spoken English,Lost,True,,
+CE0082,2026-05-07,Vamshi Rao,Boy,Venkataiah Rao,7853954467,Parent referral,NEET BiPC,Admitted,True,,CA2043
+CE0083,2026-05-07,Arjun Patel,Boy,Mohan Patel,9749574319,Walk-in,TSPSC Group-2,Admitted,True,,CA2044
+CE0084,2026-05-07,Karthik Raju,Boy,Mohan Raju,7417933458,Walk-in,JEE Mains,Admitted,True,,CA2045
+CE0085,2026-05-07,Anusha Gupta,Girl,Ramulu Gupta,8247503766,Parent referral,NEET BiPC,Admitted,True,,CA2046
+CE0086,2026-05-08,Dinesh Naidu,Boy,Shankar Naidu,7461580069,Pamphlet,Spoken English,Lost,False,,
+CE0087,2026-05-08,Praveen Netha,Boy,Yadagiri Netha,9823173630,Pamphlet,NEET BiPC,Admitted,True,,CA2047
+CE0088,2026-05-08,Uday Goud,Boy,Yadagiri Goud,7848845652,Pamphlet,NEET BiPC,Lost,False,,
+CE0089,2026-05-08,Harshitha Sharma,Girl,Sudhakar Sharma,9982890948,Walk-in,EAMCET MPC,Admitted,True,,CA2048
+CE0090,2026-05-09,Spandana Kumar,Girl,Ravinder Kumar,9846427590,Walk-in,NEET BiPC,Admitted,True,,CA2049
+CE0091,2026-05-09,Raju Kumar,Boy,Raju Kumar,7618077129,WhatsApp,EAMCET MPC,Admitted,True,,CA2050
+CE0092,2026-05-09,Sneha Sharma,Girl,Ravinder Sharma,9127587591,WhatsApp,JEE Mains,Lost,True,,
+CE0093,2026-05-10,Lokesh Yadav,Boy,Mohan Yadav,8502549145,WhatsApp,JEE Mains,Admitted,True,,CA2051
+CE0094,2026-05-10,Raju Chowdary,Boy,Srinivas Chowdary,9371101449,Walk-in,NEET BiPC,Admitted,True,,CA2052
+CE0095,2026-05-10,Nandini Chowdary,Girl,Sudhakar Chowdary,9889165734,WhatsApp,NEET BiPC,Admitted,True,,CA2053
+CE0096,2026-05-11,Pooja Shetty,Girl,Narsimha Shetty,7295524689,Instagram,NEET BiPC,Lost,True,,
+CE0097,2026-05-11,Meghana Goud,Girl,Shankar Goud,7905310333,Walk-in,EAMCET MPC,Lost,False,,
+CE0098,2026-05-11,Shiva Achari,Boy,Satyanarayana Achari,9269576063,Walk-in,JEE Mains,Lost,True,,
+CE0099,2026-05-12,Charan Rathod,Boy,Bhaskar Rathod,9778411475,Walk-in,EAMCET MPC,Admitted,True,,CA2054
+CE0100,2026-05-12,Charan Yadav,Boy,Prakash Yadav,9413722406,Pamphlet,TSPSC Group-2,Admitted,True,,CA2055
+CE0101,2026-05-12,Tejaswini Goud,Girl,Sammaiah Goud,9275291877,Parent referral,Spoken English,Admitted,True,,CA2056
+CE0102,2026-05-13,Ganesh Shetty,Boy,Anjaiah Shetty,7095372129,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0103,2026-05-14,Jashwanth Achari,Boy,Satyanarayana Achari,9157273480,Instagram,EAMCET MPC,Follow-up,False,2026-12-18,
+CE0104,2026-05-14,Sushma Chary,Girl,Ramulu Chary,9002284684,Walk-in,TSPSC Group-2,Admitted,True,,CA2057
+CE0105,2026-05-14,Bharath Kumar,Boy,Yadagiri Kumar,9848645377,Parent referral,EAMCET MPC,Admitted,True,,CA2058
+CE0106,2026-05-15,Vamshi Chary,Boy,Satyanarayana Chary,9072739339,Walk-in,EAMCET MPC,Lost,False,,
+CE0107,2026-05-16,Akshaya Rathod,Girl,Venkataiah Rathod,9862682893,Parent referral,EAMCET MPC,Admitted,True,,CA2059
+CE0108,2026-05-16,Sneha Goud,Girl,Kumaraswamy Goud,8266256735,Parent referral,TSPSC Group-2,Admitted,True,,CA2060
+CE0109,2026-05-16,Venkatesh Rao,Boy,Bhaskar Rao,7084545093,Pamphlet,Spoken English,Lost,True,,
+CE0110,2026-05-17,Varshini Rao,Girl,Raju Rao,8065576712,Walk-in,EAMCET MPC,Admitted,True,,CA2061
+CE0111,2026-05-17,Ravi Teja Goud,Boy,Bhaskar Goud,9282554410,Parent referral,Spoken English,Admitted,True,,CA2062
+CE0112,2026-05-17,Lavanya Patel,Girl,Anjaiah Patel,9138505865,Pamphlet,EAMCET MPC,Follow-up,False,2026-12-21,
+CE0113,2026-05-17,Pranathi Raju,Girl,Sammaiah Raju,9429704562,Parent referral,Spoken English,Admitted,True,,CA2063
+CE0114,2026-05-17,Sai Teja Naidu,Boy,Mallesh Naidu,9992058547,Instagram,NEET BiPC,Visited,True,2026-12-18,
+CE0115,2026-05-17,Lasya Chowdary,Girl,Suresh Chowdary,9368040196,Parent referral,NEET BiPC,Admitted,True,,CA2064
+CE0116,2026-05-18,Rakesh Reddy,Boy,Krishna Reddy,8191714590,Walk-in,NEET BiPC,Lost,True,,
+CE0117,2026-05-18,Sai Kiran Varma,Boy,Yadagiri Varma,7722904019,Instagram,Spoken English,Lost,False,,
+CE0118,2026-05-18,Pallavi Netha,Girl,Bhaskar Netha,9884726021,Parent referral,NEET BiPC,Lost,False,,
+CE0119,2026-05-18,Rishi Rathod,Boy,Srinivas Rathod,9975671334,Parent referral,NEET BiPC,Admitted,True,,CA2065
+CE0120,2026-05-19,Shiva Naidu,Boy,Kishan Naidu,9396594669,WhatsApp,NEET BiPC,Admitted,True,,CA2066
+CE0121,2026-05-20,Sai Kiran Gupta,Boy,Anjaiah Gupta,9146778210,Pamphlet,NEET BiPC,Lost,False,,
+CE0122,2026-05-20,Sushma Shetty,Girl,Sudhakar Shetty,9213319014,Walk-in,NEET BiPC,Visited,True,2026-12-19,
+CE0123,2026-05-21,Harshitha Achari,Girl,Bhaskar Achari,7181094459,Pamphlet,JEE Mains,Visited,True,2026-12-16,
+CE0124,2026-05-21,Shiva Kumar,Boy,Chandraiah Kumar,7978915646,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0125,2026-05-21,Sravani Chowdary,Girl,Anjaiah Chowdary,7366989707,WhatsApp,EAMCET MPC,Admitted,True,,CA2067
+CE0126,2026-05-22,Tarun Chary,Boy,Raju Chary,9163435138,WhatsApp,JEE Mains,Lost,False,,
+CE0127,2026-05-22,Amrutha Patel,Girl,Raju Patel,7755171727,Walk-in,NEET BiPC,Admitted,True,,CA2068
+CE0128,2026-05-22,Sushma Patel,Girl,Odelu Patel,9774877190,Pamphlet,JEE Mains,Lost,False,,
+CE0129,2026-05-22,Shreya Shetty,Girl,Raju Shetty,8343916101,Walk-in,EAMCET MPC,Lost,False,,
+CE0130,2026-05-22,Hasini Goud,Girl,Odelu Goud,9587301729,Walk-in,NEET BiPC,Visited,True,2026-12-16,
+CE0131,2026-05-22,Swathi Naidu,Girl,Venkataiah Naidu,9321952335,Parent referral,JEE Mains,Admitted,True,,CA2069
+CE0132,2026-05-23,Deepika Chary,Girl,Shankar Chary,9384321588,Pamphlet,EAMCET MPC,Lost,False,,
+CE0133,2026-05-23,Bhavana Reddy,Girl,Sudhakar Reddy,9048681016,WhatsApp,EAMCET MPC,Lost,False,,
+CE0134,2026-05-23,Anil Gupta,Boy,Chandraiah Gupta,9197226773,Parent referral,Spoken English,Admitted,True,,CA2070
+CE0135,2026-05-24,Harika Reddy,Girl,Suresh Reddy,9328691878,Instagram,EAMCET MPC,Lost,True,,
+CE0136,2026-05-24,Sindhu Goud,Girl,Raju Goud,8736307016,Walk-in,Spoken English,Admitted,True,,CA2071
+CE0137,2026-05-24,Sathvik Varma,Boy,Kishan Varma,9676266797,Pamphlet,EAMCET MPC,Follow-up,False,2026-12-23,
+CE0138,2026-05-24,Harish Naidu,Boy,Kishan Naidu,8724856357,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0139,2026-05-25,Sneha Chary,Girl,Krishna Chary,9596734566,Walk-in,NEET BiPC,Lost,True,,
+CE0140,2026-05-25,Srinivas Rathod,Boy,Narsimha Rathod,9035636661,Pamphlet,EAMCET MPC,Lost,False,,
+CE0141,2026-05-25,Pooja Gupta,Girl,Venkataiah Gupta,7692110251,Parent referral,EAMCET MPC,Admitted,True,,CA2072
+CE0142,2026-05-26,Hasini Chary,Girl,Mohan Chary,8113476948,Parent referral,Spoken English,Admitted,True,,CA2073
+CE0143,2026-05-26,Lokesh Raju,Boy,Kumaraswamy Raju,9345205408,WhatsApp,TSPSC Group-2,Lost,False,,
+CE0144,2026-05-26,Aditya Reddy,Boy,Narsimha Reddy,8352948926,Walk-in,Spoken English,Lost,False,,
+CE0145,2026-05-27,Bhargavi Varma,Girl,Mohan Varma,9523896299,Walk-in,EAMCET MPC,Lost,False,,
+CE0146,2026-05-27,Sahithi Kumar,Girl,Rajender Kumar,9233764098,WhatsApp,Spoken English,Admitted,True,,CA2074
+CE0147,2026-05-27,Shreya Naidu,Girl,Srinivas Naidu,9389198841,WhatsApp,NEET BiPC,Lost,True,,
+CE0148,2026-05-28,Shiva Goud,Boy,Sammaiah Goud,7633330656,Pamphlet,JEE Mains,Visited,True,2026-12-15,
+CE0149,2026-05-28,Naveen Rao,Boy,Ravinder Rao,9404532373,Pamphlet,EAMCET MPC,Lost,False,,
+CE0150,2026-05-29,Varun Chary,Boy,Kumaraswamy Chary,8737420509,Pamphlet,TSPSC Group-2,Lost,True,,
+CE0151,2026-05-29,Abhiram Naidu,Boy,Bhaskar Naidu,7843622947,Walk-in,NEET BiPC,Admitted,True,,CA2075
+CE0152,2026-05-30,Sindhu Patel,Girl,Narsimha Patel,9320828625,WhatsApp,NEET BiPC,Admitted,True,,CA2076
+CE0153,2026-05-30,Kavya Shetty,Girl,Ramulu Shetty,9096588057,Walk-in,TSPSC Group-2,Admitted,True,,CA2077
+CE0154,2026-05-31,Dinesh Raju,Boy,Kishan Raju,9828204128,Walk-in,Spoken English,Admitted,True,,CA2078
+CE0155,2026-05-31,Anusha Naidu,Girl,Prakash Naidu,9416813949,Parent referral,NEET BiPC,Admitted,True,,CA2079
+CE0156,2026-06-01,Sai Priya Netha,Girl,Sudhakar Netha,9978271888,Walk-in,JEE Mains,Admitted,True,,CA2080
+CE0157,2026-06-02,Ramya Rathod,Girl,Venkataiah Rathod,7492505779,Walk-in,EAMCET MPC,Lost,True,,
+CE0158,2026-06-03,Sindhu Yadav,Girl,Krishna Yadav,7401700071,Walk-in,EAMCET MPC,Admitted,True,,CA2081
+CE0159,2026-06-03,Nandini Shetty,Girl,Srinivas Shetty,9079523784,Parent referral,NEET BiPC,Admitted,True,,CA2082
+CE0160,2026-06-04,Jyothi Achari,Girl,Rajender Achari,9141340960,Instagram,TSPSC Group-2,Admitted,True,,CA2083
+CE0161,2026-06-04,Vinay Shetty,Boy,Mohan Shetty,9902878963,Parent referral,JEE Mains,Follow-up,False,2026-12-13,
+CE0162,2026-06-04,Vishnu Babu,Boy,Chandraiah Babu,7981908372,Pamphlet,Spoken English,Lost,False,,
+CE0163,2026-06-05,Sravani Kumar,Girl,Narsimha Kumar,9812940404,WhatsApp,EAMCET MPC,Visited,True,2026-12-13,
+CE0164,2026-06-06,Bharath Kumar,Boy,Ravinder Kumar,9799087192,Instagram,JEE Mains,Lost,True,,
+CE0165,2026-06-06,Anusha Netha,Girl,Sammaiah Netha,7011673712,Parent referral,NEET BiPC,Admitted,True,,CA2084
+CE0166,2026-06-06,Shreya Babu,Girl,Rajender Babu,8018030227,Parent referral,TSPSC Group-2,Admitted,True,,CA2085
+CE0167,2026-06-06,Sravani Kumar,Girl,Venkataiah Kumar,9573439944,WhatsApp,EAMCET MPC,Admitted,True,,CA2086
+CE0168,2026-06-06,Tejaswini Varma,Girl,Raju Varma,9829736410,Walk-in,Spoken English,Admitted,True,,CA2087
+CE0169,2026-06-07,Arjun Kumar,Boy,Prakash Kumar,9047550768,Pamphlet,JEE Mains,Lost,False,,
+CE0170,2026-06-07,Siddharth Chowdary,Boy,Yadagiri Chowdary,7619141243,Walk-in,NEET BiPC,Admitted,True,,CA2088
+CE0171,2026-06-07,Mahesh Gupta,Boy,Anjaiah Gupta,8788108620,Instagram,JEE Mains,Lost,True,,
+CE0172,2026-06-08,Naveen Chary,Boy,Bhaskar Chary,9675139437,Walk-in,TSPSC Group-2,Admitted,True,,CA2089
+CE0173,2026-06-08,Ganesh Gupta,Boy,Ramesh Gupta,8538132473,Instagram,Spoken English,Lost,True,,
+CE0174,2026-06-08,Spandana Goud,Girl,Krishna Goud,9159390291,Walk-in,EAMCET MPC,Lost,False,,
+CE0175,2026-06-08,Pallavi Naidu,Girl,Raju Naidu,8943508895,Walk-in,TSPSC Group-2,Admitted,True,,CA2090
+CE0176,2026-06-08,Vaishnavi Gupta,Girl,Kumaraswamy Gupta,8024804165,Pamphlet,NEET BiPC,Lost,False,,
+CE0177,2026-06-09,Sai Charan Netha,Boy,Suresh Netha,9729129268,WhatsApp,Spoken English,Follow-up,False,2026-12-16,
+CE0178,2026-06-09,Swathi Mudiraj,Girl,Raju Mudiraj,8340480313,Pamphlet,TSPSC Group-2,Admitted,True,,CA2091
+CE0179,2026-06-10,Mounika Rathod,Girl,Suresh Rathod,8415546470,Pamphlet,JEE Mains,Lost,True,,
+CE0180,2026-06-10,Siddharth Chary,Boy,Ravinder Chary,8105320378,Walk-in,EAMCET MPC,Follow-up,False,2026-12-16,
+CE0181,2026-06-10,Mounika Gupta,Girl,Ramesh Gupta,9701121813,WhatsApp,EAMCET MPC,Follow-up,False,2026-12-13,
+CE0182,2026-06-11,Divya Chowdary,Girl,Ramesh Chowdary,7177135029,Parent referral,JEE Mains,Admitted,True,,CA2092
+CE0183,2026-06-12,Shiva Chowdary,Boy,Shankar Chowdary,9070054033,Pamphlet,EAMCET MPC,Lost,False,,
+CE0184,2026-06-12,Keerthana Shetty,Girl,Mohan Shetty,9569021760,Parent referral,EAMCET MPC,Lost,False,,
+CE0185,2026-06-12,Sravya Kumar,Girl,Kumaraswamy Kumar,8525451939,Pamphlet,JEE Mains,Lost,False,,
+CE0186,2026-06-12,Pranathi Chary,Girl,Kumaraswamy Chary,9420310658,WhatsApp,TSPSC Group-2,Lost,True,,
+CE0187,2026-06-13,Nikhil Goud,Boy,Ramulu Goud,9720356203,Parent referral,EAMCET MPC,Admitted,True,,CA2093
+CE0188,2026-06-13,Nikhil Goud,Boy,Ravinder Goud,8285846714,Walk-in,Spoken English,Admitted,True,,CA2094
+CE0189,2026-06-13,Sahithi Raju,Girl,Kishan Raju,7169630939,Instagram,EAMCET MPC,Admitted,True,,CA2095
+CE0190,2026-06-14,Uday Netha,Boy,Srinivas Netha,8175432818,WhatsApp,EAMCET MPC,Lost,False,,
+CE0191,2026-06-15,Karthik Achari,Boy,Mallesh Achari,7642738456,Walk-in,JEE Mains,Lost,False,,
+CE0192,2026-06-16,Pallavi Mudiraj,Girl,Kumaraswamy Mudiraj,9024740514,Parent referral,EAMCET MPC,Visited,True,2026-12-14,
+CE0193,2026-06-16,Likhitha Rao,Girl,Odelu Rao,9941348751,Instagram,EAMCET MPC,Follow-up,False,2026-12-16,
+CE0194,2026-06-16,Ganesh Yadav,Boy,Mohan Yadav,7283729489,Pamphlet,JEE Mains,Lost,False,,
+CE0195,2026-06-16,Sushma Rao,Girl,Prakash Rao,9345360824,WhatsApp,JEE Mains,Admitted,True,,CA2096
+CE0196,2026-06-18,Sathvik Kumar,Boy,Suresh Kumar,9670471842,Parent referral,EAMCET MPC,Admitted,True,,CA2097
+CE0197,2026-06-18,Anusha Reddy,Girl,Krishna Reddy,9703340786,WhatsApp,JEE Mains,Admitted,True,,CA2098
+CE0198,2026-06-18,Jyothi Mudiraj,Girl,Sudhakar Mudiraj,9015655669,Pamphlet,JEE Mains,Follow-up,False,2026-12-13,
+CE0199,2026-06-19,Tejaswini Chary,Girl,Srinivas Chary,7370056775,Parent referral,JEE Mains,Admitted,True,,CA2099
+CE0200,2026-06-19,Chaitanya Sharma,Boy,Mallesh Sharma,9140421561,Walk-in,TSPSC Group-2,Admitted,True,,CA2100
+CE0201,2026-06-20,Shiva Chary,Boy,Anjaiah Chary,8247427398,Instagram,Spoken English,Lost,False,,
+CE0202,2026-06-20,Naveen Chowdary,Boy,Sudhakar Chowdary,9410341853,Parent referral,JEE Mains,Admitted,True,,CA2101
+CE0203,2026-06-21,Varun Chowdary,Boy,Mohan Chowdary,8052182538,Parent referral,TSPSC Group-2,Admitted,True,,CA2102
+CE0204,2026-06-21,Sneha Rao,Girl,Chandraiah Rao,9831595232,Walk-in,EAMCET MPC,Admitted,True,,CA2103
+CE0205,2026-06-22,Manikanta Gupta,Boy,Yadagiri Gupta,8602090700,Pamphlet,Spoken English,Lost,True,,
+CE0206,2026-06-22,Jyothi Shetty,Girl,Rajender Shetty,8582993100,Walk-in,EAMCET MPC,Admitted,True,,CA2104
+CE0207,2026-06-22,Sushma Gupta,Girl,Ramulu Gupta,7109102893,Instagram,Spoken English,Lost,True,,
+CE0208,2026-06-22,Meghana Patel,Girl,Mohan Patel,9052399472,Pamphlet,EAMCET MPC,Follow-up,False,2026-12-19,
+CE0209,2026-06-24,Rakesh Netha,Boy,Anjaiah Netha,9905265905,Parent referral,JEE Mains,Admitted,True,,CA2105
+CE0210,2026-06-24,Anusha Rao,Girl,Ramesh Rao,7180254797,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0211,2026-06-25,Srinivas Patel,Boy,Bhaskar Patel,9958993638,Walk-in,Spoken English,Admitted,True,,CA2106
+CE0212,2026-06-26,Nandini Gupta,Girl,Suresh Gupta,7588221512,Pamphlet,EAMCET MPC,Lost,False,,
+CE0213,2026-06-27,Karthik Raju,Boy,Krishna Raju,8549463209,Instagram,EAMCET MPC,Lost,False,,
+CE0214,2026-06-27,Raju Reddy,Boy,Krishna Reddy,8352659722,Walk-in,JEE Mains,Admitted,True,,CA2107
+CE0215,2026-06-28,Karthik Mudiraj,Boy,Srinivas Mudiraj,8264317999,Walk-in,TSPSC Group-2,Lost,False,,
+CE0216,2026-06-28,Hemanth Chary,Boy,Yadagiri Chary,9663075388,Walk-in,Spoken English,Lost,False,,
+CE0217,2026-06-29,Keerthana Mudiraj,Girl,Yadagiri Mudiraj,9837281839,Pamphlet,EAMCET MPC,Lost,False,,
+CE0218,2026-06-29,Hasini Yadav,Girl,Ravinder Yadav,7173796015,WhatsApp,TSPSC Group-2,Visited,True,2026-12-15,
+CE0219,2026-06-29,Siddharth Shetty,Boy,Satyanarayana Shetty,7648306850,Walk-in,EAMCET MPC,Lost,False,,
+CE0220,2026-06-30,Hasini Yadav,Girl,Bhaskar Yadav,9810647998,Pamphlet,NEET BiPC,Admitted,True,,CA2108
+CE0221,2026-06-30,Keerthana Chowdary,Girl,Narsimha Chowdary,9525591643,Pamphlet,NEET BiPC,Admitted,True,,CA2109
+CE0222,2026-06-30,Siddharth Yadav,Boy,Rajender Yadav,9255696435,Instagram,NEET BiPC,Admitted,True,,CA2110
+CE0223,2026-07-01,Charan Raju,Boy,Kishan Raju,8899380520,Pamphlet,EAMCET MPC,Admitted,True,,CA2111
+CE0224,2026-07-02,Venkatesh Naidu,Boy,Ramesh Naidu,9957407331,Pamphlet,Spoken English,Lost,False,,
+CE0225,2026-07-02,Hemanth Shetty,Boy,Raju Shetty,8048148639,Parent referral,EAMCET MPC,Visited,True,2026-12-16,
+CE0226,2026-07-06,Yashwanth Chary,Boy,Sudhakar Chary,8971089668,Parent referral,TSPSC Group-2,Admitted,True,,CA2112
+CE0227,2026-07-08,Pavan Shetty,Boy,Chandraiah Shetty,7080433746,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0228,2026-07-08,Hemanth Sharma,Boy,Venkataiah Sharma,8038118435,Pamphlet,JEE Mains,Visited,True,2026-12-15,
+CE0229,2026-07-09,Abhiram Gupta,Boy,Yadagiri Gupta,9379943373,Pamphlet,EAMCET MPC,Admitted,True,,CA2113
+CE0230,2026-07-09,Uday Chowdary,Boy,Mallesh Chowdary,9063833043,Walk-in,JEE Mains,Lost,True,,
+CE0231,2026-07-10,Spandana Goud,Girl,Srinivas Goud,8946623995,Parent referral,EAMCET MPC,Admitted,True,,CA2114
+CE0232,2026-07-11,Rishi Goud,Boy,Suresh Goud,9052903666,Walk-in,TSPSC Group-2,Lost,True,,
+CE0233,2026-07-12,Shreya Rao,Girl,Sammaiah Rao,9846252976,Pamphlet,JEE Mains,Lost,True,,
+CE0234,2026-07-14,Vishnu Shetty,Boy,Sammaiah Shetty,7016541383,Walk-in,EAMCET MPC,Lost,False,,
+CE0235,2026-07-14,Manasa Rathod,Girl,Narsimha Rathod,9813710440,Parent referral,Spoken English,Lost,True,,
+CE0236,2026-07-16,Rakesh Gupta,Boy,Chandraiah Gupta,8682575740,WhatsApp,EAMCET MPC,Admitted,True,,CA2115
+CE0237,2026-07-17,Deepika Netha,Girl,Anjaiah Netha,9613071856,Parent referral,EAMCET MPC,Admitted,True,,CA2116
+CE0238,2026-07-19,Vishnu Sharma,Boy,Anjaiah Sharma,8412019282,Parent referral,EAMCET MPC,Admitted,True,,CA2117
+CE0239,2026-07-20,Vishnu Yadav,Boy,Suresh Yadav,8169119703,Parent referral,EAMCET MPC,Admitted,True,,CA2118
+CE0240,2026-07-20,Charan Yadav,Boy,Venkataiah Yadav,9718734080,WhatsApp,EAMCET MPC,Lost,False,,
+CE0241,2026-07-21,Deepika Varma,Girl,Ravinder Varma,9342194761,Parent referral,JEE Mains,Admitted,True,,CA2119
+CE0242,2026-07-22,Lasya Achari,Girl,Krishna Achari,8860769753,Pamphlet,EAMCET MPC,Lost,False,,
+CE0243,2026-07-23,Karthik Patel,Boy,Sudhakar Patel,9092168055,Pamphlet,NEET BiPC,Visited,True,2026-12-19,
+CE0244,2026-07-25,Sai Kiran Raju,Boy,Krishna Raju,7857097273,Parent referral,TSPSC Group-2,Lost,False,,
+CE0245,2026-07-25,Lavanya Shetty,Girl,Sudhakar Shetty,8581401813,Pamphlet,JEE Mains,Lost,False,,
+CE0246,2026-07-26,Sai Teja Babu,Boy,Sammaiah Babu,9553906733,Parent referral,NEET BiPC,Lost,True,,
+CE0247,2026-07-27,Akshaya Yadav,Girl,Shankar Yadav,9131639429,Walk-in,Spoken English,Admitted,True,,CA2120
+CE0248,2026-07-27,Harika Naidu,Girl,Narsimha Naidu,7618250668,Walk-in,TSPSC Group-2,Lost,False,,
+CE0249,2026-07-28,Jyothi Kumar,Girl,Rajender Kumar,8077580918,Pamphlet,EAMCET MPC,Lost,False,,
+CE0250,2026-08-01,Harshitha Reddy,Girl,Venkataiah Reddy,9065965790,Parent referral,EAMCET MPC,Admitted,True,,CA2121
+CE0251,2026-08-01,Vishnu Babu,Boy,Shankar Babu,7900164248,Walk-in,TSPSC Group-2,Lost,False,,
+CE0252,2026-08-02,Srinivas Patel,Boy,Anjaiah Patel,8317105800,Parent referral,EAMCET MPC,Lost,False,,
+CE0253,2026-08-04,Akshaya Netha,Girl,Ramulu Netha,9105226515,Walk-in,JEE Mains,Admitted,True,,CA2122
+CE0254,2026-08-04,Lavanya Goud,Girl,Anjaiah Goud,9017476053,Walk-in,EAMCET MPC,Lost,False,,
+CE0255,2026-08-05,Manikanta Goud,Boy,Suresh Goud,9462811911,Pamphlet,EAMCET MPC,Admitted,True,,CA2123
+CE0256,2026-08-07,Siddharth Netha,Boy,Shankar Netha,7691415545,Parent referral,JEE Mains,Lost,False,,
+CE0257,2026-08-08,Akshaya Chowdary,Girl,Yadagiri Chowdary,8396609354,Parent referral,NEET BiPC,Lost,False,,
+CE0258,2026-08-09,Abhiram Netha,Boy,Suresh Netha,8071890388,Instagram,JEE Mains,Admitted,True,,CA2124
+CE0259,2026-08-11,Vamshi Rao,Boy,Kishan Rao,7536881983,WhatsApp,TSPSC Group-2,Follow-up,False,2026-12-21,
+CE0260,2026-08-12,Anil Raju,Boy,Sammaiah Raju,8356327567,Pamphlet,JEE Mains,Admitted,True,,CA2125
+CE0261,2026-08-14,Abhiram Achari,Boy,Venkataiah Achari,7345699852,Pamphlet,Spoken English,Lost,True,,
+CE0262,2026-08-16,Swathi Sharma,Girl,Rajender Sharma,8582527912,Pamphlet,TSPSC Group-2,Admitted,True,,CA2126
+CE0263,2026-08-17,Teja Babu,Boy,Yadagiri Babu,7917248952,Walk-in,Spoken English,Admitted,True,,CA2127
+CE0264,2026-08-17,Jashwanth Rao,Boy,Raju Rao,8942873664,Pamphlet,Spoken English,Lost,False,,
+CE0265,2026-08-18,Siddharth Goud,Boy,Chandraiah Goud,8023513483,Parent referral,JEE Mains,Admitted,True,,CA2128
+CE0266,2026-08-19,Pooja Raju,Girl,Krishna Raju,9183882797,Parent referral,JEE Mains,Admitted,True,,CA2129
+CE0267,2026-08-20,Pallavi Gupta,Girl,Ravinder Gupta,9674237715,Parent referral,JEE Mains,Admitted,True,,CA2130
+CE0268,2026-08-21,Rohith Raju,Boy,Mallesh Raju,7818563851,Pamphlet,EAMCET MPC,Visited,True,2026-12-21,
+CE0269,2026-08-22,Hemanth Rao,Boy,Sammaiah Rao,9368266222,WhatsApp,Spoken English,Admitted,True,,CA2131
+CE0270,2026-08-22,Pranathi Kumar,Girl,Sammaiah Kumar,9282381282,Pamphlet,JEE Mains,Lost,False,,
+CE0271,2026-08-22,Lasya Naidu,Girl,Sammaiah Naidu,9249901220,Pamphlet,EAMCET MPC,Lost,False,,
+CE0272,2026-08-22,Varshini Reddy,Girl,Raju Reddy,7366222232,Walk-in,Spoken English,Follow-up,False,2026-12-14,
+CE0273,2026-08-23,Sai Kiran Netha,Boy,Odelu Netha,8805342039,Pamphlet,TSPSC Group-2,Lost,False,,
+CE0274,2026-08-24,Pooja Netha,Girl,Ravinder Netha,9366651358,Parent referral,TSPSC Group-2,Admitted,True,,CA2132
+CE0275,2026-08-24,Jashwanth Gupta,Boy,Yadagiri Gupta,9658643248,Walk-in,TSPSC Group-2,Admitted,True,,CA2133
+CE0276,2026-08-24,Karthik Rao,Boy,Bhaskar Rao,9761678987,Walk-in,NEET BiPC,Admitted,True,,CA2134
+CE0277,2026-08-25,Chaitanya Chowdary,Boy,Ramesh Chowdary,9064097513,Parent referral,NEET BiPC,Admitted,True,,CA2135
+CE0278,2026-08-26,Sindhu Gupta,Girl,Kumaraswamy Gupta,9342395507,Instagram,Spoken English,Visited,True,2026-12-23,
+CE0279,2026-08-26,Shiva Rathod,Boy,Kishan Rathod,9894996900,WhatsApp,TSPSC Group-2,Lost,False,,
+CE0280,2026-08-27,Divya Shetty,Girl,Srinivas Shetty,7548663372,WhatsApp,JEE Mains,Lost,True,,
+CE0281,2026-08-27,Hemanth Varma,Boy,Narsimha Varma,7870915171,Pamphlet,NEET BiPC,Lost,True,,
+CE0282,2026-08-28,Rohith Goud,Boy,Raju Goud,9274885132,Walk-in,EAMCET MPC,Admitted,True,,CA2136
+CE0283,2026-08-30,Teja Sharma,Boy,Prakash Sharma,7912515578,Parent referral,NEET BiPC,Visited,True,2026-12-17,
+CE0284,2026-08-30,Chaitanya Kumar,Boy,Mallesh Kumar,7495672871,WhatsApp,TSPSC Group-2,Admitted,True,,CA2137
+CE0285,2026-08-30,Nikhil Rathod,Boy,Venkataiah Rathod,9918298152,Parent referral,JEE Mains,Admitted,True,,CA2138
+CE0286,2026-08-31,Harika Netha,Girl,Kishan Netha,9443824924,Pamphlet,NEET BiPC,Lost,False,,
+CE0287,2026-08-31,Abhiram Netha,Boy,Venkataiah Netha,8387084206,Pamphlet,JEE Mains,Admitted,True,,CA2139
+CE0288,2026-09-01,Likhitha Mudiraj,Girl,Ramulu Mudiraj,8434501355,WhatsApp,EAMCET MPC,Lost,False,,
+CE0289,2026-09-01,Sravya Babu,Girl,Ravinder Babu,9588007674,Parent referral,JEE Mains,Admitted,True,,CA2140
+CE0290,2026-09-02,Praveen Chary,Boy,Ramulu Chary,9300812954,WhatsApp,Spoken English,Lost,False,,
+CE0291,2026-09-03,Pavan Sharma,Boy,Sudhakar Sharma,9296441229,Pamphlet,EAMCET MPC,Lost,False,,
+CE0292,2026-09-04,Sravani Netha,Girl,Narsimha Netha,7571077165,Walk-in,TSPSC Group-2,Admitted,True,,CA2141
+CE0293,2026-09-05,Geethika Mudiraj,Girl,Sudhakar Mudiraj,9514141460,Pamphlet,EAMCET MPC,Lost,False,,
+CE0294,2026-09-06,Rakesh Mudiraj,Boy,Bhaskar Mudiraj,7503684379,Walk-in,EAMCET MPC,Visited,True,2026-12-16,
+CE0295,2026-09-07,Varun Chowdary,Boy,Chandraiah Chowdary,9396011346,Walk-in,TSPSC Group-2,Admitted,True,,CA2142
+CE0296,2026-09-11,Sai Priya Goud,Girl,Mohan Goud,8329807897,Parent referral,JEE Mains,Admitted,True,,CA2143
+CE0297,2026-09-11,Harshitha Netha,Girl,Prakash Netha,7664129141,Walk-in,NEET BiPC,Lost,False,,
+CE0298,2026-09-11,Bhavana Shetty,Girl,Kishan Shetty,9723100023,Walk-in,NEET BiPC,Admitted,True,,CA2144
+CE0299,2026-09-17,Uday Gupta,Boy,Yadagiri Gupta,9532010074,Parent referral,TSPSC Group-2,Admitted,True,,CA2145
+CE0300,2026-09-17,Vishnu Babu,Boy,Anjaiah Babu,8413502837,Walk-in,TSPSC Group-2,Admitted,True,,CA2146
+CE0301,2026-09-18,Sravya Mudiraj,Girl,Bhaskar Mudiraj,9418428658,Parent referral,EAMCET MPC,Admitted,True,,CA2147
+CE0302,2026-09-20,Ramya Netha,Girl,Mohan Netha,8186980804,Pamphlet,NEET BiPC,Admitted,True,,CA2148
+CE0303,2026-09-20,Deepika Gupta,Girl,Prakash Gupta,8521607221,Pamphlet,NEET BiPC,Admitted,True,,CA2149
+CE0304,2026-09-21,Vishnu Sharma,Boy,Yadagiri Sharma,9663074330,Pamphlet,EAMCET MPC,Lost,False,,
+CE0305,2026-09-21,Pranathi Naidu,Girl,Ramulu Naidu,7394807719,Parent referral,Spoken English,Lost,True,,
+CE0306,2026-09-22,Akhil Rao,Boy,Ravinder Rao,7239686895,Parent referral,EAMCET MPC,Admitted,True,,CA2150
+CE0307,2026-09-23,Bharath Kumar,Boy,Yadagiri Kumar,8515779514,Walk-in,NEET BiPC,Admitted,True,,CA2151
+CE0308,2026-09-25,Keerthana Raju,Girl,Krishna Raju,7774235141,Pamphlet,EAMCET MPC,Lost,False,,
+CE0309,2026-09-27,Chandana Gupta,Girl,Venkataiah Gupta,8175193800,Instagram,TSPSC Group-2,Follow-up,False,2026-12-12,
+CE0310,2026-09-28,Lokesh Reddy,Boy,Mohan Reddy,7426556811,Instagram,JEE Mains,Lost,False,,
+CE0311,2026-09-30,Divya Raju,Girl,Prakash Raju,7931286832,WhatsApp,JEE Mains,Lost,False,,
+CE0312,2026-10-02,Harika Rao,Girl,Yadagiri Rao,8925998408,Walk-in,EAMCET MPC,Lost,False,,
+CE0313,2026-10-02,Rakesh Shetty,Boy,Anjaiah Shetty,8222765604,Parent referral,NEET BiPC,Admitted,True,,CA2152
+CE0314,2026-10-03,Mounika Achari,Girl,Rajender Achari,7142883106,Parent referral,EAMCET MPC,Visited,True,2026-12-21,
+CE0315,2026-10-04,Chaitanya Goud,Boy,Mohan Goud,7962399910,Walk-in,Spoken English,Admitted,True,,CA2153
+CE0316,2026-10-04,Mounika Chowdary,Girl,Narsimha Chowdary,9763953509,WhatsApp,NEET BiPC,Admitted,True,,CA2154
+CE0317,2026-10-04,Anil Gupta,Boy,Srinivas Gupta,7259476346,Walk-in,EAMCET MPC,Admitted,True,,CA2155
+CE0318,2026-10-06,Mounika Kumar,Girl,Sammaiah Kumar,7383198350,Parent referral,NEET BiPC,Follow-up,False,2026-12-21,
+CE0319,2026-10-07,Bhargavi Yadav,Girl,Satyanarayana Yadav,7039642977,Parent referral,Spoken English,Follow-up,False,2026-12-12,
+CE0320,2026-10-08,Anusha Raju,Girl,Rajender Raju,7841952522,Walk-in,EAMCET MPC,Admitted,True,,CA2156
+CE0321,2026-10-09,Swathi Achari,Girl,Mallesh Achari,9752732528,Instagram,TSPSC Group-2,Lost,False,,
+CE0322,2026-10-09,Spandana Netha,Girl,Anjaiah Netha,8726917006,Walk-in,EAMCET MPC,Admitted,True,,CA2157
+CE0323,2026-10-09,Ganesh Raju,Boy,Rajender Raju,9509258795,Parent referral,EAMCET MPC,Lost,True,,
+CE0324,2026-10-10,Deepika Mudiraj,Girl,Narsimha Mudiraj,9800938677,WhatsApp,JEE Mains,Admitted,True,,CA2158
+CE0325,2026-10-13,Rakesh Kumar,Boy,Chandraiah Kumar,9649189186,WhatsApp,JEE Mains,Lost,False,,
+CE0326,2026-10-13,Swathi Reddy,Girl,Srinivas Reddy,9451345969,Instagram,JEE Mains,Admitted,True,,CA2159
+CE0327,2026-10-14,Ramya Chowdary,Girl,Odelu Chowdary,7373386520,Pamphlet,EAMCET MPC,Admitted,True,,CA2160
+CE0328,2026-10-15,Lasya Reddy,Girl,Sammaiah Reddy,8272240325,WhatsApp,EAMCET MPC,Lost,False,,
+CE0329,2026-10-15,Sravani Chowdary,Girl,Satyanarayana Chowdary,9346673450,Pamphlet,Spoken English,Lost,False,,
+CE0330,2026-10-16,Varshini Kumar,Girl,Mohan Kumar,9943497370,Parent referral,EAMCET MPC,Lost,False,,
+CE0331,2026-10-17,Divya Patel,Girl,Odelu Patel,9330446332,Walk-in,EAMCET MPC,Lost,False,,
+CE0332,2026-10-19,Arjun Reddy,Boy,Kumaraswamy Reddy,8477420987,Walk-in,Spoken English,Admitted,True,,CA2161
+CE0333,2026-10-20,Vinay Kumar,Boy,Bhaskar Kumar,9440749298,Parent referral,EAMCET MPC,Admitted,True,,CA2162
+CE0334,2026-10-21,Charan Kumar,Boy,Krishna Kumar,9078859123,Instagram,JEE Mains,Lost,True,,
+CE0335,2026-10-24,Teja Goud,Boy,Satyanarayana Goud,9310301347,Parent referral,EAMCET MPC,Admitted,True,,CA2163
+CE0336,2026-10-25,Akhil Yadav,Boy,Mohan Yadav,8432297442,Parent referral,NEET BiPC,Admitted,True,,CA2164
+CE0337,2026-10-26,Harika Kumar,Girl,Ramesh Kumar,9649702477,Walk-in,NEET BiPC,Admitted,True,,CA2165
+CE0338,2026-10-27,Charan Yadav,Boy,Anjaiah Yadav,9575871782,Parent referral,TSPSC Group-2,Admitted,True,,CA2166
+CE0339,2026-10-28,Vaishnavi Reddy,Girl,Krishna Reddy,9054060011,Pamphlet,EAMCET MPC,Lost,False,,
+CE0340,2026-10-28,Venkatesh Patel,Boy,Rajender Patel,7773719758,Instagram,Spoken English,Lost,True,,
+CE0341,2026-10-28,Dinesh Raju,Boy,Shankar Raju,9406930140,Pamphlet,EAMCET MPC,Lost,True,,
+CE0342,2026-10-29,Sushma Chowdary,Girl,Srinivas Chowdary,8855635386,Walk-in,EAMCET MPC,Admitted,True,,CA2167
+CE0343,2026-10-29,Lokesh Mudiraj,Boy,Kishan Mudiraj,8585307075,Pamphlet,Spoken English,Lost,False,,
+CE0344,2026-10-31,Sindhu Yadav,Girl,Anjaiah Yadav,9790795563,Parent referral,JEE Mains,Admitted,True,,CA2168
+CE0345,2026-10-31,Akshaya Gupta,Girl,Ramulu Gupta,7390211353,Parent referral,Spoken English,Lost,False,,
+CE0346,2026-11-01,Hemanth Raju,Boy,Yadagiri Raju,8421655258,Parent referral,JEE Mains,Lost,True,,
+CE0347,2026-11-01,Aditya Reddy,Boy,Kishan Reddy,9199598612,Parent referral,NEET BiPC,Admitted,True,,CA2169
+CE0348,2026-11-02,Shiva Chowdary,Boy,Krishna Chowdary,9811165973,WhatsApp,EAMCET MPC,Admitted,True,,CA2170
+CE0349,2026-11-03,Sravani Yadav,Girl,Sammaiah Yadav,8932146965,Walk-in,TSPSC Group-2,Lost,False,,
+CE0350,2026-11-03,Lokesh Naidu,Boy,Kishan Naidu,9765853171,Instagram,Spoken English,Lost,True,,
+CE0351,2026-11-06,Ajay Gupta,Boy,Mohan Gupta,8556099550,Parent referral,Spoken English,Visited,True,2026-12-17,
+CE0352,2026-11-07,Varun Mudiraj,Boy,Rajender Mudiraj,9488712504,WhatsApp,TSPSC Group-2,Lost,True,,
+CE0353,2026-11-08,Praveen Chowdary,Boy,Ravinder Chowdary,9967288629,Pamphlet,NEET BiPC,Lost,False,,
+CE0354,2026-11-08,Lokesh Babu,Boy,Sammaiah Babu,8133333660,Instagram,NEET BiPC,Lost,False,,
+CE0355,2026-11-08,Ravi Teja Rathod,Boy,Mohan Rathod,9775301749,Walk-in,Spoken English,Admitted,True,,CA2171
+CE0356,2026-11-09,Vinay Chowdary,Boy,Srinivas Chowdary,8601164935,WhatsApp,Spoken English,Lost,False,,
+CE0357,2026-11-10,Ravi Teja Shetty,Boy,Chandraiah Shetty,7322998907,Pamphlet,Spoken English,Admitted,True,,CA2172
+CE0358,2026-11-10,Sathvik Gupta,Boy,Raju Gupta,9712994943,Pamphlet,JEE Mains,Visited,True,2026-12-14,
+CE0359,2026-11-10,Pavan Yadav,Boy,Suresh Yadav,8074297979,Walk-in,NEET BiPC,Lost,False,,
+CE0360,2026-11-10,Abhiram Yadav,Boy,Mohan Yadav,9379103922,WhatsApp,EAMCET MPC,Admitted,True,,CA2173
+CE0361,2026-11-11,Pavan Mudiraj,Boy,Anjaiah Mudiraj,7258617465,Walk-in,EAMCET MPC,Visited,True,2026-12-16,
+CE0362,2026-11-12,Deepika Shetty,Girl,Kishan Shetty,7634945945,Pamphlet,Spoken English,Admitted,True,,CA2174
+CE0363,2026-11-13,Likhitha Goud,Girl,Venkataiah Goud,9664457387,WhatsApp,JEE Mains,Lost,False,,
+CE0364,2026-11-13,Rishi Shetty,Boy,Kishan Shetty,7966375799,Instagram,NEET BiPC,Lost,False,,
+CE0365,2026-11-13,Karthik Achari,Boy,Narsimha Achari,8967548497,Walk-in,NEET BiPC,Visited,True,2026-12-16,
+CE0366,2026-11-14,Akhil Gupta,Boy,Bhaskar Gupta,9500385360,Pamphlet,JEE Mains,Lost,False,,
+CE0367,2026-11-14,Navya Mudiraj,Girl,Odelu Mudiraj,9277094149,Pamphlet,EAMCET MPC,Visited,True,2026-12-23,
+CE0368,2026-11-15,Rohith Netha,Boy,Venkataiah Netha,9104435183,Parent referral,EAMCET MPC,Admitted,True,,CA2175
+CE0369,2026-11-15,Deepika Shetty,Girl,Raju Shetty,8756955872,WhatsApp,TSPSC Group-2,Lost,True,,
+CE0370,2026-11-16,Ravi Teja Achari,Boy,Mohan Achari,9274321675,Pamphlet,EAMCET MPC,Lost,True,,
+CE0371,2026-11-16,Hemanth Yadav,Boy,Bhaskar Yadav,8629108342,Instagram,TSPSC Group-2,Lost,True,,
+CE0372,2026-11-17,Naveen Mudiraj,Boy,Narsimha Mudiraj,9110145398,Pamphlet,NEET BiPC,Lost,False,,
+CE0373,2026-11-20,Lasya Netha,Girl,Yadagiri Netha,8116228059,Pamphlet,TSPSC Group-2,Lost,True,,
+CE0374,2026-11-22,Harika Naidu,Girl,Ramesh Naidu,7588691028,WhatsApp,JEE Mains,Lost,False,,
+CE0375,2026-11-25,Varshini Babu,Girl,Venkataiah Babu,7915325948,WhatsApp,JEE Mains,Follow-up,False,2026-12-14,
+CE0376,2026-11-26,Manikanta Gupta,Boy,Sammaiah Gupta,9523478896,Walk-in,NEET BiPC,Admitted,True,,CA2176
+CE0377,2026-11-26,Venkatesh Patel,Boy,Narsimha Patel,8054041575,Pamphlet,TSPSC Group-2,Lost,True,,
+CE0378,2026-11-28,Hasini Goud,Girl,Prakash Goud,8201072963,Instagram,JEE Mains,Admitted,True,,CA2177
+CE0379,2026-11-28,Anil Kumar,Boy,Rajender Kumar,7589847668,Parent referral,EAMCET MPC,Follow-up,False,2026-12-23,
+CE0380,2026-11-30,Swathi Achari,Girl,Kumaraswamy Achari,7749292044,Pamphlet,Spoken English,Lost,False,,
+CE0381,2026-11-30,Kavya Kumar,Girl,Mohan Kumar,8569285991,Parent referral,EAMCET MPC,Visited,True,2026-12-21,
+CE0382,2026-11-30,Likhitha Netha,Girl,Bhaskar Netha,7210746667,Parent referral,JEE Mains,Follow-up,False,2026-12-12,
+CE0383,2026-12-01,Hasini Goud,Girl,Kishan Goud,7561966696,Instagram,JEE Mains,Follow-up,False,2026-12-18,
+CE0384,2026-12-01,Harshitha Chary,Girl,Ramulu Chary,9027753227,Walk-in,Spoken English,Admitted,True,,CA2178
+CE0385,2026-12-04,Bharath Patel,Boy,Suresh Patel,9976179620,Pamphlet,NEET BiPC,Admitted,True,,CA2179
+CE0386,2026-12-05,Srinivas Chowdary,Boy,Mallesh Chowdary,9717708528,Instagram,JEE Mains,Admitted,True,,CA2180
+CE0387,2026-12-06,Arjun Patel,Boy,Mallesh Patel,7276235001,Parent referral,NEET BiPC,Follow-up,False,2026-12-19,
+CE0388,2026-12-06,Sushma Achari,Girl,Shankar Achari,7522486480,Pamphlet,TSPSC Group-2,Follow-up,False,2026-12-13,
+CE0389,2026-12-07,Pranathi Babu,Girl,Satyanarayana Babu,9226736768,Pamphlet,TSPSC Group-2,Follow-up,False,2026-12-14,
+CE0390,2026-12-09,Nandini Netha,Girl,Ramesh Netha,9103249941,Walk-in,JEE Mains,Visited,True,2026-12-16,
+CE0391,2026-12-10,Sravani Sharma,Girl,Kumaraswamy Sharma,7531387758,WhatsApp,TSPSC Group-2,Follow-up,False,2026-12-19,
+CE0392,2026-12-10,Sushma Mudiraj,Girl,Sudhakar Mudiraj,9963942130,Walk-in,Spoken English,Follow-up,False,2026-12-23,
+CE0393,2026-12-11,Amrutha Yadav,Girl,Ramulu Yadav,8924667270,Walk-in,EAMCET MPC,New,False,2026-12-16,
+CE0394,2026-12-12,Shiva Varma,Boy,Ramesh Varma,8865183816,Parent referral,EAMCET MPC,New,False,2026-12-16,
+CE0395,2026-12-12,Pavan Babu,Boy,Kishan Babu,9818746824,Parent referral,JEE Mains,New,False,2026-12-21,
+CE0396,2026-12-13,Anusha Chowdary,Girl,Srinivas Chowdary,9290733344,Pamphlet,NEET BiPC,New,False,2026-12-17,
+CE0397,2026-12-13,Lavanya Mudiraj,Girl,Ramesh Mudiraj,9240675404,Parent referral,TSPSC Group-2,New,False,2026-12-16,
+CE0398,2026-12-15,Sai Charan Babu,Boy,Mallesh Babu,9233936458,Parent referral,JEE Mains,New,False,2026-12-16,
+CE0399,2026-12-15,Bhargavi Mudiraj,Girl,Narsimha Mudiraj,9766045900,Instagram,JEE Mains,New,False,2026-12-18,
+CE0400,2026-12-16,Arjun Gupta,Boy,Ravinder Gupta,8596579682,WhatsApp,JEE Mains,Follow-up,False,2026-12-14,

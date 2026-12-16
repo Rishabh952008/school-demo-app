@@ -1,0 +1,3944 @@
+student_id,item,period,due_date,amount
+DV1028,Tuition Term 1,Term 1,2026-06-15,6000
+DV1028,Tuition Term 2,Term 2,2026-10-15,6000
+DV1028,Tuition Term 3,Term 3,2027-01-15,6000
+DV1028,Transport Jun,Term 1,2026-06-05,1200
+DV1028,Transport Jul,Term 1,2026-07-05,1200
+DV1028,Transport Aug,Term 1,2026-08-05,1200
+DV1028,Transport Sep,Term 1,2026-09-05,1200
+DV1028,Transport Oct,Term 1,2026-10-05,1200
+DV1028,Transport Nov,Term 2,2026-11-05,1200
+DV1028,Transport Dec,Term 2,2026-12-05,1200
+DV1028,Transport Jan,Term 2,2027-01-05,1200
+DV1028,Transport Feb,Term 3,2027-02-05,1200
+DV1028,Transport Mar,Term 3,2027-03-05,1200
+DV1003,Tuition Term 1,Term 1,2026-06-15,6000
+DV1003,Tuition Term 2,Term 2,2026-10-15,6000
+DV1003,Tuition Term 3,Term 3,2027-01-15,6000
+DV1533,Tuition Term 1,Term 1,2026-06-15,6000
+DV1533,Tuition Term 2,Term 2,2026-10-15,6000
+DV1533,Tuition Term 3,Term 3,2027-01-15,6000
+DV1021,Tuition Term 1,Term 1,2026-06-15,6000
+DV1021,Tuition Term 2,Term 2,2026-10-15,6000
+DV1021,Tuition Term 3,Term 3,2027-01-15,6000
+DV1021,Transport Jun,Term 1,2026-06-05,1200
+DV1021,Transport Jul,Term 1,2026-07-05,1200
+DV1021,Transport Aug,Term 1,2026-08-05,1200
+DV1021,Transport Sep,Term 1,2026-09-05,1200
+DV1021,Transport Oct,Term 1,2026-10-05,1200
+DV1021,Transport Nov,Term 2,2026-11-05,1200
+DV1021,Transport Dec,Term 2,2026-12-05,1200
+DV1021,Transport Jan,Term 2,2027-01-05,1200
+DV1021,Transport Feb,Term 3,2027-02-05,1200
+DV1021,Transport Mar,Term 3,2027-03-05,1200
+DV1013,Tuition Term 1,Term 1,2026-06-15,6000
+DV1013,Tuition Term 2,Term 2,2026-10-15,6000
+DV1013,Tuition Term 3,Term 3,2027-01-15,6000
+DV1514,Tuition Term 1,Term 1,2026-06-15,6000
+DV1514,Tuition Term 2,Term 2,2026-10-15,6000
+DV1514,Tuition Term 3,Term 3,2027-01-15,6000
+DV1029,Tuition Term 1,Term 1,2026-06-15,6000
+DV1029,Tuition Term 2,Term 2,2026-10-15,6000
+DV1029,Tuition Term 3,Term 3,2027-01-15,6000
+DV1029,Transport Jun,Term 1,2026-06-05,1200
+DV1029,Transport Jul,Term 1,2026-07-05,1200
+DV1029,Transport Aug,Term 1,2026-08-05,1200
+DV1029,Transport Sep,Term 1,2026-09-05,1200
+DV1029,Transport Oct,Term 1,2026-10-05,1200
+DV1029,Transport Nov,Term 2,2026-11-05,1200
+DV1029,Transport Dec,Term 2,2026-12-05,1200
+DV1029,Transport Jan,Term 2,2027-01-05,1200
+DV1029,Transport Feb,Term 3,2027-02-05,1200
+DV1029,Transport Mar,Term 3,2027-03-05,1200
+DV1033,Tuition Term 1,Term 1,2026-06-15,6000
+DV1033,Tuition Term 2,Term 2,2026-10-15,6000
+DV1033,Tuition Term 3,Term 3,2027-01-15,6000
+DV1033,Transport Jun,Term 1,2026-06-05,1200
+DV1033,Transport Jul,Term 1,2026-07-05,1200
+DV1033,Transport Aug,Term 1,2026-08-05,1200
+DV1033,Transport Sep,Term 1,2026-09-05,1200
+DV1033,Transport Oct,Term 1,2026-10-05,1200
+DV1033,Transport Nov,Term 2,2026-11-05,1200
+DV1033,Transport Dec,Term 2,2026-12-05,1200
+DV1033,Transport Jan,Term 2,2027-01-05,1200
+DV1033,Transport Feb,Term 3,2027-02-05,1200
+DV1033,Transport Mar,Term 3,2027-03-05,1200
+DV1006,Tuition Term 1,Term 1,2026-06-15,6000
+DV1006,Tuition Term 2,Term 2,2026-10-15,6000
+DV1006,Tuition Term 3,Term 3,2027-01-15,6000
+DV1026,Tuition Term 1,Term 1,2026-06-15,6000
+DV1026,Tuition Term 2,Term 2,2026-10-15,6000
+DV1026,Tuition Term 3,Term 3,2027-01-15,6000
+DV1026,Transport Jun,Term 1,2026-06-05,1200
+DV1026,Transport Jul,Term 1,2026-07-05,1200
+DV1026,Transport Aug,Term 1,2026-08-05,1200
+DV1026,Transport Sep,Term 1,2026-09-05,1200
+DV1026,Transport Oct,Term 1,2026-10-05,1200
+DV1026,Transport Nov,Term 2,2026-11-05,1200
+DV1026,Transport Dec,Term 2,2026-12-05,1200
+DV1026,Transport Jan,Term 2,2027-01-05,1200
+DV1026,Transport Feb,Term 3,2027-02-05,1200
+DV1026,Transport Mar,Term 3,2027-03-05,1200
+DV1001,Tuition Term 1,Term 1,2026-06-15,6000
+DV1001,Tuition Term 2,Term 2,2026-10-15,6000
+DV1001,Tuition Term 3,Term 3,2027-01-15,6000
+DV1001,Transport Jun,Term 1,2026-06-05,1200
+DV1001,Transport Jul,Term 1,2026-07-05,1200
+DV1001,Transport Aug,Term 1,2026-08-05,1200
+DV1001,Transport Sep,Term 1,2026-09-05,1200
+DV1001,Transport Oct,Term 1,2026-10-05,1200
+DV1001,Transport Nov,Term 2,2026-11-05,1200
+DV1001,Transport Dec,Term 2,2026-12-05,1200
+DV1001,Transport Jan,Term 2,2027-01-05,1200
+DV1001,Transport Feb,Term 3,2027-02-05,1200
+DV1001,Transport Mar,Term 3,2027-03-05,1200
+DV1015,Tuition Term 1,Term 1,2026-06-15,6000
+DV1015,Tuition Term 2,Term 2,2026-10-15,6000
+DV1015,Tuition Term 3,Term 3,2027-01-15,6000
+DV1020,Tuition Term 1,Term 1,2026-06-15,6000
+DV1020,Tuition Term 2,Term 2,2026-10-15,6000
+DV1020,Tuition Term 3,Term 3,2027-01-15,6000
+DV1014,Tuition Term 1,Term 1,2026-06-15,6000
+DV1014,Tuition Term 2,Term 2,2026-10-15,6000
+DV1014,Tuition Term 3,Term 3,2027-01-15,6000
+DV1014,Transport Jun,Term 1,2026-06-05,1200
+DV1014,Transport Jul,Term 1,2026-07-05,1200
+DV1014,Transport Aug,Term 1,2026-08-05,1200
+DV1014,Transport Sep,Term 1,2026-09-05,1200
+DV1014,Transport Oct,Term 1,2026-10-05,1200
+DV1014,Transport Nov,Term 2,2026-11-05,1200
+DV1014,Transport Dec,Term 2,2026-12-05,1200
+DV1014,Transport Jan,Term 2,2027-01-05,1200
+DV1014,Transport Feb,Term 3,2027-02-05,1200
+DV1014,Transport Mar,Term 3,2027-03-05,1200
+DV1509,Tuition Term 1,Term 1,2026-06-15,6000
+DV1509,Tuition Term 2,Term 2,2026-10-15,6000
+DV1509,Tuition Term 3,Term 3,2027-01-15,6000
+DV1016,Tuition Term 1,Term 1,2026-06-15,6000
+DV1016,Tuition Term 2,Term 2,2026-10-15,6000
+DV1016,Tuition Term 3,Term 3,2027-01-15,6000
+DV1016,Transport Jun,Term 1,2026-06-05,1200
+DV1016,Transport Jul,Term 1,2026-07-05,1200
+DV1016,Transport Aug,Term 1,2026-08-05,1200
+DV1016,Transport Sep,Term 1,2026-09-05,1200
+DV1016,Transport Oct,Term 1,2026-10-05,1200
+DV1016,Transport Nov,Term 2,2026-11-05,1200
+DV1016,Transport Dec,Term 2,2026-12-05,1200
+DV1016,Transport Jan,Term 2,2027-01-05,1200
+DV1016,Transport Feb,Term 3,2027-02-05,1200
+DV1016,Transport Mar,Term 3,2027-03-05,1200
+DV1025,Tuition Term 1,Term 1,2026-06-15,6000
+DV1025,Tuition Term 2,Term 2,2026-10-15,6000
+DV1025,Tuition Term 3,Term 3,2027-01-15,6000
+DV1032,Tuition Term 1,Term 1,2026-06-15,6000
+DV1032,Tuition Term 2,Term 2,2026-10-15,6000
+DV1032,Tuition Term 3,Term 3,2027-01-15,6000
+DV1032,Transport Jun,Term 1,2026-06-05,1200
+DV1032,Transport Jul,Term 1,2026-07-05,1200
+DV1032,Transport Aug,Term 1,2026-08-05,1200
+DV1032,Transport Sep,Term 1,2026-09-05,1200
+DV1032,Transport Oct,Term 1,2026-10-05,1200
+DV1032,Transport Nov,Term 2,2026-11-05,1200
+DV1032,Transport Dec,Term 2,2026-12-05,1200
+DV1032,Transport Jan,Term 2,2027-01-05,1200
+DV1032,Transport Feb,Term 3,2027-02-05,1200
+DV1032,Transport Mar,Term 3,2027-03-05,1200
+DV1526,Tuition Term 1,Term 1,2026-06-15,6000
+DV1526,Tuition Term 2,Term 2,2026-10-15,6000
+DV1526,Tuition Term 3,Term 3,2027-01-15,6000
+DV1004,Tuition Term 1,Term 1,2026-06-15,6000
+DV1004,Tuition Term 2,Term 2,2026-10-15,6000
+DV1004,Tuition Term 3,Term 3,2027-01-15,6000
+DV1030,Tuition Term 1,Term 1,2026-06-15,6000
+DV1030,Tuition Term 2,Term 2,2026-10-15,6000
+DV1030,Tuition Term 3,Term 3,2027-01-15,6000
+DV1030,Transport Jun,Term 1,2026-06-05,1200
+DV1030,Transport Jul,Term 1,2026-07-05,1200
+DV1030,Transport Aug,Term 1,2026-08-05,1200
+DV1030,Transport Sep,Term 1,2026-09-05,1200
+DV1030,Transport Oct,Term 1,2026-10-05,1200
+DV1030,Transport Nov,Term 2,2026-11-05,1200
+DV1030,Transport Dec,Term 2,2026-12-05,1200
+DV1030,Transport Jan,Term 2,2027-01-05,1200
+DV1030,Transport Feb,Term 3,2027-02-05,1200
+DV1030,Transport Mar,Term 3,2027-03-05,1200
+DV1023,Tuition Term 1,Term 1,2026-06-15,6000
+DV1023,Tuition Term 2,Term 2,2026-10-15,6000
+DV1023,Tuition Term 3,Term 3,2027-01-15,6000
+DV1574,Tuition Term 1,Term 1,2026-09-09,6000
+DV1574,Tuition Term 2,Term 2,2026-10-15,6000
+DV1574,Tuition Term 3,Term 3,2027-01-15,6000
+DV1574,Transport Sep,Term 1,2026-09-09,1200
+DV1574,Transport Oct,Term 1,2026-10-05,1200
+DV1574,Transport Nov,Term 2,2026-11-05,1200
+DV1574,Transport Dec,Term 2,2026-12-05,1200
+DV1574,Transport Jan,Term 2,2027-01-05,1200
+DV1574,Transport Feb,Term 3,2027-02-05,1200
+DV1574,Transport Mar,Term 3,2027-03-05,1200
+DV1031,Tuition Term 1,Term 1,2026-06-15,6000
+DV1031,Tuition Term 2,Term 2,2026-10-15,6000
+DV1031,Tuition Term 3,Term 3,2027-01-15,6000
+DV1010,Tuition Term 1,Term 1,2026-06-15,6000
+DV1010,Tuition Term 2,Term 2,2026-10-15,6000
+DV1010,Tuition Term 3,Term 3,2027-01-15,6000
+DV1008,Tuition Term 1,Term 1,2026-06-15,6000
+DV1008,Tuition Term 2,Term 2,2026-10-15,6000
+DV1008,Tuition Term 3,Term 3,2027-01-15,6000
+DV1005,Tuition Term 1,Term 1,2026-06-15,6000
+DV1005,Tuition Term 2,Term 2,2026-10-15,6000
+DV1005,Tuition Term 3,Term 3,2027-01-15,6000
+DV1005,Transport Jun,Term 1,2026-06-05,1200
+DV1005,Transport Jul,Term 1,2026-07-05,1200
+DV1005,Transport Aug,Term 1,2026-08-05,1200
+DV1005,Transport Sep,Term 1,2026-09-05,1200
+DV1005,Transport Oct,Term 1,2026-10-05,1200
+DV1005,Transport Nov,Term 2,2026-11-05,1200
+DV1005,Transport Dec,Term 2,2026-12-05,1200
+DV1005,Transport Jan,Term 2,2027-01-05,1200
+DV1005,Transport Feb,Term 3,2027-02-05,1200
+DV1005,Transport Mar,Term 3,2027-03-05,1200
+DV1560,Tuition Term 1,Term 1,2026-07-01,6000
+DV1560,Tuition Term 2,Term 2,2026-10-15,6000
+DV1560,Tuition Term 3,Term 3,2027-01-15,6000
+DV1560,Transport Jul,Term 1,2026-07-05,1200
+DV1560,Transport Aug,Term 1,2026-08-05,1200
+DV1560,Transport Sep,Term 1,2026-09-05,1200
+DV1560,Transport Oct,Term 1,2026-10-05,1200
+DV1560,Transport Nov,Term 2,2026-11-05,1200
+DV1560,Transport Dec,Term 2,2026-12-05,1200
+DV1560,Transport Jan,Term 2,2027-01-05,1200
+DV1560,Transport Feb,Term 3,2027-02-05,1200
+DV1560,Transport Mar,Term 3,2027-03-05,1200
+DV1018,Tuition Term 1,Term 1,2026-06-15,6000
+DV1018,Tuition Term 2,Term 2,2026-10-15,6000
+DV1018,Tuition Term 3,Term 3,2027-01-15,6000
+DV1018,Transport Jun,Term 1,2026-06-05,1200
+DV1018,Transport Jul,Term 1,2026-07-05,1200
+DV1018,Transport Aug,Term 1,2026-08-05,1200
+DV1018,Transport Sep,Term 1,2026-09-05,1200
+DV1018,Transport Oct,Term 1,2026-10-05,1200
+DV1018,Transport Nov,Term 2,2026-11-05,1200
+DV1018,Transport Dec,Term 2,2026-12-05,1200
+DV1018,Transport Jan,Term 2,2027-01-05,1200
+DV1018,Transport Feb,Term 3,2027-02-05,1200
+DV1018,Transport Mar,Term 3,2027-03-05,1200
+DV1007,Tuition Term 1,Term 1,2026-06-15,6000
+DV1007,Tuition Term 2,Term 2,2026-10-15,6000
+DV1007,Tuition Term 3,Term 3,2027-01-15,6000
+DV1007,Transport Jun,Term 1,2026-06-05,1200
+DV1007,Transport Jul,Term 1,2026-07-05,1200
+DV1007,Transport Aug,Term 1,2026-08-05,1200
+DV1007,Transport Sep,Term 1,2026-09-05,1200
+DV1007,Transport Oct,Term 1,2026-10-05,1200
+DV1007,Transport Nov,Term 2,2026-11-05,1200
+DV1007,Transport Dec,Term 2,2026-12-05,1200
+DV1007,Transport Jan,Term 2,2027-01-05,1200
+DV1007,Transport Feb,Term 3,2027-02-05,1200
+DV1007,Transport Mar,Term 3,2027-03-05,1200
+DV1027,Tuition Term 1,Term 1,2026-06-15,6000
+DV1027,Tuition Term 2,Term 2,2026-10-15,6000
+DV1027,Tuition Term 3,Term 3,2027-01-15,6000
+DV1027,Transport Jun,Term 1,2026-06-05,1200
+DV1027,Transport Jul,Term 1,2026-07-05,1200
+DV1027,Transport Aug,Term 1,2026-08-05,1200
+DV1027,Transport Sep,Term 1,2026-09-05,1200
+DV1027,Transport Oct,Term 1,2026-10-05,1200
+DV1027,Transport Nov,Term 2,2026-11-05,1200
+DV1027,Transport Dec,Term 2,2026-12-05,1200
+DV1027,Transport Jan,Term 2,2027-01-05,1200
+DV1027,Transport Feb,Term 3,2027-02-05,1200
+DV1027,Transport Mar,Term 3,2027-03-05,1200
+DV1012,Tuition Term 1,Term 1,2026-06-15,6000
+DV1012,Tuition Term 2,Term 2,2026-10-15,6000
+DV1012,Tuition Term 3,Term 3,2027-01-15,6000
+DV1012,Transport Jun,Term 1,2026-06-05,1200
+DV1012,Transport Jul,Term 1,2026-07-05,1200
+DV1012,Transport Aug,Term 1,2026-08-05,1200
+DV1012,Transport Sep,Term 1,2026-09-05,1200
+DV1012,Transport Oct,Term 1,2026-10-05,1200
+DV1012,Transport Nov,Term 2,2026-11-05,1200
+DV1012,Transport Dec,Term 2,2026-12-05,1200
+DV1012,Transport Jan,Term 2,2027-01-05,1200
+DV1012,Transport Feb,Term 3,2027-02-05,1200
+DV1012,Transport Mar,Term 3,2027-03-05,1200
+DV1035,Tuition Term 1,Term 1,2026-06-15,6000
+DV1035,Tuition Term 2,Term 2,2026-10-15,6000
+DV1035,Tuition Term 3,Term 3,2027-01-15,6000
+DV1550,Tuition Term 1,Term 1,2026-06-15,6000
+DV1550,Tuition Term 2,Term 2,2026-10-15,6000
+DV1550,Tuition Term 3,Term 3,2027-01-15,6000
+DV1530,Tuition Term 1,Term 1,2026-06-15,6000
+DV1530,Tuition Term 2,Term 2,2026-10-15,6000
+DV1530,Tuition Term 3,Term 3,2027-01-15,6000
+DV1024,Tuition Term 1,Term 1,2026-06-15,6000
+DV1024,Tuition Term 2,Term 2,2026-10-15,6000
+DV1024,Tuition Term 3,Term 3,2027-01-15,6000
+DV1537,Tuition Term 1,Term 1,2026-06-15,6000
+DV1537,Tuition Term 2,Term 2,2026-10-15,6000
+DV1537,Tuition Term 3,Term 3,2027-01-15,6000
+DV1537,Transport Jun,Term 1,2026-06-05,1200
+DV1537,Transport Jul,Term 1,2026-07-05,1200
+DV1537,Transport Aug,Term 1,2026-08-05,1200
+DV1537,Transport Sep,Term 1,2026-09-05,1200
+DV1537,Transport Oct,Term 1,2026-10-05,1200
+DV1537,Transport Nov,Term 2,2026-11-05,1200
+DV1537,Transport Dec,Term 2,2026-12-05,1200
+DV1537,Transport Jan,Term 2,2027-01-05,1200
+DV1537,Transport Feb,Term 3,2027-02-05,1200
+DV1537,Transport Mar,Term 3,2027-03-05,1200
+DV1034,Tuition Term 1,Term 1,2026-06-15,6000
+DV1034,Tuition Term 2,Term 2,2026-10-15,6000
+DV1034,Tuition Term 3,Term 3,2027-01-15,6000
+DV1002,Tuition Term 1,Term 1,2026-06-15,6000
+DV1002,Tuition Term 2,Term 2,2026-10-15,6000
+DV1002,Tuition Term 3,Term 3,2027-01-15,6000
+DV1568,Tuition Term 1,Term 1,2026-08-14,6000
+DV1568,Tuition Term 2,Term 2,2026-10-15,6000
+DV1568,Tuition Term 3,Term 3,2027-01-15,6000
+DV1017,Tuition Term 1,Term 1,2026-06-15,6000
+DV1017,Tuition Term 2,Term 2,2026-10-15,6000
+DV1017,Tuition Term 3,Term 3,2027-01-15,6000
+DV1017,Transport Jun,Term 1,2026-06-05,1200
+DV1017,Transport Jul,Term 1,2026-07-05,1200
+DV1017,Transport Aug,Term 1,2026-08-05,1200
+DV1017,Transport Sep,Term 1,2026-09-05,1200
+DV1017,Transport Oct,Term 1,2026-10-05,1200
+DV1017,Transport Nov,Term 2,2026-11-05,1200
+DV1017,Transport Dec,Term 2,2026-12-05,1200
+DV1017,Transport Jan,Term 2,2027-01-05,1200
+DV1017,Transport Feb,Term 3,2027-02-05,1200
+DV1017,Transport Mar,Term 3,2027-03-05,1200
+DV1019,Tuition Term 1,Term 1,2026-06-15,6000
+DV1019,Tuition Term 2,Term 2,2026-10-15,6000
+DV1019,Tuition Term 3,Term 3,2027-01-15,6000
+DV1513,Tuition Term 1,Term 1,2026-06-15,6000
+DV1513,Tuition Term 2,Term 2,2026-10-15,6000
+DV1513,Tuition Term 3,Term 3,2027-01-15,6000
+DV1502,Tuition Term 1,Term 1,2026-06-15,6000
+DV1502,Tuition Term 2,Term 2,2026-10-15,6000
+DV1502,Tuition Term 3,Term 3,2027-01-15,6000
+DV1567,Tuition Term 1,Term 1,2026-08-01,6000
+DV1567,Tuition Term 2,Term 2,2026-10-15,6000
+DV1567,Tuition Term 3,Term 3,2027-01-15,6000
+DV1009,Tuition Term 1,Term 1,2026-06-15,6000
+DV1009,Tuition Term 2,Term 2,2026-10-15,6000
+DV1009,Tuition Term 3,Term 3,2027-01-15,6000
+DV1009,Transport Jun,Term 1,2026-06-05,1200
+DV1009,Transport Jul,Term 1,2026-07-05,1200
+DV1009,Transport Aug,Term 1,2026-08-05,1200
+DV1009,Transport Sep,Term 1,2026-09-05,1200
+DV1009,Transport Oct,Term 1,2026-10-05,1200
+DV1009,Transport Nov,Term 2,2026-11-05,1200
+DV1009,Transport Dec,Term 2,2026-12-05,1200
+DV1009,Transport Jan,Term 2,2027-01-05,1200
+DV1009,Transport Feb,Term 3,2027-02-05,1200
+DV1009,Transport Mar,Term 3,2027-03-05,1200
+DV1011,Tuition Term 1,Term 1,2026-06-15,6000
+DV1011,Tuition Term 2,Term 2,2026-10-15,6000
+DV1011,Tuition Term 3,Term 3,2027-01-15,6000
+DV1022,Tuition Term 1,Term 1,2026-06-15,6000
+DV1022,Tuition Term 2,Term 2,2026-10-15,6000
+DV1022,Tuition Term 3,Term 3,2027-01-15,6000
+DV1580,Tuition Term 2,Term 2,2026-11-22,6500
+DV1580,Tuition Term 3,Term 3,2027-01-15,6500
+DV1566,Tuition Term 1,Term 1,2026-08-03,6500
+DV1566,Tuition Term 2,Term 2,2026-10-15,6500
+DV1566,Tuition Term 3,Term 3,2027-01-15,6500
+DV1566,Transport Aug,Term 1,2026-08-05,1200
+DV1566,Transport Sep,Term 1,2026-09-05,1200
+DV1566,Transport Oct,Term 1,2026-10-05,1200
+DV1566,Transport Nov,Term 2,2026-11-05,1200
+DV1566,Transport Dec,Term 2,2026-12-05,1200
+DV1566,Transport Jan,Term 2,2027-01-05,1200
+DV1566,Transport Feb,Term 3,2027-02-05,1200
+DV1566,Transport Mar,Term 3,2027-03-05,1200
+DV1582,Tuition Term 2,Term 2,2026-11-27,6500
+DV1582,Tuition Term 3,Term 3,2027-01-15,6500
+DV1050,Tuition Term 1,Term 1,2026-06-15,6500
+DV1050,Tuition Term 2,Term 2,2026-10-15,6500
+DV1050,Tuition Term 3,Term 3,2027-01-15,6500
+DV1047,Tuition Term 1,Term 1,2026-06-15,6500
+DV1047,Tuition Term 2,Term 2,2026-10-15,6500
+DV1047,Tuition Term 3,Term 3,2027-01-15,6500
+DV1047,Transport Jun,Term 1,2026-06-05,1200
+DV1047,Transport Jul,Term 1,2026-07-05,1200
+DV1047,Transport Aug,Term 1,2026-08-05,1200
+DV1047,Transport Sep,Term 1,2026-09-05,1200
+DV1047,Transport Oct,Term 1,2026-10-05,1200
+DV1047,Transport Nov,Term 2,2026-11-05,1200
+DV1047,Transport Dec,Term 2,2026-12-05,1200
+DV1047,Transport Jan,Term 2,2027-01-05,1200
+DV1047,Transport Feb,Term 3,2027-02-05,1200
+DV1047,Transport Mar,Term 3,2027-03-05,1200
+DV1061,Tuition Term 1,Term 1,2026-06-15,6500
+DV1061,Tuition Term 2,Term 2,2026-10-15,6500
+DV1061,Tuition Term 3,Term 3,2027-01-15,6500
+DV1061,Transport Jun,Term 1,2026-06-05,1200
+DV1061,Transport Jul,Term 1,2026-07-05,1200
+DV1061,Transport Aug,Term 1,2026-08-05,1200
+DV1061,Transport Sep,Term 1,2026-09-05,1200
+DV1061,Transport Oct,Term 1,2026-10-05,1200
+DV1061,Transport Nov,Term 2,2026-11-05,1200
+DV1061,Transport Dec,Term 2,2026-12-05,1200
+DV1061,Transport Jan,Term 2,2027-01-05,1200
+DV1061,Transport Feb,Term 3,2027-02-05,1200
+DV1061,Transport Mar,Term 3,2027-03-05,1200
+DV1505,Tuition Term 1,Term 1,2026-06-15,6500
+DV1505,Tuition Term 2,Term 2,2026-10-15,6500
+DV1505,Tuition Term 3,Term 3,2027-01-15,6500
+DV1056,Tuition Term 1,Term 1,2026-06-15,6500
+DV1056,Tuition Term 2,Term 2,2026-10-15,6500
+DV1056,Tuition Term 3,Term 3,2027-01-15,6500
+DV1044,Tuition Term 1,Term 1,2026-06-15,6500
+DV1044,Tuition Term 2,Term 2,2026-10-15,6500
+DV1044,Tuition Term 3,Term 3,2027-01-15,6500
+DV1044,Transport Jun,Term 1,2026-06-06,1200
+DV1044,Transport Jul,Term 1,2026-07-05,1200
+DV1044,Transport Aug,Term 1,2026-08-05,1200
+DV1044,Transport Sep,Term 1,2026-09-05,1200
+DV1044,Transport Oct,Term 1,2026-10-05,1200
+DV1044,Transport Nov,Term 2,2026-11-05,1200
+DV1044,Transport Dec,Term 2,2026-12-05,1200
+DV1044,Transport Jan,Term 2,2027-01-05,1200
+DV1044,Transport Feb,Term 3,2027-02-05,1200
+DV1044,Transport Mar,Term 3,2027-03-05,1200
+DV1558,Tuition Term 1,Term 1,2026-06-25,6500
+DV1558,Tuition Term 2,Term 2,2026-10-15,6500
+DV1558,Tuition Term 3,Term 3,2027-01-15,6500
+DV1038,Tuition Term 1,Term 1,2026-06-15,6500
+DV1038,Tuition Term 2,Term 2,2026-10-15,6500
+DV1038,Tuition Term 3,Term 3,2027-01-15,6500
+DV1038,Transport Jun,Term 1,2026-06-05,1200
+DV1038,Transport Jul,Term 1,2026-07-05,1200
+DV1038,Transport Aug,Term 1,2026-08-05,1200
+DV1038,Transport Sep,Term 1,2026-09-05,1200
+DV1038,Transport Oct,Term 1,2026-10-05,1200
+DV1038,Transport Nov,Term 2,2026-11-05,1200
+DV1038,Transport Dec,Term 2,2026-12-05,1200
+DV1038,Transport Jan,Term 2,2027-01-05,1200
+DV1038,Transport Feb,Term 3,2027-02-05,1200
+DV1038,Transport Mar,Term 3,2027-03-05,1200
+DV1512,Tuition Term 1,Term 1,2026-06-15,6500
+DV1512,Tuition Term 2,Term 2,2026-10-15,6500
+DV1512,Tuition Term 3,Term 3,2027-01-15,6500
+DV1048,Tuition Term 1,Term 1,2026-06-15,6500
+DV1048,Tuition Term 2,Term 2,2026-10-15,6500
+DV1048,Tuition Term 3,Term 3,2027-01-15,6500
+DV1057,Tuition Term 1,Term 1,2026-06-15,6500
+DV1057,Tuition Term 2,Term 2,2026-10-15,6500
+DV1057,Tuition Term 3,Term 3,2027-01-15,6500
+DV1057,Transport Jun,Term 1,2026-06-05,1200
+DV1057,Transport Jul,Term 1,2026-07-05,1200
+DV1057,Transport Aug,Term 1,2026-08-05,1200
+DV1057,Transport Sep,Term 1,2026-09-05,1200
+DV1057,Transport Oct,Term 1,2026-10-05,1200
+DV1057,Transport Nov,Term 2,2026-11-05,1200
+DV1057,Transport Dec,Term 2,2026-12-05,1200
+DV1057,Transport Jan,Term 2,2027-01-05,1200
+DV1057,Transport Feb,Term 3,2027-02-05,1200
+DV1057,Transport Mar,Term 3,2027-03-05,1200
+DV1066,Tuition Term 1,Term 1,2026-06-15,6500
+DV1066,Tuition Term 2,Term 2,2026-10-15,6500
+DV1066,Tuition Term 3,Term 3,2027-01-15,6500
+DV1066,Transport Jun,Term 1,2026-06-05,1200
+DV1066,Transport Jul,Term 1,2026-07-05,1200
+DV1066,Transport Aug,Term 1,2026-08-05,1200
+DV1066,Transport Sep,Term 1,2026-09-05,1200
+DV1066,Transport Oct,Term 1,2026-10-05,1200
+DV1066,Transport Nov,Term 2,2026-11-05,1200
+DV1066,Transport Dec,Term 2,2026-12-05,1200
+DV1066,Transport Jan,Term 2,2027-01-05,1200
+DV1066,Transport Feb,Term 3,2027-02-05,1200
+DV1066,Transport Mar,Term 3,2027-03-05,1200
+DV1053,Tuition Term 1,Term 1,2026-06-15,6500
+DV1053,Tuition Term 2,Term 2,2026-10-15,6500
+DV1053,Tuition Term 3,Term 3,2027-01-15,6500
+DV1060,Tuition Term 1,Term 1,2026-06-15,6500
+DV1060,Tuition Term 2,Term 2,2026-10-15,6500
+DV1060,Tuition Term 3,Term 3,2027-01-15,6500
+DV1570,Tuition Term 1,Term 1,2026-08-18,6500
+DV1570,Tuition Term 2,Term 2,2026-10-15,6500
+DV1570,Tuition Term 3,Term 3,2027-01-15,6500
+DV1583,Tuition Term 2,Term 2,2026-11-18,6500
+DV1583,Tuition Term 3,Term 3,2027-01-15,6500
+DV1041,Tuition Term 1,Term 1,2026-06-15,6500
+DV1041,Tuition Term 2,Term 2,2026-10-15,6500
+DV1041,Tuition Term 3,Term 3,2027-01-15,6500
+DV1544,Tuition Term 1,Term 1,2026-06-15,6500
+DV1544,Tuition Term 2,Term 2,2026-10-15,6500
+DV1544,Tuition Term 3,Term 3,2027-01-15,6500
+DV1544,Transport Jun,Term 1,2026-06-05,1200
+DV1544,Transport Jul,Term 1,2026-07-05,1200
+DV1544,Transport Aug,Term 1,2026-08-05,1200
+DV1544,Transport Sep,Term 1,2026-09-05,1200
+DV1544,Transport Oct,Term 1,2026-10-05,1200
+DV1544,Transport Nov,Term 2,2026-11-05,1200
+DV1544,Transport Dec,Term 2,2026-12-05,1200
+DV1544,Transport Jan,Term 2,2027-01-05,1200
+DV1544,Transport Feb,Term 3,2027-02-05,1200
+DV1544,Transport Mar,Term 3,2027-03-05,1200
+DV1054,Tuition Term 1,Term 1,2026-06-15,6500
+DV1054,Tuition Term 2,Term 2,2026-10-15,6500
+DV1054,Tuition Term 3,Term 3,2027-01-15,6500
+DV1037,Tuition Term 1,Term 1,2026-06-15,6500
+DV1037,Tuition Term 2,Term 2,2026-10-15,6500
+DV1037,Tuition Term 3,Term 3,2027-01-15,6500
+DV1051,Tuition Term 1,Term 1,2026-06-15,6500
+DV1051,Tuition Term 2,Term 2,2026-10-15,6500
+DV1051,Tuition Term 3,Term 3,2027-01-15,6500
+DV1535,Tuition Term 1,Term 1,2026-06-15,6500
+DV1535,Tuition Term 2,Term 2,2026-10-15,6500
+DV1535,Tuition Term 3,Term 3,2027-01-15,6500
+DV1052,Tuition Term 1,Term 1,2026-06-15,6500
+DV1052,Tuition Term 2,Term 2,2026-10-15,6500
+DV1052,Tuition Term 3,Term 3,2027-01-15,6500
+DV1052,Transport Jun,Term 1,2026-06-05,1200
+DV1052,Transport Jul,Term 1,2026-07-05,1200
+DV1052,Transport Aug,Term 1,2026-08-05,1200
+DV1052,Transport Sep,Term 1,2026-09-05,1200
+DV1052,Transport Oct,Term 1,2026-10-05,1200
+DV1052,Transport Nov,Term 2,2026-11-05,1200
+DV1052,Transport Dec,Term 2,2026-12-05,1200
+DV1052,Transport Jan,Term 2,2027-01-05,1200
+DV1052,Transport Feb,Term 3,2027-02-05,1200
+DV1052,Transport Mar,Term 3,2027-03-05,1200
+DV1046,Tuition Term 1,Term 1,2026-06-15,6500
+DV1046,Tuition Term 2,Term 2,2026-10-15,6500
+DV1046,Tuition Term 3,Term 3,2027-01-15,6500
+DV1576,Tuition Term 1,Term 1,2026-10-02,6500
+DV1576,Tuition Term 2,Term 2,2026-10-15,6500
+DV1576,Tuition Term 3,Term 3,2027-01-15,6500
+DV1058,Tuition Term 1,Term 1,2026-06-15,6500
+DV1058,Tuition Term 2,Term 2,2026-10-15,6500
+DV1058,Tuition Term 3,Term 3,2027-01-15,6500
+DV1058,Transport Jun,Term 1,2026-06-05,1200
+DV1058,Transport Jul,Term 1,2026-07-05,1200
+DV1058,Transport Aug,Term 1,2026-08-05,1200
+DV1058,Transport Sep,Term 1,2026-09-05,1200
+DV1058,Transport Oct,Term 1,2026-10-05,1200
+DV1058,Transport Nov,Term 2,2026-11-05,1200
+DV1058,Transport Dec,Term 2,2026-12-05,1200
+DV1058,Transport Jan,Term 2,2027-01-05,1200
+DV1058,Transport Feb,Term 3,2027-02-05,1200
+DV1058,Transport Mar,Term 3,2027-03-05,1200
+DV1067,Tuition Term 1,Term 1,2026-06-15,6500
+DV1067,Tuition Term 2,Term 2,2026-10-15,6500
+DV1067,Tuition Term 3,Term 3,2027-01-15,6500
+DV1062,Tuition Term 1,Term 1,2026-06-15,6500
+DV1062,Tuition Term 2,Term 2,2026-10-15,6500
+DV1062,Tuition Term 3,Term 3,2027-01-15,6500
+DV1539,Tuition Term 1,Term 1,2026-06-15,6500
+DV1539,Tuition Term 2,Term 2,2026-10-15,6500
+DV1539,Tuition Term 3,Term 3,2027-01-15,6500
+DV1059,Tuition Term 1,Term 1,2026-06-15,6500
+DV1059,Tuition Term 2,Term 2,2026-10-15,6500
+DV1059,Tuition Term 3,Term 3,2027-01-15,6500
+DV1043,Tuition Term 1,Term 1,2026-06-15,6500
+DV1043,Tuition Term 2,Term 2,2026-10-15,6500
+DV1043,Tuition Term 3,Term 3,2027-01-15,6500
+DV1049,Tuition Term 1,Term 1,2026-06-15,6500
+DV1049,Tuition Term 2,Term 2,2026-10-15,6500
+DV1049,Tuition Term 3,Term 3,2027-01-15,6500
+DV1063,Tuition Term 1,Term 1,2026-06-15,6500
+DV1063,Tuition Term 2,Term 2,2026-10-15,6500
+DV1063,Tuition Term 3,Term 3,2027-01-15,6500
+DV1036,Tuition Term 1,Term 1,2026-06-15,6500
+DV1036,Tuition Term 2,Term 2,2026-10-15,6500
+DV1036,Tuition Term 3,Term 3,2027-01-15,6500
+DV1064,Tuition Term 1,Term 1,2026-06-15,6500
+DV1064,Tuition Term 2,Term 2,2026-10-15,6500
+DV1064,Tuition Term 3,Term 3,2027-01-15,6500
+DV1045,Tuition Term 1,Term 1,2026-06-15,6500
+DV1045,Tuition Term 2,Term 2,2026-10-15,6500
+DV1045,Tuition Term 3,Term 3,2027-01-15,6500
+DV1040,Tuition Term 1,Term 1,2026-06-15,6500
+DV1040,Tuition Term 2,Term 2,2026-10-15,6500
+DV1040,Tuition Term 3,Term 3,2027-01-15,6500
+DV1040,Transport Jun,Term 1,2026-06-05,1200
+DV1040,Transport Jul,Term 1,2026-07-05,1200
+DV1040,Transport Aug,Term 1,2026-08-05,1200
+DV1040,Transport Sep,Term 1,2026-09-05,1200
+DV1040,Transport Oct,Term 1,2026-10-05,1200
+DV1040,Transport Nov,Term 2,2026-11-05,1200
+DV1040,Transport Dec,Term 2,2026-12-05,1200
+DV1040,Transport Jan,Term 2,2027-01-05,1200
+DV1040,Transport Feb,Term 3,2027-02-05,1200
+DV1040,Transport Mar,Term 3,2027-03-05,1200
+DV1039,Tuition Term 1,Term 1,2026-06-15,6500
+DV1039,Tuition Term 2,Term 2,2026-10-15,6500
+DV1039,Tuition Term 3,Term 3,2027-01-15,6500
+DV1039,Transport Jun,Term 1,2026-06-05,1200
+DV1039,Transport Jul,Term 1,2026-07-05,1200
+DV1039,Transport Aug,Term 1,2026-08-05,1200
+DV1039,Transport Sep,Term 1,2026-09-05,1200
+DV1039,Transport Oct,Term 1,2026-10-05,1200
+DV1039,Transport Nov,Term 2,2026-11-05,1200
+DV1039,Transport Dec,Term 2,2026-12-05,1200
+DV1039,Transport Jan,Term 2,2027-01-05,1200
+DV1039,Transport Feb,Term 3,2027-02-05,1200
+DV1039,Transport Mar,Term 3,2027-03-05,1200
+DV1572,Tuition Term 1,Term 1,2026-08-22,6500
+DV1572,Tuition Term 2,Term 2,2026-10-15,6500
+DV1572,Tuition Term 3,Term 3,2027-01-15,6500
+DV1523,Tuition Term 1,Term 1,2026-06-15,6500
+DV1523,Tuition Term 2,Term 2,2026-10-15,6500
+DV1523,Tuition Term 3,Term 3,2027-01-15,6500
+DV1055,Tuition Term 1,Term 1,2026-06-15,6500
+DV1055,Tuition Term 2,Term 2,2026-10-15,6500
+DV1055,Tuition Term 3,Term 3,2027-01-15,6500
+DV1065,Tuition Term 1,Term 1,2026-06-15,6500
+DV1065,Tuition Term 2,Term 2,2026-10-15,6500
+DV1065,Tuition Term 3,Term 3,2027-01-15,6500
+DV1042,Tuition Term 1,Term 1,2026-06-15,6500
+DV1042,Tuition Term 2,Term 2,2026-10-15,6500
+DV1042,Tuition Term 3,Term 3,2027-01-15,6500
+DV1087,Tuition Term 1,Term 1,2026-06-15,7000
+DV1087,Tuition Term 2,Term 2,2026-10-15,7000
+DV1087,Tuition Term 3,Term 3,2027-01-15,7000
+DV1562,Tuition Term 1,Term 1,2026-07-17,7000
+DV1562,Tuition Term 2,Term 2,2026-10-15,7000
+DV1562,Tuition Term 3,Term 3,2027-01-15,7000
+DV1552,Tuition Term 1,Term 1,2026-06-20,7000
+DV1552,Tuition Term 2,Term 2,2026-10-15,7000
+DV1552,Tuition Term 3,Term 3,2027-01-15,7000
+DV1091,Tuition Term 1,Term 1,2026-06-15,7000
+DV1091,Tuition Term 2,Term 2,2026-10-15,7000
+DV1091,Tuition Term 3,Term 3,2027-01-15,7000
+DV1096,Tuition Term 1,Term 1,2026-06-15,7000
+DV1096,Tuition Term 2,Term 2,2026-10-15,7000
+DV1096,Tuition Term 3,Term 3,2027-01-15,7000
+DV1517,Tuition Term 1,Term 1,2026-06-15,7000
+DV1517,Tuition Term 2,Term 2,2026-10-15,7000
+DV1517,Tuition Term 3,Term 3,2027-01-15,7000
+DV1086,Tuition Term 1,Term 1,2026-06-15,7000
+DV1086,Tuition Term 2,Term 2,2026-10-15,7000
+DV1086,Tuition Term 3,Term 3,2027-01-15,7000
+DV1086,Transport Jun,Term 1,2026-06-05,1200
+DV1086,Transport Jul,Term 1,2026-07-05,1200
+DV1086,Transport Aug,Term 1,2026-08-05,1200
+DV1086,Transport Sep,Term 1,2026-09-05,1200
+DV1086,Transport Oct,Term 1,2026-10-05,1200
+DV1086,Transport Nov,Term 2,2026-11-05,1200
+DV1086,Transport Dec,Term 2,2026-12-05,1200
+DV1086,Transport Jan,Term 2,2027-01-05,1200
+DV1086,Transport Feb,Term 3,2027-02-05,1200
+DV1086,Transport Mar,Term 3,2027-03-05,1200
+DV1095,Tuition Term 1,Term 1,2026-06-15,7000
+DV1095,Tuition Term 2,Term 2,2026-10-15,7000
+DV1095,Tuition Term 3,Term 3,2027-01-15,7000
+DV1085,Tuition Term 1,Term 1,2026-06-15,7000
+DV1085,Tuition Term 2,Term 2,2026-10-15,7000
+DV1085,Tuition Term 3,Term 3,2027-01-15,7000
+DV1076,Tuition Term 1,Term 1,2026-06-15,7000
+DV1076,Tuition Term 2,Term 2,2026-10-15,7000
+DV1076,Tuition Term 3,Term 3,2027-01-15,7000
+DV1083,Tuition Term 1,Term 1,2026-06-15,7000
+DV1083,Tuition Term 2,Term 2,2026-10-15,7000
+DV1083,Tuition Term 3,Term 3,2027-01-15,7000
+DV1083,Transport Jun,Term 1,2026-06-05,1200
+DV1083,Transport Jul,Term 1,2026-07-05,1200
+DV1083,Transport Aug,Term 1,2026-08-05,1200
+DV1083,Transport Sep,Term 1,2026-09-05,1200
+DV1083,Transport Oct,Term 1,2026-10-05,1200
+DV1083,Transport Nov,Term 2,2026-11-05,1200
+DV1083,Transport Dec,Term 2,2026-12-05,1200
+DV1083,Transport Jan,Term 2,2027-01-05,1200
+DV1083,Transport Feb,Term 3,2027-02-05,1200
+DV1083,Transport Mar,Term 3,2027-03-05,1200
+DV1079,Tuition Term 1,Term 1,2026-06-15,7000
+DV1079,Tuition Term 2,Term 2,2026-10-15,7000
+DV1079,Tuition Term 3,Term 3,2027-01-15,7000
+DV1098,Tuition Term 1,Term 1,2026-06-15,7000
+DV1098,Tuition Term 2,Term 2,2026-10-15,7000
+DV1098,Tuition Term 3,Term 3,2027-01-15,7000
+DV1082,Tuition Term 1,Term 1,2026-06-15,7000
+DV1082,Tuition Term 2,Term 2,2026-10-15,7000
+DV1082,Tuition Term 3,Term 3,2027-01-15,7000
+DV1082,Transport Jun,Term 1,2026-06-05,1200
+DV1082,Transport Jul,Term 1,2026-07-05,1200
+DV1082,Transport Aug,Term 1,2026-08-05,1200
+DV1082,Transport Sep,Term 1,2026-09-05,1200
+DV1082,Transport Oct,Term 1,2026-10-05,1200
+DV1082,Transport Nov,Term 2,2026-11-05,1200
+DV1082,Transport Dec,Term 2,2026-12-05,1200
+DV1082,Transport Jan,Term 2,2027-01-05,1200
+DV1082,Transport Feb,Term 3,2027-02-05,1200
+DV1082,Transport Mar,Term 3,2027-03-05,1200
+DV1100,Tuition Term 1,Term 1,2026-06-15,7000
+DV1100,Tuition Term 2,Term 2,2026-10-15,7000
+DV1100,Tuition Term 3,Term 3,2027-01-15,7000
+DV1073,Tuition Term 1,Term 1,2026-06-15,7000
+DV1073,Tuition Term 2,Term 2,2026-10-15,7000
+DV1073,Tuition Term 3,Term 3,2027-01-15,7000
+DV1101,Tuition Term 1,Term 1,2026-06-15,7000
+DV1101,Tuition Term 2,Term 2,2026-10-15,7000
+DV1101,Tuition Term 3,Term 3,2027-01-15,7000
+DV1101,Transport Jun,Term 1,2026-06-05,1200
+DV1101,Transport Jul,Term 1,2026-07-05,1200
+DV1101,Transport Aug,Term 1,2026-08-05,1200
+DV1101,Transport Sep,Term 1,2026-09-05,1200
+DV1101,Transport Oct,Term 1,2026-10-05,1200
+DV1101,Transport Nov,Term 2,2026-11-05,1200
+DV1101,Transport Dec,Term 2,2026-12-05,1200
+DV1101,Transport Jan,Term 2,2027-01-05,1200
+DV1101,Transport Feb,Term 3,2027-02-05,1200
+DV1101,Transport Mar,Term 3,2027-03-05,1200
+DV1559,Tuition Term 1,Term 1,2026-07-04,7000
+DV1559,Tuition Term 2,Term 2,2026-10-15,7000
+DV1559,Tuition Term 3,Term 3,2027-01-15,7000
+DV1559,Transport Jul,Term 1,2026-07-05,1200
+DV1559,Transport Aug,Term 1,2026-08-05,1200
+DV1559,Transport Sep,Term 1,2026-09-05,1200
+DV1559,Transport Oct,Term 1,2026-10-05,1200
+DV1559,Transport Nov,Term 2,2026-11-05,1200
+DV1559,Transport Dec,Term 2,2026-12-05,1200
+DV1559,Transport Jan,Term 2,2027-01-05,1200
+DV1559,Transport Feb,Term 3,2027-02-05,1200
+DV1559,Transport Mar,Term 3,2027-03-05,1200
+DV1070,Tuition Term 1,Term 1,2026-06-15,7000
+DV1070,Tuition Term 2,Term 2,2026-10-15,7000
+DV1070,Tuition Term 3,Term 3,2027-01-15,7000
+DV1503,Tuition Term 1,Term 1,2026-06-15,7000
+DV1503,Tuition Term 2,Term 2,2026-10-15,7000
+DV1503,Tuition Term 3,Term 3,2027-01-15,7000
+DV1503,Transport Jun,Term 1,2026-06-05,1200
+DV1503,Transport Jul,Term 1,2026-07-05,1200
+DV1503,Transport Aug,Term 1,2026-08-05,1200
+DV1503,Transport Sep,Term 1,2026-09-05,1200
+DV1503,Transport Oct,Term 1,2026-10-05,1200
+DV1503,Transport Nov,Term 2,2026-11-05,1200
+DV1503,Transport Dec,Term 2,2026-12-05,1200
+DV1503,Transport Jan,Term 2,2027-01-05,1200
+DV1503,Transport Feb,Term 3,2027-02-05,1200
+DV1503,Transport Mar,Term 3,2027-03-05,1200
+DV1090,Tuition Term 1,Term 1,2026-06-15,7000
+DV1090,Tuition Term 2,Term 2,2026-10-15,7000
+DV1090,Tuition Term 3,Term 3,2027-01-15,7000
+DV1090,Transport Jun,Term 1,2026-06-05,1200
+DV1090,Transport Jul,Term 1,2026-07-05,1200
+DV1090,Transport Aug,Term 1,2026-08-05,1200
+DV1090,Transport Sep,Term 1,2026-09-05,1200
+DV1090,Transport Oct,Term 1,2026-10-05,1200
+DV1090,Transport Nov,Term 2,2026-11-05,1200
+DV1090,Transport Dec,Term 2,2026-12-05,1200
+DV1090,Transport Jan,Term 2,2027-01-05,1200
+DV1090,Transport Feb,Term 3,2027-02-05,1200
+DV1090,Transport Mar,Term 3,2027-03-05,1200
+DV1088,Tuition Term 1,Term 1,2026-06-15,7000
+DV1088,Tuition Term 2,Term 2,2026-10-15,7000
+DV1088,Tuition Term 3,Term 3,2027-01-15,7000
+DV1549,Tuition Term 1,Term 1,2026-06-15,7000
+DV1549,Tuition Term 2,Term 2,2026-10-15,7000
+DV1549,Tuition Term 3,Term 3,2027-01-15,7000
+DV1549,Transport Jun,Term 1,2026-06-14,1200
+DV1549,Transport Jul,Term 1,2026-07-05,1200
+DV1549,Transport Aug,Term 1,2026-08-05,1200
+DV1549,Transport Sep,Term 1,2026-09-05,1200
+DV1549,Transport Oct,Term 1,2026-10-05,1200
+DV1549,Transport Nov,Term 2,2026-11-05,1200
+DV1549,Transport Dec,Term 2,2026-12-05,1200
+DV1549,Transport Jan,Term 2,2027-01-05,1200
+DV1549,Transport Feb,Term 3,2027-02-05,1200
+DV1549,Transport Mar,Term 3,2027-03-05,1200
+DV1102,Tuition Term 1,Term 1,2026-06-15,7000
+DV1102,Tuition Term 2,Term 2,2026-10-15,7000
+DV1102,Tuition Term 3,Term 3,2027-01-15,7000
+DV1097,Tuition Term 1,Term 1,2026-06-15,7000
+DV1097,Tuition Term 2,Term 2,2026-10-15,7000
+DV1097,Tuition Term 3,Term 3,2027-01-15,7000
+DV1089,Tuition Term 1,Term 1,2026-06-15,7000
+DV1089,Tuition Term 2,Term 2,2026-10-15,7000
+DV1089,Tuition Term 3,Term 3,2027-01-15,7000
+DV1084,Tuition Term 1,Term 1,2026-06-15,7000
+DV1084,Tuition Term 2,Term 2,2026-10-15,7000
+DV1084,Tuition Term 3,Term 3,2027-01-15,7000
+DV1084,Transport Jun,Term 1,2026-06-05,1200
+DV1084,Transport Jul,Term 1,2026-07-05,1200
+DV1084,Transport Aug,Term 1,2026-08-05,1200
+DV1084,Transport Sep,Term 1,2026-09-05,1200
+DV1084,Transport Oct,Term 1,2026-10-05,1200
+DV1084,Transport Nov,Term 2,2026-11-05,1200
+DV1084,Transport Dec,Term 2,2026-12-05,1200
+DV1084,Transport Jan,Term 2,2027-01-05,1200
+DV1084,Transport Feb,Term 3,2027-02-05,1200
+DV1084,Transport Mar,Term 3,2027-03-05,1200
+DV1094,Tuition Term 1,Term 1,2026-06-15,7000
+DV1094,Tuition Term 2,Term 2,2026-10-15,7000
+DV1094,Tuition Term 3,Term 3,2027-01-15,7000
+DV1074,Tuition Term 1,Term 1,2026-06-15,7000
+DV1074,Tuition Term 2,Term 2,2026-10-15,7000
+DV1074,Tuition Term 3,Term 3,2027-01-15,7000
+DV1081,Tuition Term 1,Term 1,2026-06-15,7000
+DV1081,Tuition Term 2,Term 2,2026-10-15,7000
+DV1081,Tuition Term 3,Term 3,2027-01-15,7000
+DV1081,Transport Jun,Term 1,2026-06-05,1200
+DV1081,Transport Jul,Term 1,2026-07-05,1200
+DV1081,Transport Aug,Term 1,2026-08-05,1200
+DV1081,Transport Sep,Term 1,2026-09-05,1200
+DV1081,Transport Oct,Term 1,2026-10-05,1200
+DV1081,Transport Nov,Term 2,2026-11-05,1200
+DV1081,Transport Dec,Term 2,2026-12-05,1200
+DV1081,Transport Jan,Term 2,2027-01-05,1200
+DV1081,Transport Feb,Term 3,2027-02-05,1200
+DV1081,Transport Mar,Term 3,2027-03-05,1200
+DV1075,Tuition Term 1,Term 1,2026-06-15,7000
+DV1075,Tuition Term 2,Term 2,2026-10-15,7000
+DV1075,Tuition Term 3,Term 3,2027-01-15,7000
+DV1099,Tuition Term 1,Term 1,2026-06-15,7000
+DV1099,Tuition Term 2,Term 2,2026-10-15,7000
+DV1099,Tuition Term 3,Term 3,2027-01-15,7000
+DV1099,Transport Jun,Term 1,2026-06-05,1200
+DV1099,Transport Jul,Term 1,2026-07-05,1200
+DV1099,Transport Aug,Term 1,2026-08-05,1200
+DV1099,Transport Sep,Term 1,2026-09-05,1200
+DV1099,Transport Oct,Term 1,2026-10-05,1200
+DV1099,Transport Nov,Term 2,2026-11-05,1200
+DV1099,Transport Dec,Term 2,2026-12-05,1200
+DV1099,Transport Jan,Term 2,2027-01-05,1200
+DV1099,Transport Feb,Term 3,2027-02-05,1200
+DV1099,Transport Mar,Term 3,2027-03-05,1200
+DV1071,Tuition Term 1,Term 1,2026-06-15,7000
+DV1071,Tuition Term 2,Term 2,2026-10-15,7000
+DV1071,Tuition Term 3,Term 3,2027-01-15,7000
+DV1093,Tuition Term 1,Term 1,2026-06-15,7000
+DV1093,Tuition Term 2,Term 2,2026-10-15,7000
+DV1093,Tuition Term 3,Term 3,2027-01-15,7000
+DV1093,Transport Jun,Term 1,2026-06-05,1200
+DV1093,Transport Jul,Term 1,2026-07-05,1200
+DV1093,Transport Aug,Term 1,2026-08-05,1200
+DV1093,Transport Sep,Term 1,2026-09-05,1200
+DV1093,Transport Oct,Term 1,2026-10-05,1200
+DV1093,Transport Nov,Term 2,2026-11-05,1200
+DV1093,Transport Dec,Term 2,2026-12-05,1200
+DV1093,Transport Jan,Term 2,2027-01-05,1200
+DV1093,Transport Feb,Term 3,2027-02-05,1200
+DV1093,Transport Mar,Term 3,2027-03-05,1200
+DV1521,Tuition Term 1,Term 1,2026-06-15,7000
+DV1521,Tuition Term 2,Term 2,2026-10-15,7000
+DV1521,Tuition Term 3,Term 3,2027-01-15,7000
+DV1069,Tuition Term 1,Term 1,2026-06-15,7000
+DV1069,Tuition Term 2,Term 2,2026-10-15,7000
+DV1069,Tuition Term 3,Term 3,2027-01-15,7000
+DV1072,Tuition Term 1,Term 1,2026-06-15,7000
+DV1072,Tuition Term 2,Term 2,2026-10-15,7000
+DV1072,Tuition Term 3,Term 3,2027-01-15,7000
+DV1092,Tuition Term 1,Term 1,2026-06-15,7000
+DV1092,Tuition Term 2,Term 2,2026-10-15,7000
+DV1092,Tuition Term 3,Term 3,2027-01-15,7000
+DV1581,Tuition Term 2,Term 2,2026-11-14,7000
+DV1581,Tuition Term 3,Term 3,2027-01-15,7000
+DV1581,Transport Nov,Term 2,2026-11-14,1200
+DV1581,Transport Dec,Term 2,2026-12-05,1200
+DV1581,Transport Jan,Term 2,2027-01-05,1200
+DV1581,Transport Feb,Term 3,2027-02-05,1200
+DV1581,Transport Mar,Term 3,2027-03-05,1200
+DV1573,Tuition Term 1,Term 1,2026-08-26,7000
+DV1573,Tuition Term 2,Term 2,2026-10-15,7000
+DV1573,Tuition Term 3,Term 3,2027-01-15,7000
+DV1573,Transport Aug,Term 1,2026-08-26,1200
+DV1573,Transport Sep,Term 1,2026-09-05,1200
+DV1573,Transport Oct,Term 1,2026-10-05,1200
+DV1573,Transport Nov,Term 2,2026-11-05,1200
+DV1573,Transport Dec,Term 2,2026-12-05,1200
+DV1573,Transport Jan,Term 2,2027-01-05,1200
+DV1573,Transport Feb,Term 3,2027-02-05,1200
+DV1573,Transport Mar,Term 3,2027-03-05,1200
+DV1068,Tuition Term 1,Term 1,2026-06-15,7000
+DV1068,Tuition Term 2,Term 2,2026-10-15,7000
+DV1068,Tuition Term 3,Term 3,2027-01-15,7000
+DV1077,Tuition Term 1,Term 1,2026-06-15,7000
+DV1077,Tuition Term 2,Term 2,2026-10-15,7000
+DV1077,Tuition Term 3,Term 3,2027-01-15,7000
+DV1077,Transport Jun,Term 1,2026-06-05,1200
+DV1077,Transport Jul,Term 1,2026-07-05,1200
+DV1077,Transport Aug,Term 1,2026-08-05,1200
+DV1077,Transport Sep,Term 1,2026-09-05,1200
+DV1077,Transport Oct,Term 1,2026-10-05,1200
+DV1077,Transport Nov,Term 2,2026-11-05,1200
+DV1077,Transport Dec,Term 2,2026-12-05,1200
+DV1077,Transport Jan,Term 2,2027-01-05,1200
+DV1077,Transport Feb,Term 3,2027-02-05,1200
+DV1077,Transport Mar,Term 3,2027-03-05,1200
+DV1080,Tuition Term 1,Term 1,2026-06-15,7000
+DV1080,Tuition Term 2,Term 2,2026-10-15,7000
+DV1080,Tuition Term 3,Term 3,2027-01-15,7000
+DV1500,Tuition Term 1,Term 1,2026-06-15,7000
+DV1500,Tuition Term 2,Term 2,2026-10-15,7000
+DV1500,Tuition Term 3,Term 3,2027-01-15,7000
+DV1103,Tuition Term 1,Term 1,2026-06-15,7000
+DV1103,Tuition Term 2,Term 2,2026-10-15,7000
+DV1103,Tuition Term 3,Term 3,2027-01-15,7000
+DV1103,Transport Jun,Term 1,2026-06-05,1200
+DV1103,Transport Jul,Term 1,2026-07-05,1200
+DV1103,Transport Aug,Term 1,2026-08-05,1200
+DV1103,Transport Sep,Term 1,2026-09-05,1200
+DV1103,Transport Oct,Term 1,2026-10-05,1200
+DV1103,Transport Nov,Term 2,2026-11-05,1200
+DV1103,Transport Dec,Term 2,2026-12-05,1200
+DV1103,Transport Jan,Term 2,2027-01-05,1200
+DV1103,Transport Feb,Term 3,2027-02-05,1200
+DV1103,Transport Mar,Term 3,2027-03-05,1200
+DV1078,Tuition Term 1,Term 1,2026-06-15,7000
+DV1078,Tuition Term 2,Term 2,2026-10-15,7000
+DV1078,Tuition Term 3,Term 3,2027-01-15,7000
+DV1078,Transport Jun,Term 1,2026-06-05,1200
+DV1078,Transport Jul,Term 1,2026-07-05,1200
+DV1078,Transport Aug,Term 1,2026-08-05,1200
+DV1078,Transport Sep,Term 1,2026-09-05,1200
+DV1078,Transport Oct,Term 1,2026-10-05,1200
+DV1078,Transport Nov,Term 2,2026-11-05,1200
+DV1078,Transport Dec,Term 2,2026-12-05,1200
+DV1078,Transport Jan,Term 2,2027-01-05,1200
+DV1078,Transport Feb,Term 3,2027-02-05,1200
+DV1078,Transport Mar,Term 3,2027-03-05,1200
+DV1510,Tuition Term 1,Term 1,2026-06-15,7000
+DV1510,Tuition Term 2,Term 2,2026-10-15,7000
+DV1510,Tuition Term 3,Term 3,2027-01-15,7000
+DV1121,Tuition Term 1,Term 1,2026-06-15,8000
+DV1121,Tuition Term 2,Term 2,2026-10-15,8000
+DV1121,Tuition Term 3,Term 3,2027-01-15,8000
+DV1125,Tuition Term 1,Term 1,2026-06-15,8000
+DV1125,Tuition Term 2,Term 2,2026-10-15,8000
+DV1125,Tuition Term 3,Term 3,2027-01-15,8000
+DV1125,Transport Jun,Term 1,2026-06-05,1200
+DV1125,Transport Jul,Term 1,2026-07-05,1200
+DV1125,Transport Aug,Term 1,2026-08-05,1200
+DV1125,Transport Sep,Term 1,2026-09-05,1200
+DV1125,Transport Oct,Term 1,2026-10-05,1200
+DV1125,Transport Nov,Term 2,2026-11-05,1200
+DV1125,Transport Dec,Term 2,2026-12-05,1200
+DV1125,Transport Jan,Term 2,2027-01-05,1200
+DV1125,Transport Feb,Term 3,2027-02-05,1200
+DV1125,Transport Mar,Term 3,2027-03-05,1200
+DV1106,Tuition Term 1,Term 1,2026-06-15,8000
+DV1106,Tuition Term 2,Term 2,2026-10-15,8000
+DV1106,Tuition Term 3,Term 3,2027-01-15,8000
+DV1106,Transport Jun,Term 1,2026-06-05,1200
+DV1106,Transport Jul,Term 1,2026-07-05,1200
+DV1106,Transport Aug,Term 1,2026-08-05,1200
+DV1106,Transport Sep,Term 1,2026-09-05,1200
+DV1106,Transport Oct,Term 1,2026-10-05,1200
+DV1106,Transport Nov,Term 2,2026-11-05,1200
+DV1106,Transport Dec,Term 2,2026-12-05,1200
+DV1106,Transport Jan,Term 2,2027-01-05,1200
+DV1106,Transport Feb,Term 3,2027-02-05,1200
+DV1106,Transport Mar,Term 3,2027-03-05,1200
+DV1139,Tuition Term 1,Term 1,2026-06-15,8000
+DV1139,Tuition Term 2,Term 2,2026-10-15,8000
+DV1139,Tuition Term 3,Term 3,2027-01-15,8000
+DV1142,Tuition Term 1,Term 1,2026-06-15,8000
+DV1142,Tuition Term 2,Term 2,2026-10-15,8000
+DV1142,Tuition Term 3,Term 3,2027-01-15,8000
+DV1142,Transport Jun,Term 1,2026-06-05,1200
+DV1142,Transport Jul,Term 1,2026-07-05,1200
+DV1142,Transport Aug,Term 1,2026-08-05,1200
+DV1142,Transport Sep,Term 1,2026-09-05,1200
+DV1142,Transport Oct,Term 1,2026-10-05,1200
+DV1142,Transport Nov,Term 2,2026-11-05,1200
+DV1142,Transport Dec,Term 2,2026-12-05,1200
+DV1142,Transport Jan,Term 2,2027-01-05,1200
+DV1142,Transport Feb,Term 3,2027-02-05,1200
+DV1142,Transport Mar,Term 3,2027-03-05,1200
+DV1123,Tuition Term 1,Term 1,2026-06-15,8000
+DV1123,Tuition Term 2,Term 2,2026-10-15,8000
+DV1123,Tuition Term 3,Term 3,2027-01-15,8000
+DV1123,Transport Jun,Term 1,2026-06-05,1200
+DV1123,Transport Jul,Term 1,2026-07-05,1200
+DV1123,Transport Aug,Term 1,2026-08-05,1200
+DV1123,Transport Sep,Term 1,2026-09-05,1200
+DV1123,Transport Oct,Term 1,2026-10-05,1200
+DV1123,Transport Nov,Term 2,2026-11-05,1200
+DV1123,Transport Dec,Term 2,2026-12-05,1200
+DV1123,Transport Jan,Term 2,2027-01-05,1200
+DV1123,Transport Feb,Term 3,2027-02-05,1200
+DV1123,Transport Mar,Term 3,2027-03-05,1200
+DV1116,Tuition Term 1,Term 1,2026-06-15,8000
+DV1116,Tuition Term 2,Term 2,2026-10-15,8000
+DV1116,Tuition Term 3,Term 3,2027-01-15,8000
+DV1116,Transport Jun,Term 1,2026-06-05,1200
+DV1116,Transport Jul,Term 1,2026-07-05,1200
+DV1116,Transport Aug,Term 1,2026-08-05,1200
+DV1116,Transport Sep,Term 1,2026-09-05,1200
+DV1116,Transport Oct,Term 1,2026-10-05,1200
+DV1116,Transport Nov,Term 2,2026-11-05,1200
+DV1116,Transport Dec,Term 2,2026-12-05,1200
+DV1116,Transport Jan,Term 2,2027-01-05,1200
+DV1116,Transport Feb,Term 3,2027-02-05,1200
+DV1116,Transport Mar,Term 3,2027-03-05,1200
+DV1147,Tuition Term 1,Term 1,2026-06-15,8000
+DV1147,Tuition Term 2,Term 2,2026-10-15,8000
+DV1147,Tuition Term 3,Term 3,2027-01-15,8000
+DV1575,Tuition Term 1,Term 1,2026-09-23,8000
+DV1575,Tuition Term 2,Term 2,2026-10-15,8000
+DV1575,Tuition Term 3,Term 3,2027-01-15,8000
+DV1555,Tuition Term 1,Term 1,2026-06-21,8000
+DV1555,Tuition Term 2,Term 2,2026-10-15,8000
+DV1555,Tuition Term 3,Term 3,2027-01-15,8000
+DV1126,Tuition Term 1,Term 1,2026-06-15,8000
+DV1126,Tuition Term 2,Term 2,2026-10-15,8000
+DV1126,Tuition Term 3,Term 3,2027-01-15,8000
+DV1145,Tuition Term 1,Term 1,2026-06-15,8000
+DV1145,Tuition Term 2,Term 2,2026-10-15,8000
+DV1145,Tuition Term 3,Term 3,2027-01-15,8000
+DV1145,Transport Jun,Term 1,2026-06-05,1200
+DV1145,Transport Jul,Term 1,2026-07-05,1200
+DV1145,Transport Aug,Term 1,2026-08-05,1200
+DV1145,Transport Sep,Term 1,2026-09-05,1200
+DV1145,Transport Oct,Term 1,2026-10-05,1200
+DV1145,Transport Nov,Term 2,2026-11-05,1200
+DV1145,Transport Dec,Term 2,2026-12-05,1200
+DV1145,Transport Jan,Term 2,2027-01-05,1200
+DV1145,Transport Feb,Term 3,2027-02-05,1200
+DV1145,Transport Mar,Term 3,2027-03-05,1200
+DV1144,Tuition Term 1,Term 1,2026-06-15,8000
+DV1144,Tuition Term 2,Term 2,2026-10-15,8000
+DV1144,Tuition Term 3,Term 3,2027-01-15,8000
+DV1144,Transport Jun,Term 1,2026-06-05,1200
+DV1144,Transport Jul,Term 1,2026-07-05,1200
+DV1144,Transport Aug,Term 1,2026-08-05,1200
+DV1144,Transport Sep,Term 1,2026-09-05,1200
+DV1144,Transport Oct,Term 1,2026-10-05,1200
+DV1144,Transport Nov,Term 2,2026-11-05,1200
+DV1144,Transport Dec,Term 2,2026-12-05,1200
+DV1144,Transport Jan,Term 2,2027-01-05,1200
+DV1144,Transport Feb,Term 3,2027-02-05,1200
+DV1144,Transport Mar,Term 3,2027-03-05,1200
+DV1114,Tuition Term 1,Term 1,2026-06-15,8000
+DV1114,Tuition Term 2,Term 2,2026-10-15,8000
+DV1114,Tuition Term 3,Term 3,2027-01-15,8000
+DV1114,Transport Jun,Term 1,2026-06-05,1200
+DV1114,Transport Jul,Term 1,2026-07-05,1200
+DV1114,Transport Aug,Term 1,2026-08-05,1200
+DV1114,Transport Sep,Term 1,2026-09-05,1200
+DV1114,Transport Oct,Term 1,2026-10-05,1200
+DV1114,Transport Nov,Term 2,2026-11-05,1200
+DV1114,Transport Dec,Term 2,2026-12-05,1200
+DV1114,Transport Jan,Term 2,2027-01-05,1200
+DV1114,Transport Feb,Term 3,2027-02-05,1200
+DV1114,Transport Mar,Term 3,2027-03-05,1200
+DV1127,Tuition Term 1,Term 1,2026-06-15,8000
+DV1127,Tuition Term 2,Term 2,2026-10-15,8000
+DV1127,Tuition Term 3,Term 3,2027-01-15,8000
+DV1127,Transport Jun,Term 1,2026-06-05,1200
+DV1127,Transport Jul,Term 1,2026-07-05,1200
+DV1127,Transport Aug,Term 1,2026-08-05,1200
+DV1127,Transport Sep,Term 1,2026-09-05,1200
+DV1127,Transport Oct,Term 1,2026-10-05,1200
+DV1127,Transport Nov,Term 2,2026-11-05,1200
+DV1127,Transport Dec,Term 2,2026-12-05,1200
+DV1127,Transport Jan,Term 2,2027-01-05,1200
+DV1127,Transport Feb,Term 3,2027-02-05,1200
+DV1127,Transport Mar,Term 3,2027-03-05,1200
+DV1113,Tuition Term 1,Term 1,2026-06-15,8000
+DV1113,Tuition Term 2,Term 2,2026-10-15,8000
+DV1113,Tuition Term 3,Term 3,2027-01-15,8000
+DV1113,Transport Jun,Term 1,2026-06-05,1200
+DV1113,Transport Jul,Term 1,2026-07-05,1200
+DV1113,Transport Aug,Term 1,2026-08-05,1200
+DV1113,Transport Sep,Term 1,2026-09-05,1200
+DV1113,Transport Oct,Term 1,2026-10-05,1200
+DV1113,Transport Nov,Term 2,2026-11-05,1200
+DV1113,Transport Dec,Term 2,2026-12-05,1200
+DV1113,Transport Jan,Term 2,2027-01-05,1200
+DV1113,Transport Feb,Term 3,2027-02-05,1200
+DV1113,Transport Mar,Term 3,2027-03-05,1200
+DV1146,Tuition Term 1,Term 1,2026-06-15,8000
+DV1146,Tuition Term 2,Term 2,2026-10-15,8000
+DV1146,Tuition Term 3,Term 3,2027-01-15,8000
+DV1132,Tuition Term 1,Term 1,2026-06-15,8000
+DV1132,Tuition Term 2,Term 2,2026-10-15,8000
+DV1132,Tuition Term 3,Term 3,2027-01-15,8000
+DV1143,Tuition Term 1,Term 1,2026-06-15,8000
+DV1143,Tuition Term 2,Term 2,2026-10-15,8000
+DV1143,Tuition Term 3,Term 3,2027-01-15,8000
+DV1143,Transport Jun,Term 1,2026-06-05,1200
+DV1143,Transport Jul,Term 1,2026-07-05,1200
+DV1143,Transport Aug,Term 1,2026-08-05,1200
+DV1143,Transport Sep,Term 1,2026-09-05,1200
+DV1143,Transport Oct,Term 1,2026-10-05,1200
+DV1143,Transport Nov,Term 2,2026-11-05,1200
+DV1143,Transport Dec,Term 2,2026-12-05,1200
+DV1143,Transport Jan,Term 2,2027-01-05,1200
+DV1143,Transport Feb,Term 3,2027-02-05,1200
+DV1143,Transport Mar,Term 3,2027-03-05,1200
+DV1117,Tuition Term 1,Term 1,2026-06-15,8000
+DV1117,Tuition Term 2,Term 2,2026-10-15,8000
+DV1117,Tuition Term 3,Term 3,2027-01-15,8000
+DV1118,Tuition Term 1,Term 1,2026-06-15,8000
+DV1118,Tuition Term 2,Term 2,2026-10-15,8000
+DV1118,Tuition Term 3,Term 3,2027-01-15,8000
+DV1118,Transport Jun,Term 1,2026-06-05,1200
+DV1118,Transport Jul,Term 1,2026-07-05,1200
+DV1118,Transport Aug,Term 1,2026-08-05,1200
+DV1118,Transport Sep,Term 1,2026-09-05,1200
+DV1118,Transport Oct,Term 1,2026-10-05,1200
+DV1118,Transport Nov,Term 2,2026-11-05,1200
+DV1118,Transport Dec,Term 2,2026-12-05,1200
+DV1118,Transport Jan,Term 2,2027-01-05,1200
+DV1118,Transport Feb,Term 3,2027-02-05,1200
+DV1118,Transport Mar,Term 3,2027-03-05,1200
+DV1141,Tuition Term 1,Term 1,2026-06-15,8000
+DV1141,Tuition Term 2,Term 2,2026-10-15,8000
+DV1141,Tuition Term 3,Term 3,2027-01-15,8000
+DV1104,Tuition Term 1,Term 1,2026-06-15,8000
+DV1104,Tuition Term 2,Term 2,2026-10-15,8000
+DV1104,Tuition Term 3,Term 3,2027-01-15,8000
+DV1104,Transport Jun,Term 1,2026-06-05,1200
+DV1104,Transport Jul,Term 1,2026-07-05,1200
+DV1104,Transport Aug,Term 1,2026-08-05,1200
+DV1104,Transport Sep,Term 1,2026-09-05,1200
+DV1104,Transport Oct,Term 1,2026-10-05,1200
+DV1104,Transport Nov,Term 2,2026-11-05,1200
+DV1104,Transport Dec,Term 2,2026-12-05,1200
+DV1104,Transport Jan,Term 2,2027-01-05,1200
+DV1104,Transport Feb,Term 3,2027-02-05,1200
+DV1104,Transport Mar,Term 3,2027-03-05,1200
+DV1135,Tuition Term 1,Term 1,2026-06-15,8000
+DV1135,Tuition Term 2,Term 2,2026-10-15,8000
+DV1135,Tuition Term 3,Term 3,2027-01-15,8000
+DV1105,Tuition Term 1,Term 1,2026-06-15,8000
+DV1105,Tuition Term 2,Term 2,2026-10-15,8000
+DV1105,Tuition Term 3,Term 3,2027-01-15,8000
+DV1105,Transport Jun,Term 1,2026-06-05,1200
+DV1105,Transport Jul,Term 1,2026-07-05,1200
+DV1105,Transport Aug,Term 1,2026-08-05,1200
+DV1105,Transport Sep,Term 1,2026-09-05,1200
+DV1105,Transport Oct,Term 1,2026-10-05,1200
+DV1105,Transport Nov,Term 2,2026-11-05,1200
+DV1105,Transport Dec,Term 2,2026-12-05,1200
+DV1105,Transport Jan,Term 2,2027-01-05,1200
+DV1105,Transport Feb,Term 3,2027-02-05,1200
+DV1105,Transport Mar,Term 3,2027-03-05,1200
+DV1130,Tuition Term 1,Term 1,2026-06-15,8000
+DV1130,Tuition Term 2,Term 2,2026-10-15,8000
+DV1130,Tuition Term 3,Term 3,2027-01-15,8000
+DV1108,Tuition Term 1,Term 1,2026-06-15,8000
+DV1108,Tuition Term 2,Term 2,2026-10-15,8000
+DV1108,Tuition Term 3,Term 3,2027-01-15,8000
+DV1108,Transport Jun,Term 1,2026-06-05,1200
+DV1108,Transport Jul,Term 1,2026-07-05,1200
+DV1108,Transport Aug,Term 1,2026-08-05,1200
+DV1108,Transport Sep,Term 1,2026-09-05,1200
+DV1108,Transport Oct,Term 1,2026-10-05,1200
+DV1108,Transport Nov,Term 2,2026-11-05,1200
+DV1108,Transport Dec,Term 2,2026-12-05,1200
+DV1108,Transport Jan,Term 2,2027-01-05,1200
+DV1108,Transport Feb,Term 3,2027-02-05,1200
+DV1108,Transport Mar,Term 3,2027-03-05,1200
+DV1110,Tuition Term 1,Term 1,2026-06-15,8000
+DV1110,Tuition Term 2,Term 2,2026-10-15,8000
+DV1110,Tuition Term 3,Term 3,2027-01-15,8000
+DV1115,Tuition Term 1,Term 1,2026-06-15,8000
+DV1115,Tuition Term 2,Term 2,2026-10-15,8000
+DV1115,Tuition Term 3,Term 3,2027-01-15,8000
+DV1115,Transport Jun,Term 1,2026-06-05,1200
+DV1115,Transport Jul,Term 1,2026-07-05,1200
+DV1115,Transport Aug,Term 1,2026-08-05,1200
+DV1115,Transport Sep,Term 1,2026-09-05,1200
+DV1115,Transport Oct,Term 1,2026-10-05,1200
+DV1115,Transport Nov,Term 2,2026-11-05,1200
+DV1115,Transport Dec,Term 2,2026-12-05,1200
+DV1115,Transport Jan,Term 2,2027-01-05,1200
+DV1115,Transport Feb,Term 3,2027-02-05,1200
+DV1115,Transport Mar,Term 3,2027-03-05,1200
+DV1134,Tuition Term 1,Term 1,2026-06-15,8000
+DV1134,Tuition Term 2,Term 2,2026-10-15,8000
+DV1134,Tuition Term 3,Term 3,2027-01-15,8000
+DV1134,Transport Jun,Term 1,2026-06-05,1200
+DV1134,Transport Jul,Term 1,2026-07-05,1200
+DV1134,Transport Aug,Term 1,2026-08-05,1200
+DV1134,Transport Sep,Term 1,2026-09-05,1200
+DV1134,Transport Oct,Term 1,2026-10-05,1200
+DV1134,Transport Nov,Term 2,2026-11-05,1200
+DV1134,Transport Dec,Term 2,2026-12-05,1200
+DV1134,Transport Jan,Term 2,2027-01-05,1200
+DV1134,Transport Feb,Term 3,2027-02-05,1200
+DV1134,Transport Mar,Term 3,2027-03-05,1200
+DV1119,Tuition Term 1,Term 1,2026-06-15,8000
+DV1119,Tuition Term 2,Term 2,2026-10-15,8000
+DV1119,Tuition Term 3,Term 3,2027-01-15,8000
+DV1136,Tuition Term 1,Term 1,2026-06-15,8000
+DV1136,Tuition Term 2,Term 2,2026-10-15,8000
+DV1136,Tuition Term 3,Term 3,2027-01-15,8000
+DV1136,Transport Jun,Term 1,2026-06-05,1200
+DV1136,Transport Jul,Term 1,2026-07-05,1200
+DV1136,Transport Aug,Term 1,2026-08-05,1200
+DV1136,Transport Sep,Term 1,2026-09-05,1200
+DV1136,Transport Oct,Term 1,2026-10-05,1200
+DV1136,Transport Nov,Term 2,2026-11-05,1200
+DV1136,Transport Dec,Term 2,2026-12-05,1200
+DV1136,Transport Jan,Term 2,2027-01-05,1200
+DV1136,Transport Feb,Term 3,2027-02-05,1200
+DV1136,Transport Mar,Term 3,2027-03-05,1200
+DV1112,Tuition Term 1,Term 1,2026-06-15,8000
+DV1112,Tuition Term 2,Term 2,2026-10-15,8000
+DV1112,Tuition Term 3,Term 3,2027-01-15,8000
+DV1112,Transport Jun,Term 1,2026-06-05,1200
+DV1112,Transport Jul,Term 1,2026-07-05,1200
+DV1112,Transport Aug,Term 1,2026-08-05,1200
+DV1112,Transport Sep,Term 1,2026-09-05,1200
+DV1112,Transport Oct,Term 1,2026-10-05,1200
+DV1112,Transport Nov,Term 2,2026-11-05,1200
+DV1112,Transport Dec,Term 2,2026-12-05,1200
+DV1112,Transport Jan,Term 2,2027-01-05,1200
+DV1112,Transport Feb,Term 3,2027-02-05,1200
+DV1112,Transport Mar,Term 3,2027-03-05,1200
+DV1124,Tuition Term 1,Term 1,2026-06-15,8000
+DV1124,Tuition Term 2,Term 2,2026-10-15,8000
+DV1124,Tuition Term 3,Term 3,2027-01-15,8000
+DV1124,Transport Jun,Term 1,2026-06-05,1200
+DV1124,Transport Jul,Term 1,2026-07-05,1200
+DV1124,Transport Aug,Term 1,2026-08-05,1200
+DV1124,Transport Sep,Term 1,2026-09-05,1200
+DV1124,Transport Oct,Term 1,2026-10-05,1200
+DV1124,Transport Nov,Term 2,2026-11-05,1200
+DV1124,Transport Dec,Term 2,2026-12-05,1200
+DV1124,Transport Jan,Term 2,2027-01-05,1200
+DV1124,Transport Feb,Term 3,2027-02-05,1200
+DV1124,Transport Mar,Term 3,2027-03-05,1200
+DV1122,Tuition Term 1,Term 1,2026-06-15,8000
+DV1122,Tuition Term 2,Term 2,2026-10-15,8000
+DV1122,Tuition Term 3,Term 3,2027-01-15,8000
+DV1107,Tuition Term 1,Term 1,2026-06-15,8000
+DV1107,Tuition Term 2,Term 2,2026-10-15,8000
+DV1107,Tuition Term 3,Term 3,2027-01-15,8000
+DV1107,Transport Jun,Term 1,2026-06-05,1200
+DV1107,Transport Jul,Term 1,2026-07-05,1200
+DV1107,Transport Aug,Term 1,2026-08-05,1200
+DV1107,Transport Sep,Term 1,2026-09-05,1200
+DV1107,Transport Oct,Term 1,2026-10-05,1200
+DV1107,Transport Nov,Term 2,2026-11-05,1200
+DV1107,Transport Dec,Term 2,2026-12-05,1200
+DV1107,Transport Jan,Term 2,2027-01-05,1200
+DV1107,Transport Feb,Term 3,2027-02-05,1200
+DV1107,Transport Mar,Term 3,2027-03-05,1200
+DV1111,Tuition Term 1,Term 1,2026-06-15,8000
+DV1111,Tuition Term 2,Term 2,2026-10-15,8000
+DV1111,Tuition Term 3,Term 3,2027-01-15,8000
+DV1111,Transport Jun,Term 1,2026-06-05,1200
+DV1111,Transport Jul,Term 1,2026-07-05,1200
+DV1111,Transport Aug,Term 1,2026-08-05,1200
+DV1111,Transport Sep,Term 1,2026-09-05,1200
+DV1111,Transport Oct,Term 1,2026-10-05,1200
+DV1111,Transport Nov,Term 2,2026-11-05,1200
+DV1111,Transport Dec,Term 2,2026-12-05,1200
+DV1111,Transport Jan,Term 2,2027-01-05,1200
+DV1111,Transport Feb,Term 3,2027-02-05,1200
+DV1111,Transport Mar,Term 3,2027-03-05,1200
+DV1133,Tuition Term 1,Term 1,2026-06-15,8000
+DV1133,Tuition Term 2,Term 2,2026-10-15,8000
+DV1133,Tuition Term 3,Term 3,2027-01-15,8000
+DV1131,Tuition Term 1,Term 1,2026-06-15,8000
+DV1131,Tuition Term 2,Term 2,2026-10-15,8000
+DV1131,Tuition Term 3,Term 3,2027-01-15,8000
+DV1129,Tuition Term 1,Term 1,2026-06-15,8000
+DV1129,Tuition Term 2,Term 2,2026-10-15,8000
+DV1129,Tuition Term 3,Term 3,2027-01-15,8000
+DV1129,Transport Jun,Term 1,2026-06-05,1200
+DV1129,Transport Jul,Term 1,2026-07-05,1200
+DV1129,Transport Aug,Term 1,2026-08-05,1200
+DV1129,Transport Sep,Term 1,2026-09-05,1200
+DV1129,Transport Oct,Term 1,2026-10-05,1200
+DV1129,Transport Nov,Term 2,2026-11-05,1200
+DV1129,Transport Dec,Term 2,2026-12-05,1200
+DV1129,Transport Jan,Term 2,2027-01-05,1200
+DV1129,Transport Feb,Term 3,2027-02-05,1200
+DV1129,Transport Mar,Term 3,2027-03-05,1200
+DV1138,Tuition Term 1,Term 1,2026-06-15,8000
+DV1138,Tuition Term 2,Term 2,2026-10-15,8000
+DV1138,Tuition Term 3,Term 3,2027-01-15,8000
+DV1138,Transport Jun,Term 1,2026-06-05,1200
+DV1138,Transport Jul,Term 1,2026-07-05,1200
+DV1138,Transport Aug,Term 1,2026-08-05,1200
+DV1138,Transport Sep,Term 1,2026-09-05,1200
+DV1138,Transport Oct,Term 1,2026-10-05,1200
+DV1138,Transport Nov,Term 2,2026-11-05,1200
+DV1138,Transport Dec,Term 2,2026-12-05,1200
+DV1138,Transport Jan,Term 2,2027-01-05,1200
+DV1138,Transport Feb,Term 3,2027-02-05,1200
+DV1138,Transport Mar,Term 3,2027-03-05,1200
+DV1140,Tuition Term 1,Term 1,2026-06-15,8000
+DV1140,Tuition Term 2,Term 2,2026-10-15,8000
+DV1140,Tuition Term 3,Term 3,2027-01-15,8000
+DV1137,Tuition Term 1,Term 1,2026-06-15,8000
+DV1137,Tuition Term 2,Term 2,2026-10-15,8000
+DV1137,Tuition Term 3,Term 3,2027-01-15,8000
+DV1137,Transport Jun,Term 1,2026-06-05,1200
+DV1137,Transport Jul,Term 1,2026-07-05,1200
+DV1137,Transport Aug,Term 1,2026-08-05,1200
+DV1137,Transport Sep,Term 1,2026-09-05,1200
+DV1137,Transport Oct,Term 1,2026-10-05,1200
+DV1137,Transport Nov,Term 2,2026-11-05,1200
+DV1137,Transport Dec,Term 2,2026-12-05,1200
+DV1137,Transport Jan,Term 2,2027-01-05,1200
+DV1137,Transport Feb,Term 3,2027-02-05,1200
+DV1137,Transport Mar,Term 3,2027-03-05,1200
+DV1109,Tuition Term 1,Term 1,2026-06-15,8000
+DV1109,Tuition Term 2,Term 2,2026-10-15,8000
+DV1109,Tuition Term 3,Term 3,2027-01-15,8000
+DV1128,Tuition Term 1,Term 1,2026-06-15,8000
+DV1128,Tuition Term 2,Term 2,2026-10-15,8000
+DV1128,Tuition Term 3,Term 3,2027-01-15,8000
+DV1120,Tuition Term 1,Term 1,2026-06-15,8000
+DV1120,Tuition Term 2,Term 2,2026-10-15,8000
+DV1120,Tuition Term 3,Term 3,2027-01-15,8000
+DV1520,Tuition Term 1,Term 1,2026-06-15,8000
+DV1520,Tuition Term 2,Term 2,2026-10-15,8000
+DV1520,Tuition Term 3,Term 3,2027-01-15,8000
+DV1520,Transport Jun,Term 1,2026-06-05,1200
+DV1520,Transport Jul,Term 1,2026-07-05,1200
+DV1520,Transport Aug,Term 1,2026-08-05,1200
+DV1520,Transport Sep,Term 1,2026-09-05,1200
+DV1520,Transport Oct,Term 1,2026-10-05,1200
+DV1520,Transport Nov,Term 2,2026-11-05,1200
+DV1520,Transport Dec,Term 2,2026-12-05,1200
+DV1520,Transport Jan,Term 2,2027-01-05,1200
+DV1520,Transport Feb,Term 3,2027-02-05,1200
+DV1520,Transport Mar,Term 3,2027-03-05,1200
+DV1541,Tuition Term 1,Term 1,2026-06-15,8000
+DV1541,Tuition Term 2,Term 2,2026-10-15,8000
+DV1541,Tuition Term 3,Term 3,2027-01-15,8000
+DV1541,Transport Jun,Term 1,2026-06-05,1200
+DV1541,Transport Jul,Term 1,2026-07-05,1200
+DV1541,Transport Aug,Term 1,2026-08-05,1200
+DV1541,Transport Sep,Term 1,2026-09-05,1200
+DV1541,Transport Oct,Term 1,2026-10-05,1200
+DV1541,Transport Nov,Term 2,2026-11-05,1200
+DV1541,Transport Dec,Term 2,2026-12-05,1200
+DV1541,Transport Jan,Term 2,2027-01-05,1200
+DV1541,Transport Feb,Term 3,2027-02-05,1200
+DV1541,Transport Mar,Term 3,2027-03-05,1200
+DV1173,Tuition Term 1,Term 1,2026-06-15,8700
+DV1173,Tuition Term 2,Term 2,2026-10-15,8700
+DV1173,Tuition Term 3,Term 3,2027-01-15,8700
+DV1173,Transport Jun,Term 1,2026-06-05,1200
+DV1173,Transport Jul,Term 1,2026-07-05,1200
+DV1173,Transport Aug,Term 1,2026-08-05,1200
+DV1173,Transport Sep,Term 1,2026-09-05,1200
+DV1173,Transport Oct,Term 1,2026-10-05,1200
+DV1173,Transport Nov,Term 2,2026-11-05,1200
+DV1173,Transport Dec,Term 2,2026-12-05,1200
+DV1173,Transport Jan,Term 2,2027-01-05,1200
+DV1173,Transport Feb,Term 3,2027-02-05,1200
+DV1173,Transport Mar,Term 3,2027-03-05,1200
+DV1163,Tuition Term 1,Term 1,2026-06-15,8700
+DV1163,Tuition Term 2,Term 2,2026-10-15,8700
+DV1163,Tuition Term 3,Term 3,2027-01-15,8700
+DV1159,Tuition Term 1,Term 1,2026-06-15,8700
+DV1159,Tuition Term 2,Term 2,2026-10-15,8700
+DV1159,Tuition Term 3,Term 3,2027-01-15,8700
+DV1157,Tuition Term 1,Term 1,2026-06-15,8700
+DV1157,Tuition Term 2,Term 2,2026-10-15,8700
+DV1157,Tuition Term 3,Term 3,2027-01-15,8700
+DV1174,Tuition Term 1,Term 1,2026-06-15,8700
+DV1174,Tuition Term 2,Term 2,2026-10-15,8700
+DV1174,Tuition Term 3,Term 3,2027-01-15,8700
+DV1174,Transport Jun,Term 1,2026-06-05,1200
+DV1174,Transport Jul,Term 1,2026-07-05,1200
+DV1174,Transport Aug,Term 1,2026-08-05,1200
+DV1174,Transport Sep,Term 1,2026-09-05,1200
+DV1174,Transport Oct,Term 1,2026-10-05,1200
+DV1174,Transport Nov,Term 2,2026-11-05,1200
+DV1174,Transport Dec,Term 2,2026-12-05,1200
+DV1174,Transport Jan,Term 2,2027-01-05,1200
+DV1174,Transport Feb,Term 3,2027-02-05,1200
+DV1174,Transport Mar,Term 3,2027-03-05,1200
+DV1531,Tuition Term 1,Term 1,2026-06-15,8700
+DV1531,Tuition Term 2,Term 2,2026-10-15,8700
+DV1531,Tuition Term 3,Term 3,2027-01-15,8700
+DV1160,Tuition Term 1,Term 1,2026-06-15,8700
+DV1160,Tuition Term 2,Term 2,2026-10-15,8700
+DV1160,Tuition Term 3,Term 3,2027-01-15,8700
+DV1149,Tuition Term 1,Term 1,2026-06-15,8700
+DV1149,Tuition Term 2,Term 2,2026-10-15,8700
+DV1149,Tuition Term 3,Term 3,2027-01-15,8700
+DV1155,Tuition Term 1,Term 1,2026-06-15,8700
+DV1155,Tuition Term 2,Term 2,2026-10-15,8700
+DV1155,Tuition Term 3,Term 3,2027-01-15,8700
+DV1155,Transport Jun,Term 1,2026-06-05,1200
+DV1155,Transport Jul,Term 1,2026-07-05,1200
+DV1155,Transport Aug,Term 1,2026-08-05,1200
+DV1155,Transport Sep,Term 1,2026-09-05,1200
+DV1155,Transport Oct,Term 1,2026-10-05,1200
+DV1155,Transport Nov,Term 2,2026-11-05,1200
+DV1155,Transport Dec,Term 2,2026-12-05,1200
+DV1155,Transport Jan,Term 2,2027-01-05,1200
+DV1155,Transport Feb,Term 3,2027-02-05,1200
+DV1155,Transport Mar,Term 3,2027-03-05,1200
+DV1151,Tuition Term 1,Term 1,2026-06-15,8700
+DV1151,Tuition Term 2,Term 2,2026-10-15,8700
+DV1151,Tuition Term 3,Term 3,2027-01-15,8700
+DV1151,Transport Jun,Term 1,2026-06-05,1200
+DV1151,Transport Jul,Term 1,2026-07-05,1200
+DV1151,Transport Aug,Term 1,2026-08-05,1200
+DV1151,Transport Sep,Term 1,2026-09-05,1200
+DV1151,Transport Oct,Term 1,2026-10-05,1200
+DV1151,Transport Nov,Term 2,2026-11-05,1200
+DV1151,Transport Dec,Term 2,2026-12-05,1200
+DV1151,Transport Jan,Term 2,2027-01-05,1200
+DV1151,Transport Feb,Term 3,2027-02-05,1200
+DV1151,Transport Mar,Term 3,2027-03-05,1200
+DV1152,Tuition Term 1,Term 1,2026-06-15,8700
+DV1152,Tuition Term 2,Term 2,2026-10-15,8700
+DV1152,Tuition Term 3,Term 3,2027-01-15,8700
+DV1169,Tuition Term 1,Term 1,2026-06-15,8700
+DV1169,Tuition Term 2,Term 2,2026-10-15,8700
+DV1169,Tuition Term 3,Term 3,2027-01-15,8700
+DV1156,Tuition Term 1,Term 1,2026-06-15,8700
+DV1156,Tuition Term 2,Term 2,2026-10-15,8700
+DV1156,Tuition Term 3,Term 3,2027-01-15,8700
+DV1182,Tuition Term 1,Term 1,2026-06-15,8700
+DV1182,Tuition Term 2,Term 2,2026-10-15,8700
+DV1182,Tuition Term 3,Term 3,2027-01-15,8700
+DV1162,Tuition Term 1,Term 1,2026-06-15,8700
+DV1162,Tuition Term 2,Term 2,2026-10-15,8700
+DV1162,Tuition Term 3,Term 3,2027-01-15,8700
+DV1162,Transport Jun,Term 1,2026-06-05,1200
+DV1162,Transport Jul,Term 1,2026-07-05,1200
+DV1162,Transport Aug,Term 1,2026-08-05,1200
+DV1162,Transport Sep,Term 1,2026-09-05,1200
+DV1162,Transport Oct,Term 1,2026-10-05,1200
+DV1162,Transport Nov,Term 2,2026-11-05,1200
+DV1162,Transport Dec,Term 2,2026-12-05,1200
+DV1162,Transport Jan,Term 2,2027-01-05,1200
+DV1162,Transport Feb,Term 3,2027-02-05,1200
+DV1162,Transport Mar,Term 3,2027-03-05,1200
+DV1181,Tuition Term 1,Term 1,2026-06-15,8700
+DV1181,Tuition Term 2,Term 2,2026-10-15,8700
+DV1181,Tuition Term 3,Term 3,2027-01-15,8700
+DV1165,Tuition Term 1,Term 1,2026-06-15,8700
+DV1165,Tuition Term 2,Term 2,2026-10-15,8700
+DV1165,Tuition Term 3,Term 3,2027-01-15,8700
+DV1165,Transport Jun,Term 1,2026-06-05,1200
+DV1165,Transport Jul,Term 1,2026-07-05,1200
+DV1165,Transport Aug,Term 1,2026-08-05,1200
+DV1165,Transport Sep,Term 1,2026-09-05,1200
+DV1165,Transport Oct,Term 1,2026-10-05,1200
+DV1165,Transport Nov,Term 2,2026-11-05,1200
+DV1165,Transport Dec,Term 2,2026-12-05,1200
+DV1165,Transport Jan,Term 2,2027-01-05,1200
+DV1165,Transport Feb,Term 3,2027-02-05,1200
+DV1165,Transport Mar,Term 3,2027-03-05,1200
+DV1178,Tuition Term 1,Term 1,2026-06-15,8700
+DV1178,Tuition Term 2,Term 2,2026-10-15,8700
+DV1178,Tuition Term 3,Term 3,2027-01-15,8700
+DV1178,Transport Jun,Term 1,2026-06-05,1200
+DV1178,Transport Jul,Term 1,2026-07-05,1200
+DV1178,Transport Aug,Term 1,2026-08-05,1200
+DV1178,Transport Sep,Term 1,2026-09-05,1200
+DV1178,Transport Oct,Term 1,2026-10-05,1200
+DV1178,Transport Nov,Term 2,2026-11-05,1200
+DV1178,Transport Dec,Term 2,2026-12-05,1200
+DV1178,Transport Jan,Term 2,2027-01-05,1200
+DV1178,Transport Feb,Term 3,2027-02-05,1200
+DV1178,Transport Mar,Term 3,2027-03-05,1200
+DV1171,Tuition Term 1,Term 1,2026-06-15,8700
+DV1171,Tuition Term 2,Term 2,2026-10-15,8700
+DV1171,Tuition Term 3,Term 3,2027-01-15,8700
+DV1186,Tuition Term 1,Term 1,2026-06-15,8700
+DV1186,Tuition Term 2,Term 2,2026-10-15,8700
+DV1186,Tuition Term 3,Term 3,2027-01-15,8700
+DV1186,Transport Jun,Term 1,2026-06-05,1200
+DV1186,Transport Jul,Term 1,2026-07-05,1200
+DV1186,Transport Aug,Term 1,2026-08-05,1200
+DV1186,Transport Sep,Term 1,2026-09-05,1200
+DV1186,Transport Oct,Term 1,2026-10-05,1200
+DV1186,Transport Nov,Term 2,2026-11-05,1200
+DV1186,Transport Dec,Term 2,2026-12-05,1200
+DV1186,Transport Jan,Term 2,2027-01-05,1200
+DV1186,Transport Feb,Term 3,2027-02-05,1200
+DV1186,Transport Mar,Term 3,2027-03-05,1200
+DV1150,Tuition Term 1,Term 1,2026-06-15,8700
+DV1150,Tuition Term 2,Term 2,2026-10-15,8700
+DV1150,Tuition Term 3,Term 3,2027-01-15,8700
+DV1184,Tuition Term 1,Term 1,2026-06-15,8700
+DV1184,Tuition Term 2,Term 2,2026-10-15,8700
+DV1184,Tuition Term 3,Term 3,2027-01-15,8700
+DV1185,Tuition Term 1,Term 1,2026-06-15,8700
+DV1185,Tuition Term 2,Term 2,2026-10-15,8700
+DV1185,Tuition Term 3,Term 3,2027-01-15,8700
+DV1185,Transport Jun,Term 1,2026-06-05,1200
+DV1185,Transport Jul,Term 1,2026-07-05,1200
+DV1185,Transport Aug,Term 1,2026-08-05,1200
+DV1185,Transport Sep,Term 1,2026-09-05,1200
+DV1185,Transport Oct,Term 1,2026-10-05,1200
+DV1185,Transport Nov,Term 2,2026-11-05,1200
+DV1185,Transport Dec,Term 2,2026-12-05,1200
+DV1185,Transport Jan,Term 2,2027-01-05,1200
+DV1185,Transport Feb,Term 3,2027-02-05,1200
+DV1185,Transport Mar,Term 3,2027-03-05,1200
+DV1166,Tuition Term 1,Term 1,2026-06-15,8700
+DV1166,Tuition Term 2,Term 2,2026-10-15,8700
+DV1166,Tuition Term 3,Term 3,2027-01-15,8700
+DV1172,Tuition Term 1,Term 1,2026-06-15,8700
+DV1172,Tuition Term 2,Term 2,2026-10-15,8700
+DV1172,Tuition Term 3,Term 3,2027-01-15,8700
+DV1172,Transport Jun,Term 1,2026-06-05,1200
+DV1172,Transport Jul,Term 1,2026-07-05,1200
+DV1172,Transport Aug,Term 1,2026-08-05,1200
+DV1172,Transport Sep,Term 1,2026-09-05,1200
+DV1172,Transport Oct,Term 1,2026-10-05,1200
+DV1172,Transport Nov,Term 2,2026-11-05,1200
+DV1172,Transport Dec,Term 2,2026-12-05,1200
+DV1172,Transport Jan,Term 2,2027-01-05,1200
+DV1172,Transport Feb,Term 3,2027-02-05,1200
+DV1172,Transport Mar,Term 3,2027-03-05,1200
+DV1153,Tuition Term 1,Term 1,2026-06-15,8700
+DV1153,Tuition Term 2,Term 2,2026-10-15,8700
+DV1153,Tuition Term 3,Term 3,2027-01-15,8700
+DV1148,Tuition Term 1,Term 1,2026-06-15,8700
+DV1148,Tuition Term 2,Term 2,2026-10-15,8700
+DV1148,Tuition Term 3,Term 3,2027-01-15,8700
+DV1148,Transport Jun,Term 1,2026-06-05,1200
+DV1148,Transport Jul,Term 1,2026-07-05,1200
+DV1148,Transport Aug,Term 1,2026-08-05,1200
+DV1148,Transport Sep,Term 1,2026-09-05,1200
+DV1148,Transport Oct,Term 1,2026-10-05,1200
+DV1148,Transport Nov,Term 2,2026-11-05,1200
+DV1148,Transport Dec,Term 2,2026-12-05,1200
+DV1148,Transport Jan,Term 2,2027-01-05,1200
+DV1148,Transport Feb,Term 3,2027-02-05,1200
+DV1148,Transport Mar,Term 3,2027-03-05,1200
+DV1179,Tuition Term 1,Term 1,2026-06-15,8700
+DV1179,Tuition Term 2,Term 2,2026-10-15,8700
+DV1179,Tuition Term 3,Term 3,2027-01-15,8700
+DV1179,Transport Jun,Term 1,2026-06-05,1200
+DV1179,Transport Jul,Term 1,2026-07-05,1200
+DV1179,Transport Aug,Term 1,2026-08-05,1200
+DV1179,Transport Sep,Term 1,2026-09-05,1200
+DV1179,Transport Oct,Term 1,2026-10-05,1200
+DV1179,Transport Nov,Term 2,2026-11-05,1200
+DV1179,Transport Dec,Term 2,2026-12-05,1200
+DV1179,Transport Jan,Term 2,2027-01-05,1200
+DV1179,Transport Feb,Term 3,2027-02-05,1200
+DV1179,Transport Mar,Term 3,2027-03-05,1200
+DV1176,Tuition Term 1,Term 1,2026-06-15,8700
+DV1176,Tuition Term 2,Term 2,2026-10-15,8700
+DV1176,Tuition Term 3,Term 3,2027-01-15,8700
+DV1176,Transport Jun,Term 1,2026-06-05,1200
+DV1176,Transport Jul,Term 1,2026-07-05,1200
+DV1176,Transport Aug,Term 1,2026-08-05,1200
+DV1176,Transport Sep,Term 1,2026-09-05,1200
+DV1176,Transport Oct,Term 1,2026-10-05,1200
+DV1176,Transport Nov,Term 2,2026-11-05,1200
+DV1176,Transport Dec,Term 2,2026-12-05,1200
+DV1176,Transport Jan,Term 2,2027-01-05,1200
+DV1176,Transport Feb,Term 3,2027-02-05,1200
+DV1176,Transport Mar,Term 3,2027-03-05,1200
+DV1545,Tuition Term 1,Term 1,2026-06-15,8700
+DV1545,Tuition Term 2,Term 2,2026-10-15,8700
+DV1545,Tuition Term 3,Term 3,2027-01-15,8700
+DV1545,Transport Jun,Term 1,2026-06-05,1200
+DV1545,Transport Jul,Term 1,2026-07-05,1200
+DV1545,Transport Aug,Term 1,2026-08-05,1200
+DV1545,Transport Sep,Term 1,2026-09-05,1200
+DV1545,Transport Oct,Term 1,2026-10-05,1200
+DV1545,Transport Nov,Term 2,2026-11-05,1200
+DV1545,Transport Dec,Term 2,2026-12-05,1200
+DV1545,Transport Jan,Term 2,2027-01-05,1200
+DV1545,Transport Feb,Term 3,2027-02-05,1200
+DV1545,Transport Mar,Term 3,2027-03-05,1200
+DV1529,Tuition Term 1,Term 1,2026-06-15,8700
+DV1529,Tuition Term 2,Term 2,2026-10-15,8700
+DV1529,Tuition Term 3,Term 3,2027-01-15,8700
+DV1158,Tuition Term 1,Term 1,2026-06-15,8700
+DV1158,Tuition Term 2,Term 2,2026-10-15,8700
+DV1158,Tuition Term 3,Term 3,2027-01-15,8700
+DV1161,Tuition Term 1,Term 1,2026-06-15,8700
+DV1161,Tuition Term 2,Term 2,2026-10-15,8700
+DV1161,Tuition Term 3,Term 3,2027-01-15,8700
+DV1525,Tuition Term 1,Term 1,2026-06-15,8700
+DV1525,Tuition Term 2,Term 2,2026-10-15,8700
+DV1525,Tuition Term 3,Term 3,2027-01-15,8700
+DV1170,Tuition Term 1,Term 1,2026-06-15,8700
+DV1170,Tuition Term 2,Term 2,2026-10-15,8700
+DV1170,Tuition Term 3,Term 3,2027-01-15,8700
+DV1170,Transport Jun,Term 1,2026-06-05,1200
+DV1170,Transport Jul,Term 1,2026-07-05,1200
+DV1170,Transport Aug,Term 1,2026-08-05,1200
+DV1170,Transport Sep,Term 1,2026-09-05,1200
+DV1170,Transport Oct,Term 1,2026-10-05,1200
+DV1170,Transport Nov,Term 2,2026-11-05,1200
+DV1170,Transport Dec,Term 2,2026-12-05,1200
+DV1170,Transport Jan,Term 2,2027-01-05,1200
+DV1170,Transport Feb,Term 3,2027-02-05,1200
+DV1170,Transport Mar,Term 3,2027-03-05,1200
+DV1168,Tuition Term 1,Term 1,2026-06-15,8700
+DV1168,Tuition Term 2,Term 2,2026-10-15,8700
+DV1168,Tuition Term 3,Term 3,2027-01-15,8700
+DV1168,Transport Jun,Term 1,2026-06-05,1200
+DV1168,Transport Jul,Term 1,2026-07-05,1200
+DV1168,Transport Aug,Term 1,2026-08-05,1200
+DV1168,Transport Sep,Term 1,2026-09-05,1200
+DV1168,Transport Oct,Term 1,2026-10-05,1200
+DV1168,Transport Nov,Term 2,2026-11-05,1200
+DV1168,Transport Dec,Term 2,2026-12-05,1200
+DV1168,Transport Jan,Term 2,2027-01-05,1200
+DV1168,Transport Feb,Term 3,2027-02-05,1200
+DV1168,Transport Mar,Term 3,2027-03-05,1200
+DV1154,Tuition Term 1,Term 1,2026-06-15,8700
+DV1154,Tuition Term 2,Term 2,2026-10-15,8700
+DV1154,Tuition Term 3,Term 3,2027-01-15,8700
+DV1154,Transport Jun,Term 1,2026-06-05,1200
+DV1154,Transport Jul,Term 1,2026-07-05,1200
+DV1154,Transport Aug,Term 1,2026-08-05,1200
+DV1154,Transport Sep,Term 1,2026-09-05,1200
+DV1154,Transport Oct,Term 1,2026-10-05,1200
+DV1154,Transport Nov,Term 2,2026-11-05,1200
+DV1154,Transport Dec,Term 2,2026-12-05,1200
+DV1154,Transport Jan,Term 2,2027-01-05,1200
+DV1154,Transport Feb,Term 3,2027-02-05,1200
+DV1154,Transport Mar,Term 3,2027-03-05,1200
+DV1183,Tuition Term 1,Term 1,2026-06-15,8700
+DV1183,Tuition Term 2,Term 2,2026-10-15,8700
+DV1183,Tuition Term 3,Term 3,2027-01-15,8700
+DV1180,Tuition Term 1,Term 1,2026-06-15,8700
+DV1180,Tuition Term 2,Term 2,2026-10-15,8700
+DV1180,Tuition Term 3,Term 3,2027-01-15,8700
+DV1175,Tuition Term 1,Term 1,2026-06-15,8700
+DV1175,Tuition Term 2,Term 2,2026-10-15,8700
+DV1175,Tuition Term 3,Term 3,2027-01-15,8700
+DV1164,Tuition Term 1,Term 1,2026-06-15,8700
+DV1164,Tuition Term 2,Term 2,2026-10-15,8700
+DV1164,Tuition Term 3,Term 3,2027-01-15,8700
+DV1177,Tuition Term 1,Term 1,2026-06-15,8700
+DV1177,Tuition Term 2,Term 2,2026-10-15,8700
+DV1177,Tuition Term 3,Term 3,2027-01-15,8700
+DV1167,Tuition Term 1,Term 1,2026-06-15,8700
+DV1167,Tuition Term 2,Term 2,2026-10-15,8700
+DV1167,Tuition Term 3,Term 3,2027-01-15,8700
+DV1209,Tuition Term 1,Term 1,2026-06-15,9300
+DV1209,Tuition Term 2,Term 2,2026-10-15,9300
+DV1209,Tuition Term 3,Term 3,2027-01-15,9300
+DV1209,Transport Jun,Term 1,2026-06-05,1200
+DV1209,Transport Jul,Term 1,2026-07-05,1200
+DV1209,Transport Aug,Term 1,2026-08-05,1200
+DV1209,Transport Sep,Term 1,2026-09-05,1200
+DV1209,Transport Oct,Term 1,2026-10-05,1200
+DV1209,Transport Nov,Term 2,2026-11-05,1200
+DV1209,Transport Dec,Term 2,2026-12-05,1200
+DV1209,Transport Jan,Term 2,2027-01-05,1200
+DV1209,Transport Feb,Term 3,2027-02-05,1200
+DV1209,Transport Mar,Term 3,2027-03-05,1200
+DV1192,Tuition Term 1,Term 1,2026-06-15,9300
+DV1192,Tuition Term 2,Term 2,2026-10-15,9300
+DV1192,Tuition Term 3,Term 3,2027-01-15,9300
+DV1192,Transport Jun,Term 1,2026-06-05,1200
+DV1192,Transport Jul,Term 1,2026-07-05,1200
+DV1192,Transport Aug,Term 1,2026-08-05,1200
+DV1192,Transport Sep,Term 1,2026-09-05,1200
+DV1192,Transport Oct,Term 1,2026-10-05,1200
+DV1192,Transport Nov,Term 2,2026-11-05,1200
+DV1192,Transport Dec,Term 2,2026-12-05,1200
+DV1192,Transport Jan,Term 2,2027-01-05,1200
+DV1192,Transport Feb,Term 3,2027-02-05,1200
+DV1192,Transport Mar,Term 3,2027-03-05,1200
+DV1216,Tuition Term 1,Term 1,2026-06-15,9300
+DV1216,Tuition Term 2,Term 2,2026-10-15,9300
+DV1216,Tuition Term 3,Term 3,2027-01-15,9300
+DV1216,Transport Jun,Term 1,2026-06-05,1200
+DV1216,Transport Jul,Term 1,2026-07-05,1200
+DV1216,Transport Aug,Term 1,2026-08-05,1200
+DV1216,Transport Sep,Term 1,2026-09-05,1200
+DV1216,Transport Oct,Term 1,2026-10-05,1200
+DV1216,Transport Nov,Term 2,2026-11-05,1200
+DV1216,Transport Dec,Term 2,2026-12-05,1200
+DV1216,Transport Jan,Term 2,2027-01-05,1200
+DV1216,Transport Feb,Term 3,2027-02-05,1200
+DV1216,Transport Mar,Term 3,2027-03-05,1200
+DV1195,Tuition Term 1,Term 1,2026-06-15,9300
+DV1195,Tuition Term 2,Term 2,2026-10-15,9300
+DV1195,Tuition Term 3,Term 3,2027-01-15,9300
+DV1199,Tuition Term 1,Term 1,2026-06-15,9300
+DV1199,Tuition Term 2,Term 2,2026-10-15,9300
+DV1199,Tuition Term 3,Term 3,2027-01-15,9300
+DV1571,Tuition Term 1,Term 1,2026-08-26,9300
+DV1571,Tuition Term 2,Term 2,2026-10-15,9300
+DV1571,Tuition Term 3,Term 3,2027-01-15,9300
+DV1201,Tuition Term 1,Term 1,2026-06-15,9300
+DV1201,Tuition Term 2,Term 2,2026-10-15,9300
+DV1201,Tuition Term 3,Term 3,2027-01-15,9300
+DV1522,Tuition Term 1,Term 1,2026-06-15,9300
+DV1522,Tuition Term 2,Term 2,2026-10-15,9300
+DV1522,Tuition Term 3,Term 3,2027-01-15,9300
+DV1190,Tuition Term 1,Term 1,2026-06-15,9300
+DV1190,Tuition Term 2,Term 2,2026-10-15,9300
+DV1190,Tuition Term 3,Term 3,2027-01-15,9300
+DV1222,Tuition Term 1,Term 1,2026-06-15,9300
+DV1222,Tuition Term 2,Term 2,2026-10-15,9300
+DV1222,Tuition Term 3,Term 3,2027-01-15,9300
+DV1222,Transport Jun,Term 1,2026-06-05,1200
+DV1222,Transport Jul,Term 1,2026-07-05,1200
+DV1222,Transport Aug,Term 1,2026-08-05,1200
+DV1222,Transport Sep,Term 1,2026-09-05,1200
+DV1222,Transport Oct,Term 1,2026-10-05,1200
+DV1222,Transport Nov,Term 2,2026-11-05,1200
+DV1222,Transport Dec,Term 2,2026-12-05,1200
+DV1222,Transport Jan,Term 2,2027-01-05,1200
+DV1222,Transport Feb,Term 3,2027-02-05,1200
+DV1222,Transport Mar,Term 3,2027-03-05,1200
+DV1213,Tuition Term 1,Term 1,2026-06-15,9300
+DV1213,Tuition Term 2,Term 2,2026-10-15,9300
+DV1213,Tuition Term 3,Term 3,2027-01-15,9300
+DV1213,Transport Jun,Term 1,2026-06-05,1200
+DV1213,Transport Jul,Term 1,2026-07-05,1200
+DV1213,Transport Aug,Term 1,2026-08-05,1200
+DV1213,Transport Sep,Term 1,2026-09-05,1200
+DV1213,Transport Oct,Term 1,2026-10-05,1200
+DV1213,Transport Nov,Term 2,2026-11-05,1200
+DV1213,Transport Dec,Term 2,2026-12-05,1200
+DV1213,Transport Jan,Term 2,2027-01-05,1200
+DV1213,Transport Feb,Term 3,2027-02-05,1200
+DV1213,Transport Mar,Term 3,2027-03-05,1200
+DV1193,Tuition Term 1,Term 1,2026-06-15,9300
+DV1193,Tuition Term 2,Term 2,2026-10-15,9300
+DV1193,Tuition Term 3,Term 3,2027-01-15,9300
+DV1193,Transport Jun,Term 1,2026-06-05,1200
+DV1193,Transport Jul,Term 1,2026-07-05,1200
+DV1193,Transport Aug,Term 1,2026-08-05,1200
+DV1193,Transport Sep,Term 1,2026-09-05,1200
+DV1193,Transport Oct,Term 1,2026-10-05,1200
+DV1193,Transport Nov,Term 2,2026-11-05,1200
+DV1193,Transport Dec,Term 2,2026-12-05,1200
+DV1193,Transport Jan,Term 2,2027-01-05,1200
+DV1193,Transport Feb,Term 3,2027-02-05,1200
+DV1193,Transport Mar,Term 3,2027-03-05,1200
+DV1188,Tuition Term 1,Term 1,2026-06-15,9300
+DV1188,Tuition Term 2,Term 2,2026-10-15,9300
+DV1188,Tuition Term 3,Term 3,2027-01-15,9300
+DV1207,Tuition Term 1,Term 1,2026-06-15,9300
+DV1207,Tuition Term 2,Term 2,2026-10-15,9300
+DV1207,Tuition Term 3,Term 3,2027-01-15,9300
+DV1207,Transport Jun,Term 1,2026-06-05,1200
+DV1207,Transport Jul,Term 1,2026-07-05,1200
+DV1207,Transport Aug,Term 1,2026-08-05,1200
+DV1207,Transport Sep,Term 1,2026-09-05,1200
+DV1207,Transport Oct,Term 1,2026-10-05,1200
+DV1207,Transport Nov,Term 2,2026-11-05,1200
+DV1207,Transport Dec,Term 2,2026-12-05,1200
+DV1207,Transport Jan,Term 2,2027-01-05,1200
+DV1207,Transport Feb,Term 3,2027-02-05,1200
+DV1207,Transport Mar,Term 3,2027-03-05,1200
+DV1565,Tuition Term 1,Term 1,2026-07-28,9300
+DV1565,Tuition Term 2,Term 2,2026-10-15,9300
+DV1565,Tuition Term 3,Term 3,2027-01-15,9300
+DV1565,Transport Jul,Term 1,2026-07-28,1200
+DV1565,Transport Aug,Term 1,2026-08-05,1200
+DV1565,Transport Sep,Term 1,2026-09-05,1200
+DV1565,Transport Oct,Term 1,2026-10-05,1200
+DV1565,Transport Nov,Term 2,2026-11-05,1200
+DV1565,Transport Dec,Term 2,2026-12-05,1200
+DV1565,Transport Jan,Term 2,2027-01-05,1200
+DV1565,Transport Feb,Term 3,2027-02-05,1200
+DV1565,Transport Mar,Term 3,2027-03-05,1200
+DV1202,Tuition Term 1,Term 1,2026-06-15,9300
+DV1202,Tuition Term 2,Term 2,2026-10-15,9300
+DV1202,Tuition Term 3,Term 3,2027-01-15,9300
+DV1219,Tuition Term 1,Term 1,2026-06-15,9300
+DV1219,Tuition Term 2,Term 2,2026-10-15,9300
+DV1219,Tuition Term 3,Term 3,2027-01-15,9300
+DV1196,Tuition Term 1,Term 1,2026-06-15,9300
+DV1196,Tuition Term 2,Term 2,2026-10-15,9300
+DV1196,Tuition Term 3,Term 3,2027-01-15,9300
+DV1208,Tuition Term 1,Term 1,2026-06-15,9300
+DV1208,Tuition Term 2,Term 2,2026-10-15,9300
+DV1208,Tuition Term 3,Term 3,2027-01-15,9300
+DV1189,Tuition Term 1,Term 1,2026-06-15,9300
+DV1189,Tuition Term 2,Term 2,2026-10-15,9300
+DV1189,Tuition Term 3,Term 3,2027-01-15,9300
+DV1189,Transport Jun,Term 1,2026-06-05,1200
+DV1189,Transport Jul,Term 1,2026-07-05,1200
+DV1189,Transport Aug,Term 1,2026-08-05,1200
+DV1189,Transport Sep,Term 1,2026-09-05,1200
+DV1189,Transport Oct,Term 1,2026-10-05,1200
+DV1189,Transport Nov,Term 2,2026-11-05,1200
+DV1189,Transport Dec,Term 2,2026-12-05,1200
+DV1189,Transport Jan,Term 2,2027-01-05,1200
+DV1189,Transport Feb,Term 3,2027-02-05,1200
+DV1189,Transport Mar,Term 3,2027-03-05,1200
+DV1191,Tuition Term 1,Term 1,2026-06-15,9300
+DV1191,Tuition Term 2,Term 2,2026-10-15,9300
+DV1191,Tuition Term 3,Term 3,2027-01-15,9300
+DV1191,Transport Jun,Term 1,2026-06-05,1200
+DV1191,Transport Jul,Term 1,2026-07-05,1200
+DV1191,Transport Aug,Term 1,2026-08-05,1200
+DV1191,Transport Sep,Term 1,2026-09-05,1200
+DV1191,Transport Oct,Term 1,2026-10-05,1200
+DV1191,Transport Nov,Term 2,2026-11-05,1200
+DV1191,Transport Dec,Term 2,2026-12-05,1200
+DV1191,Transport Jan,Term 2,2027-01-05,1200
+DV1191,Transport Feb,Term 3,2027-02-05,1200
+DV1191,Transport Mar,Term 3,2027-03-05,1200
+DV1220,Tuition Term 1,Term 1,2026-06-15,9300
+DV1220,Tuition Term 2,Term 2,2026-10-15,9300
+DV1220,Tuition Term 3,Term 3,2027-01-15,9300
+DV1220,Transport Jun,Term 1,2026-06-05,1200
+DV1220,Transport Jul,Term 1,2026-07-05,1200
+DV1220,Transport Aug,Term 1,2026-08-05,1200
+DV1220,Transport Sep,Term 1,2026-09-05,1200
+DV1220,Transport Oct,Term 1,2026-10-05,1200
+DV1220,Transport Nov,Term 2,2026-11-05,1200
+DV1220,Transport Dec,Term 2,2026-12-05,1200
+DV1220,Transport Jan,Term 2,2027-01-05,1200
+DV1220,Transport Feb,Term 3,2027-02-05,1200
+DV1220,Transport Mar,Term 3,2027-03-05,1200
+DV1194,Tuition Term 1,Term 1,2026-06-15,9300
+DV1194,Tuition Term 2,Term 2,2026-10-15,9300
+DV1194,Tuition Term 3,Term 3,2027-01-15,9300
+DV1543,Tuition Term 1,Term 1,2026-06-15,9300
+DV1543,Tuition Term 2,Term 2,2026-10-15,9300
+DV1543,Tuition Term 3,Term 3,2027-01-15,9300
+DV1543,Transport Jun,Term 1,2026-06-05,1200
+DV1543,Transport Jul,Term 1,2026-07-05,1200
+DV1543,Transport Aug,Term 1,2026-08-05,1200
+DV1543,Transport Sep,Term 1,2026-09-05,1200
+DV1543,Transport Oct,Term 1,2026-10-05,1200
+DV1543,Transport Nov,Term 2,2026-11-05,1200
+DV1543,Transport Dec,Term 2,2026-12-05,1200
+DV1543,Transport Jan,Term 2,2027-01-05,1200
+DV1543,Transport Feb,Term 3,2027-02-05,1200
+DV1543,Transport Mar,Term 3,2027-03-05,1200
+DV1187,Tuition Term 1,Term 1,2026-06-15,9300
+DV1187,Tuition Term 2,Term 2,2026-10-15,9300
+DV1187,Tuition Term 3,Term 3,2027-01-15,9300
+DV1187,Transport Jun,Term 1,2026-06-05,1200
+DV1187,Transport Jul,Term 1,2026-07-05,1200
+DV1187,Transport Aug,Term 1,2026-08-05,1200
+DV1187,Transport Sep,Term 1,2026-09-05,1200
+DV1187,Transport Oct,Term 1,2026-10-05,1200
+DV1187,Transport Nov,Term 2,2026-11-05,1200
+DV1187,Transport Dec,Term 2,2026-12-05,1200
+DV1187,Transport Jan,Term 2,2027-01-05,1200
+DV1187,Transport Feb,Term 3,2027-02-05,1200
+DV1187,Transport Mar,Term 3,2027-03-05,1200
+DV1203,Tuition Term 1,Term 1,2026-06-15,9300
+DV1203,Tuition Term 2,Term 2,2026-10-15,9300
+DV1203,Tuition Term 3,Term 3,2027-01-15,9300
+DV1221,Tuition Term 1,Term 1,2026-06-15,9300
+DV1221,Tuition Term 2,Term 2,2026-10-15,9300
+DV1221,Tuition Term 3,Term 3,2027-01-15,9300
+DV1221,Transport Jun,Term 1,2026-06-05,1200
+DV1221,Transport Jul,Term 1,2026-07-05,1200
+DV1221,Transport Aug,Term 1,2026-08-05,1200
+DV1221,Transport Sep,Term 1,2026-09-05,1200
+DV1221,Transport Oct,Term 1,2026-10-05,1200
+DV1221,Transport Nov,Term 2,2026-11-05,1200
+DV1221,Transport Dec,Term 2,2026-12-05,1200
+DV1221,Transport Jan,Term 2,2027-01-05,1200
+DV1221,Transport Feb,Term 3,2027-02-05,1200
+DV1221,Transport Mar,Term 3,2027-03-05,1200
+DV1548,Tuition Term 1,Term 1,2026-06-15,9300
+DV1548,Tuition Term 2,Term 2,2026-10-15,9300
+DV1548,Tuition Term 3,Term 3,2027-01-15,9300
+DV1200,Tuition Term 1,Term 1,2026-06-15,9300
+DV1200,Tuition Term 2,Term 2,2026-10-15,9300
+DV1200,Tuition Term 3,Term 3,2027-01-15,9300
+DV1200,Transport Jun,Term 1,2026-06-05,1200
+DV1200,Transport Jul,Term 1,2026-07-05,1200
+DV1200,Transport Aug,Term 1,2026-08-05,1200
+DV1200,Transport Sep,Term 1,2026-09-05,1200
+DV1200,Transport Oct,Term 1,2026-10-05,1200
+DV1200,Transport Nov,Term 2,2026-11-05,1200
+DV1200,Transport Dec,Term 2,2026-12-05,1200
+DV1200,Transport Jan,Term 2,2027-01-05,1200
+DV1200,Transport Feb,Term 3,2027-02-05,1200
+DV1200,Transport Mar,Term 3,2027-03-05,1200
+DV1205,Tuition Term 1,Term 1,2026-06-15,9300
+DV1205,Tuition Term 2,Term 2,2026-10-15,9300
+DV1205,Tuition Term 3,Term 3,2027-01-15,9300
+DV1205,Transport Jun,Term 1,2026-06-05,1200
+DV1205,Transport Jul,Term 1,2026-07-05,1200
+DV1205,Transport Aug,Term 1,2026-08-05,1200
+DV1205,Transport Sep,Term 1,2026-09-05,1200
+DV1205,Transport Oct,Term 1,2026-10-05,1200
+DV1205,Transport Nov,Term 2,2026-11-05,1200
+DV1205,Transport Dec,Term 2,2026-12-05,1200
+DV1205,Transport Jan,Term 2,2027-01-05,1200
+DV1205,Transport Feb,Term 3,2027-02-05,1200
+DV1205,Transport Mar,Term 3,2027-03-05,1200
+DV1511,Tuition Term 1,Term 1,2026-06-15,9300
+DV1511,Tuition Term 2,Term 2,2026-10-15,9300
+DV1511,Tuition Term 3,Term 3,2027-01-15,9300
+DV1214,Tuition Term 1,Term 1,2026-06-15,9300
+DV1214,Tuition Term 2,Term 2,2026-10-15,9300
+DV1214,Tuition Term 3,Term 3,2027-01-15,9300
+DV1214,Transport Jun,Term 1,2026-06-05,1200
+DV1214,Transport Jul,Term 1,2026-07-05,1200
+DV1214,Transport Aug,Term 1,2026-08-05,1200
+DV1214,Transport Sep,Term 1,2026-09-05,1200
+DV1214,Transport Oct,Term 1,2026-10-05,1200
+DV1214,Transport Nov,Term 2,2026-11-05,1200
+DV1214,Transport Dec,Term 2,2026-12-05,1200
+DV1214,Transport Jan,Term 2,2027-01-05,1200
+DV1214,Transport Feb,Term 3,2027-02-05,1200
+DV1214,Transport Mar,Term 3,2027-03-05,1200
+DV1215,Tuition Term 1,Term 1,2026-06-15,9300
+DV1215,Tuition Term 2,Term 2,2026-10-15,9300
+DV1215,Tuition Term 3,Term 3,2027-01-15,9300
+DV1215,Transport Jun,Term 1,2026-06-05,1200
+DV1215,Transport Jul,Term 1,2026-07-05,1200
+DV1215,Transport Aug,Term 1,2026-08-05,1200
+DV1215,Transport Sep,Term 1,2026-09-05,1200
+DV1215,Transport Oct,Term 1,2026-10-05,1200
+DV1215,Transport Nov,Term 2,2026-11-05,1200
+DV1215,Transport Dec,Term 2,2026-12-05,1200
+DV1215,Transport Jan,Term 2,2027-01-05,1200
+DV1215,Transport Feb,Term 3,2027-02-05,1200
+DV1215,Transport Mar,Term 3,2027-03-05,1200
+DV1204,Tuition Term 1,Term 1,2026-06-15,9300
+DV1204,Tuition Term 2,Term 2,2026-10-15,9300
+DV1204,Tuition Term 3,Term 3,2027-01-15,9300
+DV1204,Transport Jun,Term 1,2026-06-05,1200
+DV1204,Transport Jul,Term 1,2026-07-05,1200
+DV1204,Transport Aug,Term 1,2026-08-05,1200
+DV1204,Transport Sep,Term 1,2026-09-05,1200
+DV1204,Transport Oct,Term 1,2026-10-05,1200
+DV1204,Transport Nov,Term 2,2026-11-05,1200
+DV1204,Transport Dec,Term 2,2026-12-05,1200
+DV1204,Transport Jan,Term 2,2027-01-05,1200
+DV1204,Transport Feb,Term 3,2027-02-05,1200
+DV1204,Transport Mar,Term 3,2027-03-05,1200
+DV1211,Tuition Term 1,Term 1,2026-06-15,9300
+DV1211,Tuition Term 2,Term 2,2026-10-15,9300
+DV1211,Tuition Term 3,Term 3,2027-01-15,9300
+DV1211,Transport Jun,Term 1,2026-06-05,1200
+DV1211,Transport Jul,Term 1,2026-07-05,1200
+DV1211,Transport Aug,Term 1,2026-08-05,1200
+DV1211,Transport Sep,Term 1,2026-09-05,1200
+DV1211,Transport Oct,Term 1,2026-10-05,1200
+DV1211,Transport Nov,Term 2,2026-11-05,1200
+DV1211,Transport Dec,Term 2,2026-12-05,1200
+DV1211,Transport Jan,Term 2,2027-01-05,1200
+DV1211,Transport Feb,Term 3,2027-02-05,1200
+DV1211,Transport Mar,Term 3,2027-03-05,1200
+DV1217,Tuition Term 1,Term 1,2026-06-15,9300
+DV1217,Tuition Term 2,Term 2,2026-10-15,9300
+DV1217,Tuition Term 3,Term 3,2027-01-15,9300
+DV1217,Transport Jun,Term 1,2026-06-05,1200
+DV1217,Transport Jul,Term 1,2026-07-05,1200
+DV1217,Transport Aug,Term 1,2026-08-05,1200
+DV1217,Transport Sep,Term 1,2026-09-05,1200
+DV1217,Transport Oct,Term 1,2026-10-05,1200
+DV1217,Transport Nov,Term 2,2026-11-05,1200
+DV1217,Transport Dec,Term 2,2026-12-05,1200
+DV1217,Transport Jan,Term 2,2027-01-05,1200
+DV1217,Transport Feb,Term 3,2027-02-05,1200
+DV1217,Transport Mar,Term 3,2027-03-05,1200
+DV1197,Tuition Term 1,Term 1,2026-06-15,9300
+DV1197,Tuition Term 2,Term 2,2026-10-15,9300
+DV1197,Tuition Term 3,Term 3,2027-01-15,9300
+DV1210,Tuition Term 1,Term 1,2026-06-15,9300
+DV1210,Tuition Term 2,Term 2,2026-10-15,9300
+DV1210,Tuition Term 3,Term 3,2027-01-15,9300
+DV1210,Transport Jun,Term 1,2026-06-05,1200
+DV1210,Transport Jul,Term 1,2026-07-05,1200
+DV1210,Transport Aug,Term 1,2026-08-05,1200
+DV1210,Transport Sep,Term 1,2026-09-05,1200
+DV1210,Transport Oct,Term 1,2026-10-05,1200
+DV1210,Transport Nov,Term 2,2026-11-05,1200
+DV1210,Transport Dec,Term 2,2026-12-05,1200
+DV1210,Transport Jan,Term 2,2027-01-05,1200
+DV1210,Transport Feb,Term 3,2027-02-05,1200
+DV1210,Transport Mar,Term 3,2027-03-05,1200
+DV1198,Tuition Term 1,Term 1,2026-06-15,9300
+DV1198,Tuition Term 2,Term 2,2026-10-15,9300
+DV1198,Tuition Term 3,Term 3,2027-01-15,9300
+DV1218,Tuition Term 1,Term 1,2026-06-15,9300
+DV1218,Tuition Term 2,Term 2,2026-10-15,9300
+DV1218,Tuition Term 3,Term 3,2027-01-15,9300
+DV1218,Transport Jun,Term 1,2026-06-05,1200
+DV1218,Transport Jul,Term 1,2026-07-05,1200
+DV1218,Transport Aug,Term 1,2026-08-05,1200
+DV1218,Transport Sep,Term 1,2026-09-05,1200
+DV1218,Transport Oct,Term 1,2026-10-05,1200
+DV1218,Transport Nov,Term 2,2026-11-05,1200
+DV1218,Transport Dec,Term 2,2026-12-05,1200
+DV1218,Transport Jan,Term 2,2027-01-05,1200
+DV1218,Transport Feb,Term 3,2027-02-05,1200
+DV1218,Transport Mar,Term 3,2027-03-05,1200
+DV1206,Tuition Term 1,Term 1,2026-06-15,9300
+DV1206,Tuition Term 2,Term 2,2026-10-15,9300
+DV1206,Tuition Term 3,Term 3,2027-01-15,9300
+DV1206,Transport Jun,Term 1,2026-06-05,1200
+DV1206,Transport Jul,Term 1,2026-07-05,1200
+DV1206,Transport Aug,Term 1,2026-08-05,1200
+DV1206,Transport Sep,Term 1,2026-09-05,1200
+DV1206,Transport Oct,Term 1,2026-10-05,1200
+DV1206,Transport Nov,Term 2,2026-11-05,1200
+DV1206,Transport Dec,Term 2,2026-12-05,1200
+DV1206,Transport Jan,Term 2,2027-01-05,1200
+DV1206,Transport Feb,Term 3,2027-02-05,1200
+DV1206,Transport Mar,Term 3,2027-03-05,1200
+DV1212,Tuition Term 1,Term 1,2026-06-15,9300
+DV1212,Tuition Term 2,Term 2,2026-10-15,9300
+DV1212,Tuition Term 3,Term 3,2027-01-15,9300
+DV1234,Tuition Term 1,Term 1,2026-06-15,10000
+DV1234,Tuition Term 2,Term 2,2026-10-15,10000
+DV1234,Tuition Term 3,Term 3,2027-01-15,10000
+DV1260,Tuition Term 1,Term 1,2026-06-15,10000
+DV1260,Tuition Term 2,Term 2,2026-10-15,10000
+DV1260,Tuition Term 3,Term 3,2027-01-15,10000
+DV1252,Tuition Term 1,Term 1,2026-06-15,10000
+DV1252,Tuition Term 2,Term 2,2026-10-15,10000
+DV1252,Tuition Term 3,Term 3,2027-01-15,10000
+DV1252,Transport Jun,Term 1,2026-06-05,1200
+DV1252,Transport Jul,Term 1,2026-07-05,1200
+DV1252,Transport Aug,Term 1,2026-08-05,1200
+DV1252,Transport Sep,Term 1,2026-09-05,1200
+DV1252,Transport Oct,Term 1,2026-10-05,1200
+DV1252,Transport Nov,Term 2,2026-11-05,1200
+DV1252,Transport Dec,Term 2,2026-12-05,1200
+DV1252,Transport Jan,Term 2,2027-01-05,1200
+DV1252,Transport Feb,Term 3,2027-02-05,1200
+DV1252,Transport Mar,Term 3,2027-03-05,1200
+DV1227,Tuition Term 1,Term 1,2026-06-15,10000
+DV1227,Tuition Term 2,Term 2,2026-10-15,10000
+DV1227,Tuition Term 3,Term 3,2027-01-15,10000
+DV1248,Tuition Term 1,Term 1,2026-06-15,10000
+DV1248,Tuition Term 2,Term 2,2026-10-15,10000
+DV1248,Tuition Term 3,Term 3,2027-01-15,10000
+DV1246,Tuition Term 1,Term 1,2026-06-15,10000
+DV1246,Tuition Term 2,Term 2,2026-10-15,10000
+DV1246,Tuition Term 3,Term 3,2027-01-15,10000
+DV1246,Transport Jun,Term 1,2026-06-05,1200
+DV1246,Transport Jul,Term 1,2026-07-05,1200
+DV1246,Transport Aug,Term 1,2026-08-05,1200
+DV1246,Transport Sep,Term 1,2026-09-05,1200
+DV1246,Transport Oct,Term 1,2026-10-05,1200
+DV1246,Transport Nov,Term 2,2026-11-05,1200
+DV1246,Transport Dec,Term 2,2026-12-05,1200
+DV1246,Transport Jan,Term 2,2027-01-05,1200
+DV1246,Transport Feb,Term 3,2027-02-05,1200
+DV1246,Transport Mar,Term 3,2027-03-05,1200
+DV1237,Tuition Term 1,Term 1,2026-06-15,10000
+DV1237,Tuition Term 2,Term 2,2026-10-15,10000
+DV1237,Tuition Term 3,Term 3,2027-01-15,10000
+DV1237,Transport Jun,Term 1,2026-06-05,1200
+DV1237,Transport Jul,Term 1,2026-07-05,1200
+DV1237,Transport Aug,Term 1,2026-08-05,1200
+DV1237,Transport Sep,Term 1,2026-09-05,1200
+DV1237,Transport Oct,Term 1,2026-10-05,1200
+DV1237,Transport Nov,Term 2,2026-11-05,1200
+DV1237,Transport Dec,Term 2,2026-12-05,1200
+DV1237,Transport Jan,Term 2,2027-01-05,1200
+DV1237,Transport Feb,Term 3,2027-02-05,1200
+DV1237,Transport Mar,Term 3,2027-03-05,1200
+DV1240,Tuition Term 1,Term 1,2026-06-15,10000
+DV1240,Tuition Term 2,Term 2,2026-10-15,10000
+DV1240,Tuition Term 3,Term 3,2027-01-15,10000
+DV1229,Tuition Term 1,Term 1,2026-06-15,10000
+DV1229,Tuition Term 2,Term 2,2026-10-15,10000
+DV1229,Tuition Term 3,Term 3,2027-01-15,10000
+DV1232,Tuition Term 1,Term 1,2026-06-15,10000
+DV1232,Tuition Term 2,Term 2,2026-10-15,10000
+DV1232,Tuition Term 3,Term 3,2027-01-15,10000
+DV1264,Tuition Term 1,Term 1,2026-06-15,10000
+DV1264,Tuition Term 2,Term 2,2026-10-15,10000
+DV1264,Tuition Term 3,Term 3,2027-01-15,10000
+DV1258,Tuition Term 1,Term 1,2026-06-15,10000
+DV1258,Tuition Term 2,Term 2,2026-10-15,10000
+DV1258,Tuition Term 3,Term 3,2027-01-15,10000
+DV1554,Tuition Term 1,Term 1,2026-06-19,10000
+DV1554,Tuition Term 2,Term 2,2026-10-15,10000
+DV1554,Tuition Term 3,Term 3,2027-01-15,10000
+DV1242,Tuition Term 1,Term 1,2026-06-15,10000
+DV1242,Tuition Term 2,Term 2,2026-10-15,10000
+DV1242,Tuition Term 3,Term 3,2027-01-15,10000
+DV1257,Tuition Term 1,Term 1,2026-06-15,10000
+DV1257,Tuition Term 2,Term 2,2026-10-15,10000
+DV1257,Tuition Term 3,Term 3,2027-01-15,10000
+DV1257,Transport Jun,Term 1,2026-06-05,1200
+DV1257,Transport Jul,Term 1,2026-07-05,1200
+DV1257,Transport Aug,Term 1,2026-08-05,1200
+DV1257,Transport Sep,Term 1,2026-09-05,1200
+DV1257,Transport Oct,Term 1,2026-10-05,1200
+DV1257,Transport Nov,Term 2,2026-11-05,1200
+DV1257,Transport Dec,Term 2,2026-12-05,1200
+DV1257,Transport Jan,Term 2,2027-01-05,1200
+DV1257,Transport Feb,Term 3,2027-02-05,1200
+DV1257,Transport Mar,Term 3,2027-03-05,1200
+DV1564,Tuition Term 1,Term 1,2026-07-28,10000
+DV1564,Tuition Term 2,Term 2,2026-10-15,10000
+DV1564,Tuition Term 3,Term 3,2027-01-15,10000
+DV1250,Tuition Term 1,Term 1,2026-06-15,10000
+DV1250,Tuition Term 2,Term 2,2026-10-15,10000
+DV1250,Tuition Term 3,Term 3,2027-01-15,10000
+DV1249,Tuition Term 1,Term 1,2026-06-15,10000
+DV1249,Tuition Term 2,Term 2,2026-10-15,10000
+DV1249,Tuition Term 3,Term 3,2027-01-15,10000
+DV1223,Tuition Term 1,Term 1,2026-06-15,10000
+DV1223,Tuition Term 2,Term 2,2026-10-15,10000
+DV1223,Tuition Term 3,Term 3,2027-01-15,10000
+DV1223,Transport Jun,Term 1,2026-06-05,1200
+DV1223,Transport Jul,Term 1,2026-07-05,1200
+DV1223,Transport Aug,Term 1,2026-08-05,1200
+DV1223,Transport Sep,Term 1,2026-09-05,1200
+DV1223,Transport Oct,Term 1,2026-10-05,1200
+DV1223,Transport Nov,Term 2,2026-11-05,1200
+DV1223,Transport Dec,Term 2,2026-12-05,1200
+DV1223,Transport Jan,Term 2,2027-01-05,1200
+DV1223,Transport Feb,Term 3,2027-02-05,1200
+DV1223,Transport Mar,Term 3,2027-03-05,1200
+DV1245,Tuition Term 1,Term 1,2026-06-15,10000
+DV1245,Tuition Term 2,Term 2,2026-10-15,10000
+DV1245,Tuition Term 3,Term 3,2027-01-15,10000
+DV1236,Tuition Term 1,Term 1,2026-06-15,10000
+DV1236,Tuition Term 2,Term 2,2026-10-15,10000
+DV1236,Tuition Term 3,Term 3,2027-01-15,10000
+DV1244,Tuition Term 1,Term 1,2026-06-15,10000
+DV1244,Tuition Term 2,Term 2,2026-10-15,10000
+DV1244,Tuition Term 3,Term 3,2027-01-15,10000
+DV1255,Tuition Term 1,Term 1,2026-06-15,10000
+DV1255,Tuition Term 2,Term 2,2026-10-15,10000
+DV1255,Tuition Term 3,Term 3,2027-01-15,10000
+DV1255,Transport Jun,Term 1,2026-06-05,1200
+DV1255,Transport Jul,Term 1,2026-07-05,1200
+DV1255,Transport Aug,Term 1,2026-08-05,1200
+DV1255,Transport Sep,Term 1,2026-09-05,1200
+DV1255,Transport Oct,Term 1,2026-10-05,1200
+DV1255,Transport Nov,Term 2,2026-11-05,1200
+DV1255,Transport Dec,Term 2,2026-12-05,1200
+DV1255,Transport Jan,Term 2,2027-01-05,1200
+DV1255,Transport Feb,Term 3,2027-02-05,1200
+DV1255,Transport Mar,Term 3,2027-03-05,1200
+DV1241,Tuition Term 1,Term 1,2026-06-15,10000
+DV1241,Tuition Term 2,Term 2,2026-10-15,10000
+DV1241,Tuition Term 3,Term 3,2027-01-15,10000
+DV1241,Transport Jun,Term 1,2026-06-05,1200
+DV1241,Transport Jul,Term 1,2026-07-05,1200
+DV1241,Transport Aug,Term 1,2026-08-05,1200
+DV1241,Transport Sep,Term 1,2026-09-05,1200
+DV1241,Transport Oct,Term 1,2026-10-05,1200
+DV1241,Transport Nov,Term 2,2026-11-05,1200
+DV1241,Transport Dec,Term 2,2026-12-05,1200
+DV1241,Transport Jan,Term 2,2027-01-05,1200
+DV1241,Transport Feb,Term 3,2027-02-05,1200
+DV1241,Transport Mar,Term 3,2027-03-05,1200
+DV1524,Tuition Term 1,Term 1,2026-06-15,10000
+DV1524,Tuition Term 2,Term 2,2026-10-15,10000
+DV1524,Tuition Term 3,Term 3,2027-01-15,10000
+DV1230,Tuition Term 1,Term 1,2026-06-15,10000
+DV1230,Tuition Term 2,Term 2,2026-10-15,10000
+DV1230,Tuition Term 3,Term 3,2027-01-15,10000
+DV1263,Tuition Term 1,Term 1,2026-06-15,10000
+DV1263,Tuition Term 2,Term 2,2026-10-15,10000
+DV1263,Tuition Term 3,Term 3,2027-01-15,10000
+DV1243,Tuition Term 1,Term 1,2026-06-15,10000
+DV1243,Tuition Term 2,Term 2,2026-10-15,10000
+DV1243,Tuition Term 3,Term 3,2027-01-15,10000
+DV1231,Tuition Term 1,Term 1,2026-06-15,10000
+DV1231,Tuition Term 2,Term 2,2026-10-15,10000
+DV1231,Tuition Term 3,Term 3,2027-01-15,10000
+DV1519,Tuition Term 1,Term 1,2026-06-15,10000
+DV1519,Tuition Term 2,Term 2,2026-10-15,10000
+DV1519,Tuition Term 3,Term 3,2027-01-15,10000
+DV1235,Tuition Term 1,Term 1,2026-06-15,10000
+DV1235,Tuition Term 2,Term 2,2026-10-15,10000
+DV1235,Tuition Term 3,Term 3,2027-01-15,10000
+DV1251,Tuition Term 1,Term 1,2026-06-15,10000
+DV1251,Tuition Term 2,Term 2,2026-10-15,10000
+DV1251,Tuition Term 3,Term 3,2027-01-15,10000
+DV1228,Tuition Term 1,Term 1,2026-06-15,10000
+DV1228,Tuition Term 2,Term 2,2026-10-15,10000
+DV1228,Tuition Term 3,Term 3,2027-01-15,10000
+DV1261,Tuition Term 1,Term 1,2026-06-15,10000
+DV1261,Tuition Term 2,Term 2,2026-10-15,10000
+DV1261,Tuition Term 3,Term 3,2027-01-15,10000
+DV1253,Tuition Term 1,Term 1,2026-06-15,10000
+DV1253,Tuition Term 2,Term 2,2026-10-15,10000
+DV1253,Tuition Term 3,Term 3,2027-01-15,10000
+DV1253,Transport Jun,Term 1,2026-06-05,1200
+DV1253,Transport Jul,Term 1,2026-07-05,1200
+DV1253,Transport Aug,Term 1,2026-08-05,1200
+DV1253,Transport Sep,Term 1,2026-09-05,1200
+DV1253,Transport Oct,Term 1,2026-10-05,1200
+DV1253,Transport Nov,Term 2,2026-11-05,1200
+DV1253,Transport Dec,Term 2,2026-12-05,1200
+DV1253,Transport Jan,Term 2,2027-01-05,1200
+DV1253,Transport Feb,Term 3,2027-02-05,1200
+DV1253,Transport Mar,Term 3,2027-03-05,1200
+DV1254,Tuition Term 1,Term 1,2026-06-15,10000
+DV1254,Tuition Term 2,Term 2,2026-10-15,10000
+DV1254,Tuition Term 3,Term 3,2027-01-15,10000
+DV1247,Tuition Term 1,Term 1,2026-06-15,10000
+DV1247,Tuition Term 2,Term 2,2026-10-15,10000
+DV1247,Tuition Term 3,Term 3,2027-01-15,10000
+DV1256,Tuition Term 1,Term 1,2026-06-15,10000
+DV1256,Tuition Term 2,Term 2,2026-10-15,10000
+DV1256,Tuition Term 3,Term 3,2027-01-15,10000
+DV1233,Tuition Term 1,Term 1,2026-06-15,10000
+DV1233,Tuition Term 2,Term 2,2026-10-15,10000
+DV1233,Tuition Term 3,Term 3,2027-01-15,10000
+DV1226,Tuition Term 1,Term 1,2026-06-15,10000
+DV1226,Tuition Term 2,Term 2,2026-10-15,10000
+DV1226,Tuition Term 3,Term 3,2027-01-15,10000
+DV1259,Tuition Term 1,Term 1,2026-06-15,10000
+DV1259,Tuition Term 2,Term 2,2026-10-15,10000
+DV1259,Tuition Term 3,Term 3,2027-01-15,10000
+DV1224,Tuition Term 1,Term 1,2026-06-15,10000
+DV1224,Tuition Term 2,Term 2,2026-10-15,10000
+DV1224,Tuition Term 3,Term 3,2027-01-15,10000
+DV1262,Tuition Term 1,Term 1,2026-06-15,10000
+DV1262,Tuition Term 2,Term 2,2026-10-15,10000
+DV1262,Tuition Term 3,Term 3,2027-01-15,10000
+DV1262,Transport Jun,Term 1,2026-06-05,1200
+DV1262,Transport Jul,Term 1,2026-07-05,1200
+DV1262,Transport Aug,Term 1,2026-08-05,1200
+DV1262,Transport Sep,Term 1,2026-09-05,1200
+DV1262,Transport Oct,Term 1,2026-10-05,1200
+DV1262,Transport Nov,Term 2,2026-11-05,1200
+DV1262,Transport Dec,Term 2,2026-12-05,1200
+DV1262,Transport Jan,Term 2,2027-01-05,1200
+DV1262,Transport Feb,Term 3,2027-02-05,1200
+DV1262,Transport Mar,Term 3,2027-03-05,1200
+DV1239,Tuition Term 1,Term 1,2026-06-15,10000
+DV1239,Tuition Term 2,Term 2,2026-10-15,10000
+DV1239,Tuition Term 3,Term 3,2027-01-15,10000
+DV1238,Tuition Term 1,Term 1,2026-06-15,10000
+DV1238,Tuition Term 2,Term 2,2026-10-15,10000
+DV1238,Tuition Term 3,Term 3,2027-01-15,10000
+DV1225,Tuition Term 1,Term 1,2026-06-15,10000
+DV1225,Tuition Term 2,Term 2,2026-10-15,10000
+DV1225,Tuition Term 3,Term 3,2027-01-15,10000
+DV1293,Tuition Term 1,Term 1,2026-06-15,10800
+DV1293,Tuition Term 2,Term 2,2026-10-15,10800
+DV1293,Tuition Term 3,Term 3,2027-01-15,10800
+DV1278,Tuition Term 1,Term 1,2026-06-15,10800
+DV1278,Tuition Term 2,Term 2,2026-10-15,10800
+DV1278,Tuition Term 3,Term 3,2027-01-15,10800
+DV1279,Tuition Term 1,Term 1,2026-06-15,10800
+DV1279,Tuition Term 2,Term 2,2026-10-15,10800
+DV1279,Tuition Term 3,Term 3,2027-01-15,10800
+DV1273,Tuition Term 1,Term 1,2026-06-15,10800
+DV1273,Tuition Term 2,Term 2,2026-10-15,10800
+DV1273,Tuition Term 3,Term 3,2027-01-15,10800
+DV1268,Tuition Term 1,Term 1,2026-06-15,10800
+DV1268,Tuition Term 2,Term 2,2026-10-15,10800
+DV1268,Tuition Term 3,Term 3,2027-01-15,10800
+DV1292,Tuition Term 1,Term 1,2026-06-15,10800
+DV1292,Tuition Term 2,Term 2,2026-10-15,10800
+DV1292,Tuition Term 3,Term 3,2027-01-15,10800
+DV1284,Tuition Term 1,Term 1,2026-06-15,10800
+DV1284,Tuition Term 2,Term 2,2026-10-15,10800
+DV1284,Tuition Term 3,Term 3,2027-01-15,10800
+DV1284,Transport Jun,Term 1,2026-06-05,1200
+DV1284,Transport Jul,Term 1,2026-07-05,1200
+DV1284,Transport Aug,Term 1,2026-08-05,1200
+DV1284,Transport Sep,Term 1,2026-09-05,1200
+DV1284,Transport Oct,Term 1,2026-10-05,1200
+DV1284,Transport Nov,Term 2,2026-11-05,1200
+DV1284,Transport Dec,Term 2,2026-12-05,1200
+DV1284,Transport Jan,Term 2,2027-01-05,1200
+DV1284,Transport Feb,Term 3,2027-02-05,1200
+DV1284,Transport Mar,Term 3,2027-03-05,1200
+DV1275,Tuition Term 1,Term 1,2026-06-15,10800
+DV1275,Tuition Term 2,Term 2,2026-10-15,10800
+DV1275,Tuition Term 3,Term 3,2027-01-15,10800
+DV1270,Tuition Term 1,Term 1,2026-06-15,10800
+DV1270,Tuition Term 2,Term 2,2026-10-15,10800
+DV1270,Tuition Term 3,Term 3,2027-01-15,10800
+DV1270,Transport Jun,Term 1,2026-06-05,1200
+DV1270,Transport Jul,Term 1,2026-07-05,1200
+DV1270,Transport Aug,Term 1,2026-08-05,1200
+DV1270,Transport Sep,Term 1,2026-09-05,1200
+DV1270,Transport Oct,Term 1,2026-10-05,1200
+DV1270,Transport Nov,Term 2,2026-11-05,1200
+DV1270,Transport Dec,Term 2,2026-12-05,1200
+DV1270,Transport Jan,Term 2,2027-01-05,1200
+DV1270,Transport Feb,Term 3,2027-02-05,1200
+DV1270,Transport Mar,Term 3,2027-03-05,1200
+DV1272,Tuition Term 1,Term 1,2026-06-15,10800
+DV1272,Tuition Term 2,Term 2,2026-10-15,10800
+DV1272,Tuition Term 3,Term 3,2027-01-15,10800
+DV1281,Tuition Term 1,Term 1,2026-06-15,10800
+DV1281,Tuition Term 2,Term 2,2026-10-15,10800
+DV1281,Tuition Term 3,Term 3,2027-01-15,10800
+DV1281,Transport Jun,Term 1,2026-06-05,1200
+DV1281,Transport Jul,Term 1,2026-07-05,1200
+DV1281,Transport Aug,Term 1,2026-08-05,1200
+DV1281,Transport Sep,Term 1,2026-09-05,1200
+DV1281,Transport Oct,Term 1,2026-10-05,1200
+DV1281,Transport Nov,Term 2,2026-11-05,1200
+DV1281,Transport Dec,Term 2,2026-12-05,1200
+DV1281,Transport Jan,Term 2,2027-01-05,1200
+DV1281,Transport Feb,Term 3,2027-02-05,1200
+DV1281,Transport Mar,Term 3,2027-03-05,1200
+DV1288,Tuition Term 1,Term 1,2026-06-15,10800
+DV1288,Tuition Term 2,Term 2,2026-10-15,10800
+DV1288,Tuition Term 3,Term 3,2027-01-15,10800
+DV1274,Tuition Term 1,Term 1,2026-06-15,10800
+DV1274,Tuition Term 2,Term 2,2026-10-15,10800
+DV1274,Tuition Term 3,Term 3,2027-01-15,10800
+DV1267,Tuition Term 1,Term 1,2026-06-15,10800
+DV1267,Tuition Term 2,Term 2,2026-10-15,10800
+DV1267,Tuition Term 3,Term 3,2027-01-15,10800
+DV1551,Tuition Term 1,Term 1,2026-06-19,10800
+DV1551,Tuition Term 2,Term 2,2026-10-15,10800
+DV1551,Tuition Term 3,Term 3,2027-01-15,10800
+DV1296,Tuition Term 1,Term 1,2026-06-15,10800
+DV1296,Tuition Term 2,Term 2,2026-10-15,10800
+DV1296,Tuition Term 3,Term 3,2027-01-15,10800
+DV1296,Transport Jun,Term 1,2026-06-05,1200
+DV1296,Transport Jul,Term 1,2026-07-05,1200
+DV1296,Transport Aug,Term 1,2026-08-05,1200
+DV1296,Transport Sep,Term 1,2026-09-05,1200
+DV1296,Transport Oct,Term 1,2026-10-05,1200
+DV1296,Transport Nov,Term 2,2026-11-05,1200
+DV1296,Transport Dec,Term 2,2026-12-05,1200
+DV1296,Transport Jan,Term 2,2027-01-05,1200
+DV1296,Transport Feb,Term 3,2027-02-05,1200
+DV1296,Transport Mar,Term 3,2027-03-05,1200
+DV1266,Tuition Term 1,Term 1,2026-06-15,10800
+DV1266,Tuition Term 2,Term 2,2026-10-15,10800
+DV1266,Tuition Term 3,Term 3,2027-01-15,10800
+DV1266,Transport Jun,Term 1,2026-06-05,1200
+DV1266,Transport Jul,Term 1,2026-07-05,1200
+DV1266,Transport Aug,Term 1,2026-08-05,1200
+DV1266,Transport Sep,Term 1,2026-09-05,1200
+DV1266,Transport Oct,Term 1,2026-10-05,1200
+DV1266,Transport Nov,Term 2,2026-11-05,1200
+DV1266,Transport Dec,Term 2,2026-12-05,1200
+DV1266,Transport Jan,Term 2,2027-01-05,1200
+DV1266,Transport Feb,Term 3,2027-02-05,1200
+DV1266,Transport Mar,Term 3,2027-03-05,1200
+DV1504,Tuition Term 1,Term 1,2026-06-15,10800
+DV1504,Tuition Term 2,Term 2,2026-10-15,10800
+DV1504,Tuition Term 3,Term 3,2027-01-15,10800
+DV1504,Transport Jun,Term 1,2026-06-05,1200
+DV1504,Transport Jul,Term 1,2026-07-05,1200
+DV1504,Transport Aug,Term 1,2026-08-05,1200
+DV1504,Transport Sep,Term 1,2026-09-05,1200
+DV1504,Transport Oct,Term 1,2026-10-05,1200
+DV1504,Transport Nov,Term 2,2026-11-05,1200
+DV1504,Transport Dec,Term 2,2026-12-05,1200
+DV1504,Transport Jan,Term 2,2027-01-05,1200
+DV1504,Transport Feb,Term 3,2027-02-05,1200
+DV1504,Transport Mar,Term 3,2027-03-05,1200
+DV1285,Tuition Term 1,Term 1,2026-06-15,10800
+DV1285,Tuition Term 2,Term 2,2026-10-15,10800
+DV1285,Tuition Term 3,Term 3,2027-01-15,10800
+DV1285,Transport Jun,Term 1,2026-06-05,1200
+DV1285,Transport Jul,Term 1,2026-07-05,1200
+DV1285,Transport Aug,Term 1,2026-08-05,1200
+DV1285,Transport Sep,Term 1,2026-09-05,1200
+DV1285,Transport Oct,Term 1,2026-10-05,1200
+DV1285,Transport Nov,Term 2,2026-11-05,1200
+DV1285,Transport Dec,Term 2,2026-12-05,1200
+DV1285,Transport Jan,Term 2,2027-01-05,1200
+DV1285,Transport Feb,Term 3,2027-02-05,1200
+DV1285,Transport Mar,Term 3,2027-03-05,1200
+DV1527,Tuition Term 1,Term 1,2026-06-15,10800
+DV1527,Tuition Term 2,Term 2,2026-10-15,10800
+DV1527,Tuition Term 3,Term 3,2027-01-15,10800
+DV1527,Transport Jun,Term 1,2026-06-05,1200
+DV1527,Transport Jul,Term 1,2026-07-05,1200
+DV1527,Transport Aug,Term 1,2026-08-05,1200
+DV1527,Transport Sep,Term 1,2026-09-05,1200
+DV1527,Transport Oct,Term 1,2026-10-05,1200
+DV1527,Transport Nov,Term 2,2026-11-05,1200
+DV1527,Transport Dec,Term 2,2026-12-05,1200
+DV1527,Transport Jan,Term 2,2027-01-05,1200
+DV1527,Transport Feb,Term 3,2027-02-05,1200
+DV1527,Transport Mar,Term 3,2027-03-05,1200
+DV1271,Tuition Term 1,Term 1,2026-06-15,10800
+DV1271,Tuition Term 2,Term 2,2026-10-15,10800
+DV1271,Tuition Term 3,Term 3,2027-01-15,10800
+DV1271,Transport Jun,Term 1,2026-06-05,1200
+DV1271,Transport Jul,Term 1,2026-07-05,1200
+DV1271,Transport Aug,Term 1,2026-08-05,1200
+DV1271,Transport Sep,Term 1,2026-09-05,1200
+DV1271,Transport Oct,Term 1,2026-10-05,1200
+DV1271,Transport Nov,Term 2,2026-11-05,1200
+DV1271,Transport Dec,Term 2,2026-12-05,1200
+DV1271,Transport Jan,Term 2,2027-01-05,1200
+DV1271,Transport Feb,Term 3,2027-02-05,1200
+DV1271,Transport Mar,Term 3,2027-03-05,1200
+DV1282,Tuition Term 1,Term 1,2026-06-15,10800
+DV1282,Tuition Term 2,Term 2,2026-10-15,10800
+DV1282,Tuition Term 3,Term 3,2027-01-15,10800
+DV1298,Tuition Term 1,Term 1,2026-06-15,10800
+DV1298,Tuition Term 2,Term 2,2026-10-15,10800
+DV1298,Tuition Term 3,Term 3,2027-01-15,10800
+DV1280,Tuition Term 1,Term 1,2026-06-15,10800
+DV1280,Tuition Term 2,Term 2,2026-10-15,10800
+DV1280,Tuition Term 3,Term 3,2027-01-15,10800
+DV1280,Transport Jun,Term 1,2026-06-05,1200
+DV1280,Transport Jul,Term 1,2026-07-05,1200
+DV1280,Transport Aug,Term 1,2026-08-05,1200
+DV1280,Transport Sep,Term 1,2026-09-05,1200
+DV1280,Transport Oct,Term 1,2026-10-05,1200
+DV1280,Transport Nov,Term 2,2026-11-05,1200
+DV1280,Transport Dec,Term 2,2026-12-05,1200
+DV1280,Transport Jan,Term 2,2027-01-05,1200
+DV1280,Transport Feb,Term 3,2027-02-05,1200
+DV1280,Transport Mar,Term 3,2027-03-05,1200
+DV1276,Tuition Term 1,Term 1,2026-06-15,10800
+DV1276,Tuition Term 2,Term 2,2026-10-15,10800
+DV1276,Tuition Term 3,Term 3,2027-01-15,10800
+DV1276,Transport Jun,Term 1,2026-06-05,1200
+DV1276,Transport Jul,Term 1,2026-07-05,1200
+DV1276,Transport Aug,Term 1,2026-08-05,1200
+DV1276,Transport Sep,Term 1,2026-09-05,1200
+DV1276,Transport Oct,Term 1,2026-10-05,1200
+DV1276,Transport Nov,Term 2,2026-11-05,1200
+DV1276,Transport Dec,Term 2,2026-12-05,1200
+DV1276,Transport Jan,Term 2,2027-01-05,1200
+DV1276,Transport Feb,Term 3,2027-02-05,1200
+DV1276,Transport Mar,Term 3,2027-03-05,1200
+DV1300,Tuition Term 1,Term 1,2026-06-15,10800
+DV1300,Tuition Term 2,Term 2,2026-10-15,10800
+DV1300,Tuition Term 3,Term 3,2027-01-15,10800
+DV1300,Transport Jun,Term 1,2026-06-05,1200
+DV1300,Transport Jul,Term 1,2026-07-05,1200
+DV1300,Transport Aug,Term 1,2026-08-05,1200
+DV1300,Transport Sep,Term 1,2026-09-05,1200
+DV1300,Transport Oct,Term 1,2026-10-05,1200
+DV1300,Transport Nov,Term 2,2026-11-05,1200
+DV1300,Transport Dec,Term 2,2026-12-05,1200
+DV1300,Transport Jan,Term 2,2027-01-05,1200
+DV1300,Transport Feb,Term 3,2027-02-05,1200
+DV1300,Transport Mar,Term 3,2027-03-05,1200
+DV1291,Tuition Term 1,Term 1,2026-06-15,10800
+DV1291,Tuition Term 2,Term 2,2026-10-15,10800
+DV1291,Tuition Term 3,Term 3,2027-01-15,10800
+DV1295,Tuition Term 1,Term 1,2026-06-15,10800
+DV1295,Tuition Term 2,Term 2,2026-10-15,10800
+DV1295,Tuition Term 3,Term 3,2027-01-15,10800
+DV1289,Tuition Term 1,Term 1,2026-06-15,10800
+DV1289,Tuition Term 2,Term 2,2026-10-15,10800
+DV1289,Tuition Term 3,Term 3,2027-01-15,10800
+DV1277,Tuition Term 1,Term 1,2026-06-15,10800
+DV1277,Tuition Term 2,Term 2,2026-10-15,10800
+DV1277,Tuition Term 3,Term 3,2027-01-15,10800
+DV1283,Tuition Term 1,Term 1,2026-06-15,10800
+DV1283,Tuition Term 2,Term 2,2026-10-15,10800
+DV1283,Tuition Term 3,Term 3,2027-01-15,10800
+DV1303,Tuition Term 1,Term 1,2026-06-15,10800
+DV1303,Tuition Term 2,Term 2,2026-10-15,10800
+DV1303,Tuition Term 3,Term 3,2027-01-15,10800
+DV1303,Transport Jun,Term 1,2026-06-05,1200
+DV1303,Transport Jul,Term 1,2026-07-05,1200
+DV1303,Transport Aug,Term 1,2026-08-05,1200
+DV1303,Transport Sep,Term 1,2026-09-05,1200
+DV1303,Transport Oct,Term 1,2026-10-05,1200
+DV1303,Transport Nov,Term 2,2026-11-05,1200
+DV1303,Transport Dec,Term 2,2026-12-05,1200
+DV1303,Transport Jan,Term 2,2027-01-05,1200
+DV1303,Transport Feb,Term 3,2027-02-05,1200
+DV1303,Transport Mar,Term 3,2027-03-05,1200
+DV1299,Tuition Term 1,Term 1,2026-06-15,10800
+DV1299,Tuition Term 2,Term 2,2026-10-15,10800
+DV1299,Tuition Term 3,Term 3,2027-01-15,10800
+DV1269,Tuition Term 1,Term 1,2026-06-15,10800
+DV1269,Tuition Term 2,Term 2,2026-10-15,10800
+DV1269,Tuition Term 3,Term 3,2027-01-15,10800
+DV1286,Tuition Term 1,Term 1,2026-06-15,10800
+DV1286,Tuition Term 2,Term 2,2026-10-15,10800
+DV1286,Tuition Term 3,Term 3,2027-01-15,10800
+DV1265,Tuition Term 1,Term 1,2026-06-15,10800
+DV1265,Tuition Term 2,Term 2,2026-10-15,10800
+DV1265,Tuition Term 3,Term 3,2027-01-15,10800
+DV1301,Tuition Term 1,Term 1,2026-06-15,10800
+DV1301,Tuition Term 2,Term 2,2026-10-15,10800
+DV1301,Tuition Term 3,Term 3,2027-01-15,10800
+DV1297,Tuition Term 1,Term 1,2026-06-15,10800
+DV1297,Tuition Term 2,Term 2,2026-10-15,10800
+DV1297,Tuition Term 3,Term 3,2027-01-15,10800
+DV1294,Tuition Term 1,Term 1,2026-06-15,10800
+DV1294,Tuition Term 2,Term 2,2026-10-15,10800
+DV1294,Tuition Term 3,Term 3,2027-01-15,10800
+DV1294,Transport Jun,Term 1,2026-06-05,1200
+DV1294,Transport Jul,Term 1,2026-07-05,1200
+DV1294,Transport Aug,Term 1,2026-08-05,1200
+DV1294,Transport Sep,Term 1,2026-09-05,1200
+DV1294,Transport Oct,Term 1,2026-10-05,1200
+DV1294,Transport Nov,Term 2,2026-11-05,1200
+DV1294,Transport Dec,Term 2,2026-12-05,1200
+DV1294,Transport Jan,Term 2,2027-01-05,1200
+DV1294,Transport Feb,Term 3,2027-02-05,1200
+DV1294,Transport Mar,Term 3,2027-03-05,1200
+DV1304,Tuition Term 1,Term 1,2026-06-15,10800
+DV1304,Tuition Term 2,Term 2,2026-10-15,10800
+DV1304,Tuition Term 3,Term 3,2027-01-15,10800
+DV1536,Tuition Term 1,Term 1,2026-06-15,10800
+DV1536,Tuition Term 2,Term 2,2026-10-15,10800
+DV1536,Tuition Term 3,Term 3,2027-01-15,10800
+DV1290,Tuition Term 1,Term 1,2026-06-15,10800
+DV1290,Tuition Term 2,Term 2,2026-10-15,10800
+DV1290,Tuition Term 3,Term 3,2027-01-15,10800
+DV1290,Transport Jun,Term 1,2026-06-05,1200
+DV1290,Transport Jul,Term 1,2026-07-05,1200
+DV1290,Transport Aug,Term 1,2026-08-05,1200
+DV1290,Transport Sep,Term 1,2026-09-05,1200
+DV1290,Transport Oct,Term 1,2026-10-05,1200
+DV1290,Transport Nov,Term 2,2026-11-05,1200
+DV1290,Transport Dec,Term 2,2026-12-05,1200
+DV1290,Transport Jan,Term 2,2027-01-05,1200
+DV1290,Transport Feb,Term 3,2027-02-05,1200
+DV1290,Transport Mar,Term 3,2027-03-05,1200
+DV1302,Tuition Term 1,Term 1,2026-06-15,10800
+DV1302,Tuition Term 2,Term 2,2026-10-15,10800
+DV1302,Tuition Term 3,Term 3,2027-01-15,10800
+DV1287,Tuition Term 1,Term 1,2026-06-15,10800
+DV1287,Tuition Term 2,Term 2,2026-10-15,10800
+DV1287,Tuition Term 3,Term 3,2027-01-15,10800
+DV1339,Tuition Term 1,Term 1,2026-06-15,11700
+DV1339,Tuition Term 2,Term 2,2026-10-15,11700
+DV1339,Tuition Term 3,Term 3,2027-01-15,11700
+DV1326,Tuition Term 1,Term 1,2026-06-15,11700
+DV1326,Tuition Term 2,Term 2,2026-10-15,11700
+DV1326,Tuition Term 3,Term 3,2027-01-15,11700
+DV1314,Tuition Term 1,Term 1,2026-06-15,11700
+DV1314,Tuition Term 2,Term 2,2026-10-15,11700
+DV1314,Tuition Term 3,Term 3,2027-01-15,11700
+DV1312,Tuition Term 1,Term 1,2026-06-15,11700
+DV1312,Tuition Term 2,Term 2,2026-10-15,11700
+DV1312,Tuition Term 3,Term 3,2027-01-15,11700
+DV1319,Tuition Term 1,Term 1,2026-06-15,11700
+DV1319,Tuition Term 2,Term 2,2026-10-15,11700
+DV1319,Tuition Term 3,Term 3,2027-01-15,11700
+DV1323,Tuition Term 1,Term 1,2026-06-15,11700
+DV1323,Tuition Term 2,Term 2,2026-10-15,11700
+DV1323,Tuition Term 3,Term 3,2027-01-15,11700
+DV1315,Tuition Term 1,Term 1,2026-06-15,11700
+DV1315,Tuition Term 2,Term 2,2026-10-15,11700
+DV1315,Tuition Term 3,Term 3,2027-01-15,11700
+DV1330,Tuition Term 1,Term 1,2026-06-15,11700
+DV1330,Tuition Term 2,Term 2,2026-10-15,11700
+DV1330,Tuition Term 3,Term 3,2027-01-15,11700
+DV1331,Tuition Term 1,Term 1,2026-06-15,11700
+DV1331,Tuition Term 2,Term 2,2026-10-15,11700
+DV1331,Tuition Term 3,Term 3,2027-01-15,11700
+DV1331,Transport Jun,Term 1,2026-06-05,1200
+DV1331,Transport Jul,Term 1,2026-07-05,1200
+DV1331,Transport Aug,Term 1,2026-08-05,1200
+DV1331,Transport Sep,Term 1,2026-09-05,1200
+DV1331,Transport Oct,Term 1,2026-10-05,1200
+DV1331,Transport Nov,Term 2,2026-11-05,1200
+DV1331,Transport Dec,Term 2,2026-12-05,1200
+DV1331,Transport Jan,Term 2,2027-01-05,1200
+DV1331,Transport Feb,Term 3,2027-02-05,1200
+DV1331,Transport Mar,Term 3,2027-03-05,1200
+DV1335,Tuition Term 1,Term 1,2026-06-15,11700
+DV1335,Tuition Term 2,Term 2,2026-10-15,11700
+DV1335,Tuition Term 3,Term 3,2027-01-15,11700
+DV1335,Transport Jun,Term 1,2026-06-05,1200
+DV1335,Transport Jul,Term 1,2026-07-05,1200
+DV1335,Transport Aug,Term 1,2026-08-05,1200
+DV1335,Transport Sep,Term 1,2026-09-05,1200
+DV1335,Transport Oct,Term 1,2026-10-05,1200
+DV1335,Transport Nov,Term 2,2026-11-05,1200
+DV1335,Transport Dec,Term 2,2026-12-05,1200
+DV1335,Transport Jan,Term 2,2027-01-05,1200
+DV1335,Transport Feb,Term 3,2027-02-05,1200
+DV1335,Transport Mar,Term 3,2027-03-05,1200
+DV1306,Tuition Term 1,Term 1,2026-06-15,11700
+DV1306,Tuition Term 2,Term 2,2026-10-15,11700
+DV1306,Tuition Term 3,Term 3,2027-01-15,11700
+DV1306,Transport Jun,Term 1,2026-06-05,1200
+DV1306,Transport Jul,Term 1,2026-07-05,1200
+DV1306,Transport Aug,Term 1,2026-08-05,1200
+DV1306,Transport Sep,Term 1,2026-09-05,1200
+DV1306,Transport Oct,Term 1,2026-10-05,1200
+DV1306,Transport Nov,Term 2,2026-11-05,1200
+DV1306,Transport Dec,Term 2,2026-12-05,1200
+DV1306,Transport Jan,Term 2,2027-01-05,1200
+DV1306,Transport Feb,Term 3,2027-02-05,1200
+DV1306,Transport Mar,Term 3,2027-03-05,1200
+DV1577,Tuition Term 1,Term 1,2026-09-25,11700
+DV1577,Tuition Term 2,Term 2,2026-10-15,11700
+DV1577,Tuition Term 3,Term 3,2027-01-15,11700
+DV1310,Tuition Term 1,Term 1,2026-06-15,11700
+DV1310,Tuition Term 2,Term 2,2026-10-15,11700
+DV1310,Tuition Term 3,Term 3,2027-01-15,11700
+DV1320,Tuition Term 1,Term 1,2026-06-15,11700
+DV1320,Tuition Term 2,Term 2,2026-10-15,11700
+DV1320,Tuition Term 3,Term 3,2027-01-15,11700
+DV1309,Tuition Term 1,Term 1,2026-06-15,11700
+DV1309,Tuition Term 2,Term 2,2026-10-15,11700
+DV1309,Tuition Term 3,Term 3,2027-01-15,11700
+DV1309,Transport Jun,Term 1,2026-06-05,1200
+DV1309,Transport Jul,Term 1,2026-07-05,1200
+DV1309,Transport Aug,Term 1,2026-08-05,1200
+DV1309,Transport Sep,Term 1,2026-09-05,1200
+DV1309,Transport Oct,Term 1,2026-10-05,1200
+DV1309,Transport Nov,Term 2,2026-11-05,1200
+DV1309,Transport Dec,Term 2,2026-12-05,1200
+DV1309,Transport Jan,Term 2,2027-01-05,1200
+DV1309,Transport Feb,Term 3,2027-02-05,1200
+DV1309,Transport Mar,Term 3,2027-03-05,1200
+DV1324,Tuition Term 1,Term 1,2026-06-15,11700
+DV1324,Tuition Term 2,Term 2,2026-10-15,11700
+DV1324,Tuition Term 3,Term 3,2027-01-15,11700
+DV1307,Tuition Term 1,Term 1,2026-06-15,11700
+DV1307,Tuition Term 2,Term 2,2026-10-15,11700
+DV1307,Tuition Term 3,Term 3,2027-01-15,11700
+DV1313,Tuition Term 1,Term 1,2026-06-15,11700
+DV1313,Tuition Term 2,Term 2,2026-10-15,11700
+DV1313,Tuition Term 3,Term 3,2027-01-15,11700
+DV1313,Transport Jun,Term 1,2026-06-05,1200
+DV1313,Transport Jul,Term 1,2026-07-05,1200
+DV1313,Transport Aug,Term 1,2026-08-05,1200
+DV1313,Transport Sep,Term 1,2026-09-05,1200
+DV1313,Transport Oct,Term 1,2026-10-05,1200
+DV1313,Transport Nov,Term 2,2026-11-05,1200
+DV1313,Transport Dec,Term 2,2026-12-05,1200
+DV1313,Transport Jan,Term 2,2027-01-05,1200
+DV1313,Transport Feb,Term 3,2027-02-05,1200
+DV1313,Transport Mar,Term 3,2027-03-05,1200
+DV1336,Tuition Term 1,Term 1,2026-06-15,11700
+DV1336,Tuition Term 2,Term 2,2026-10-15,11700
+DV1336,Tuition Term 3,Term 3,2027-01-15,11700
+DV1336,Transport Jun,Term 1,2026-06-05,1200
+DV1336,Transport Jul,Term 1,2026-07-05,1200
+DV1336,Transport Aug,Term 1,2026-08-05,1200
+DV1336,Transport Sep,Term 1,2026-09-05,1200
+DV1336,Transport Oct,Term 1,2026-10-05,1200
+DV1336,Transport Nov,Term 2,2026-11-05,1200
+DV1336,Transport Dec,Term 2,2026-12-05,1200
+DV1336,Transport Jan,Term 2,2027-01-05,1200
+DV1336,Transport Feb,Term 3,2027-02-05,1200
+DV1336,Transport Mar,Term 3,2027-03-05,1200
+DV1305,Tuition Term 1,Term 1,2026-06-15,11700
+DV1305,Tuition Term 2,Term 2,2026-10-15,11700
+DV1305,Tuition Term 3,Term 3,2027-01-15,11700
+DV1305,Transport Jun,Term 1,2026-06-05,1200
+DV1305,Transport Jul,Term 1,2026-07-05,1200
+DV1305,Transport Aug,Term 1,2026-08-05,1200
+DV1305,Transport Sep,Term 1,2026-09-05,1200
+DV1305,Transport Oct,Term 1,2026-10-05,1200
+DV1305,Transport Nov,Term 2,2026-11-05,1200
+DV1305,Transport Dec,Term 2,2026-12-05,1200
+DV1305,Transport Jan,Term 2,2027-01-05,1200
+DV1305,Transport Feb,Term 3,2027-02-05,1200
+DV1305,Transport Mar,Term 3,2027-03-05,1200
+DV1327,Tuition Term 1,Term 1,2026-06-15,11700
+DV1327,Tuition Term 2,Term 2,2026-10-15,11700
+DV1327,Tuition Term 3,Term 3,2027-01-15,11700
+DV1327,Transport Jun,Term 1,2026-06-05,1200
+DV1327,Transport Jul,Term 1,2026-07-05,1200
+DV1327,Transport Aug,Term 1,2026-08-05,1200
+DV1327,Transport Sep,Term 1,2026-09-05,1200
+DV1327,Transport Oct,Term 1,2026-10-05,1200
+DV1327,Transport Nov,Term 2,2026-11-05,1200
+DV1327,Transport Dec,Term 2,2026-12-05,1200
+DV1327,Transport Jan,Term 2,2027-01-05,1200
+DV1327,Transport Feb,Term 3,2027-02-05,1200
+DV1327,Transport Mar,Term 3,2027-03-05,1200
+DV1334,Tuition Term 1,Term 1,2026-06-15,11700
+DV1334,Tuition Term 2,Term 2,2026-10-15,11700
+DV1334,Tuition Term 3,Term 3,2027-01-15,11700
+DV1342,Tuition Term 1,Term 1,2026-06-15,11700
+DV1342,Tuition Term 2,Term 2,2026-10-15,11700
+DV1342,Tuition Term 3,Term 3,2027-01-15,11700
+DV1311,Tuition Term 1,Term 1,2026-06-15,11700
+DV1311,Tuition Term 2,Term 2,2026-10-15,11700
+DV1311,Tuition Term 3,Term 3,2027-01-15,11700
+DV1322,Tuition Term 1,Term 1,2026-06-15,11700
+DV1322,Tuition Term 2,Term 2,2026-10-15,11700
+DV1322,Tuition Term 3,Term 3,2027-01-15,11700
+DV1322,Transport Jun,Term 1,2026-06-05,1200
+DV1322,Transport Jul,Term 1,2026-07-05,1200
+DV1322,Transport Aug,Term 1,2026-08-05,1200
+DV1322,Transport Sep,Term 1,2026-09-05,1200
+DV1322,Transport Oct,Term 1,2026-10-05,1200
+DV1322,Transport Nov,Term 2,2026-11-05,1200
+DV1322,Transport Dec,Term 2,2026-12-05,1200
+DV1322,Transport Jan,Term 2,2027-01-05,1200
+DV1322,Transport Feb,Term 3,2027-02-05,1200
+DV1322,Transport Mar,Term 3,2027-03-05,1200
+DV1328,Tuition Term 1,Term 1,2026-06-15,11700
+DV1328,Tuition Term 2,Term 2,2026-10-15,11700
+DV1328,Tuition Term 3,Term 3,2027-01-15,11700
+DV1561,Tuition Term 1,Term 1,2026-07-07,11700
+DV1561,Tuition Term 2,Term 2,2026-10-15,11700
+DV1561,Tuition Term 3,Term 3,2027-01-15,11700
+DV1325,Tuition Term 1,Term 1,2026-06-15,11700
+DV1325,Tuition Term 2,Term 2,2026-10-15,11700
+DV1325,Tuition Term 3,Term 3,2027-01-15,11700
+DV1325,Transport Jun,Term 1,2026-06-05,1200
+DV1325,Transport Jul,Term 1,2026-07-05,1200
+DV1325,Transport Aug,Term 1,2026-08-05,1200
+DV1325,Transport Sep,Term 1,2026-09-05,1200
+DV1325,Transport Oct,Term 1,2026-10-05,1200
+DV1325,Transport Nov,Term 2,2026-11-05,1200
+DV1325,Transport Dec,Term 2,2026-12-05,1200
+DV1325,Transport Jan,Term 2,2027-01-05,1200
+DV1325,Transport Feb,Term 3,2027-02-05,1200
+DV1325,Transport Mar,Term 3,2027-03-05,1200
+DV1338,Tuition Term 1,Term 1,2026-06-15,11700
+DV1338,Tuition Term 2,Term 2,2026-10-15,11700
+DV1338,Tuition Term 3,Term 3,2027-01-15,11700
+DV1542,Tuition Term 1,Term 1,2026-06-15,11700
+DV1542,Tuition Term 2,Term 2,2026-10-15,11700
+DV1542,Tuition Term 3,Term 3,2027-01-15,11700
+DV1329,Tuition Term 1,Term 1,2026-06-15,11700
+DV1329,Tuition Term 2,Term 2,2026-10-15,11700
+DV1329,Tuition Term 3,Term 3,2027-01-15,11700
+DV1341,Tuition Term 1,Term 1,2026-06-15,11700
+DV1341,Tuition Term 2,Term 2,2026-10-15,11700
+DV1341,Tuition Term 3,Term 3,2027-01-15,11700
+DV1341,Transport Jun,Term 1,2026-06-05,1200
+DV1341,Transport Jul,Term 1,2026-07-05,1200
+DV1341,Transport Aug,Term 1,2026-08-05,1200
+DV1341,Transport Sep,Term 1,2026-09-05,1200
+DV1341,Transport Oct,Term 1,2026-10-05,1200
+DV1341,Transport Nov,Term 2,2026-11-05,1200
+DV1341,Transport Dec,Term 2,2026-12-05,1200
+DV1341,Transport Jan,Term 2,2027-01-05,1200
+DV1341,Transport Feb,Term 3,2027-02-05,1200
+DV1341,Transport Mar,Term 3,2027-03-05,1200
+DV1534,Tuition Term 1,Term 1,2026-06-15,11700
+DV1534,Tuition Term 2,Term 2,2026-10-15,11700
+DV1534,Tuition Term 3,Term 3,2027-01-15,11700
+DV1534,Transport Jun,Term 1,2026-06-05,1200
+DV1534,Transport Jul,Term 1,2026-07-05,1200
+DV1534,Transport Aug,Term 1,2026-08-05,1200
+DV1534,Transport Sep,Term 1,2026-09-05,1200
+DV1534,Transport Oct,Term 1,2026-10-05,1200
+DV1534,Transport Nov,Term 2,2026-11-05,1200
+DV1534,Transport Dec,Term 2,2026-12-05,1200
+DV1534,Transport Jan,Term 2,2027-01-05,1200
+DV1534,Transport Feb,Term 3,2027-02-05,1200
+DV1534,Transport Mar,Term 3,2027-03-05,1200
+DV1318,Tuition Term 1,Term 1,2026-06-15,11700
+DV1318,Tuition Term 2,Term 2,2026-10-15,11700
+DV1318,Tuition Term 3,Term 3,2027-01-15,11700
+DV1318,Transport Jun,Term 1,2026-06-05,1200
+DV1318,Transport Jul,Term 1,2026-07-05,1200
+DV1318,Transport Aug,Term 1,2026-08-05,1200
+DV1318,Transport Sep,Term 1,2026-09-05,1200
+DV1318,Transport Oct,Term 1,2026-10-05,1200
+DV1318,Transport Nov,Term 2,2026-11-05,1200
+DV1318,Transport Dec,Term 2,2026-12-05,1200
+DV1318,Transport Jan,Term 2,2027-01-05,1200
+DV1318,Transport Feb,Term 3,2027-02-05,1200
+DV1318,Transport Mar,Term 3,2027-03-05,1200
+DV1333,Tuition Term 1,Term 1,2026-06-15,11700
+DV1333,Tuition Term 2,Term 2,2026-10-15,11700
+DV1333,Tuition Term 3,Term 3,2027-01-15,11700
+DV1332,Tuition Term 1,Term 1,2026-06-15,11700
+DV1332,Tuition Term 2,Term 2,2026-10-15,11700
+DV1332,Tuition Term 3,Term 3,2027-01-15,11700
+DV1340,Tuition Term 1,Term 1,2026-06-15,11700
+DV1340,Tuition Term 2,Term 2,2026-10-15,11700
+DV1340,Tuition Term 3,Term 3,2027-01-15,11700
+DV1343,Tuition Term 1,Term 1,2026-06-15,11700
+DV1343,Tuition Term 2,Term 2,2026-10-15,11700
+DV1343,Tuition Term 3,Term 3,2027-01-15,11700
+DV1578,Tuition Term 2,Term 2,2026-10-21,11700
+DV1578,Tuition Term 3,Term 3,2027-01-15,11700
+DV1308,Tuition Term 1,Term 1,2026-06-15,11700
+DV1308,Tuition Term 2,Term 2,2026-10-15,11700
+DV1308,Tuition Term 3,Term 3,2027-01-15,11700
+DV1316,Tuition Term 1,Term 1,2026-06-15,11700
+DV1316,Tuition Term 2,Term 2,2026-10-15,11700
+DV1316,Tuition Term 3,Term 3,2027-01-15,11700
+DV1556,Tuition Term 1,Term 1,2026-06-29,11700
+DV1556,Tuition Term 2,Term 2,2026-10-15,11700
+DV1556,Tuition Term 3,Term 3,2027-01-15,11700
+DV1556,Transport Jul,Term 1,2026-07-05,1200
+DV1556,Transport Aug,Term 1,2026-08-05,1200
+DV1556,Transport Sep,Term 1,2026-09-05,1200
+DV1556,Transport Oct,Term 1,2026-10-05,1200
+DV1556,Transport Nov,Term 2,2026-11-05,1200
+DV1556,Transport Dec,Term 2,2026-12-05,1200
+DV1556,Transport Jan,Term 2,2027-01-05,1200
+DV1556,Transport Feb,Term 3,2027-02-05,1200
+DV1556,Transport Mar,Term 3,2027-03-05,1200
+DV1337,Tuition Term 1,Term 1,2026-06-15,11700
+DV1337,Tuition Term 2,Term 2,2026-10-15,11700
+DV1337,Tuition Term 3,Term 3,2027-01-15,11700
+DV1337,Transport Jun,Term 1,2026-06-05,1200
+DV1337,Transport Jul,Term 1,2026-07-05,1200
+DV1337,Transport Aug,Term 1,2026-08-05,1200
+DV1337,Transport Sep,Term 1,2026-09-05,1200
+DV1337,Transport Oct,Term 1,2026-10-05,1200
+DV1337,Transport Nov,Term 2,2026-11-05,1200
+DV1337,Transport Dec,Term 2,2026-12-05,1200
+DV1337,Transport Jan,Term 2,2027-01-05,1200
+DV1337,Transport Feb,Term 3,2027-02-05,1200
+DV1337,Transport Mar,Term 3,2027-03-05,1200
+DV1321,Tuition Term 1,Term 1,2026-06-15,11700
+DV1321,Tuition Term 2,Term 2,2026-10-15,11700
+DV1321,Tuition Term 3,Term 3,2027-01-15,11700
+DV1321,Transport Jun,Term 1,2026-06-05,1200
+DV1321,Transport Jul,Term 1,2026-07-05,1200
+DV1321,Transport Aug,Term 1,2026-08-05,1200
+DV1321,Transport Sep,Term 1,2026-09-05,1200
+DV1321,Transport Oct,Term 1,2026-10-05,1200
+DV1321,Transport Nov,Term 2,2026-11-05,1200
+DV1321,Transport Dec,Term 2,2026-12-05,1200
+DV1321,Transport Jan,Term 2,2027-01-05,1200
+DV1321,Transport Feb,Term 3,2027-02-05,1200
+DV1321,Transport Mar,Term 3,2027-03-05,1200
+DV1317,Tuition Term 1,Term 1,2026-06-15,11700
+DV1317,Tuition Term 2,Term 2,2026-10-15,11700
+DV1317,Tuition Term 3,Term 3,2027-01-15,11700
+DV1317,Transport Jun,Term 1,2026-06-05,1200
+DV1317,Transport Jul,Term 1,2026-07-05,1200
+DV1317,Transport Aug,Term 1,2026-08-05,1200
+DV1317,Transport Sep,Term 1,2026-09-05,1200
+DV1317,Transport Oct,Term 1,2026-10-05,1200
+DV1317,Transport Nov,Term 2,2026-11-05,1200
+DV1317,Transport Dec,Term 2,2026-12-05,1200
+DV1317,Transport Jan,Term 2,2027-01-05,1200
+DV1317,Transport Feb,Term 3,2027-02-05,1200
+DV1317,Transport Mar,Term 3,2027-03-05,1200
+DV1357,Tuition Term 1,Term 1,2026-06-15,12500
+DV1357,Tuition Term 2,Term 2,2026-10-15,12500
+DV1357,Tuition Term 3,Term 3,2027-01-15,12500
+DV1357,Transport Jun,Term 1,2026-06-05,1200
+DV1357,Transport Jul,Term 1,2026-07-05,1200
+DV1357,Transport Aug,Term 1,2026-08-05,1200
+DV1357,Transport Sep,Term 1,2026-09-05,1200
+DV1357,Transport Oct,Term 1,2026-10-05,1200
+DV1357,Transport Nov,Term 2,2026-11-05,1200
+DV1357,Transport Dec,Term 2,2026-12-05,1200
+DV1357,Transport Jan,Term 2,2027-01-05,1200
+DV1357,Transport Feb,Term 3,2027-02-05,1200
+DV1357,Transport Mar,Term 3,2027-03-05,1200
+DV1365,Tuition Term 1,Term 1,2026-06-15,12500
+DV1365,Tuition Term 2,Term 2,2026-10-15,12500
+DV1365,Tuition Term 3,Term 3,2027-01-15,12500
+DV1365,Transport Jun,Term 1,2026-06-05,1200
+DV1365,Transport Jul,Term 1,2026-07-05,1200
+DV1365,Transport Aug,Term 1,2026-08-05,1200
+DV1365,Transport Sep,Term 1,2026-09-05,1200
+DV1365,Transport Oct,Term 1,2026-10-05,1200
+DV1365,Transport Nov,Term 2,2026-11-05,1200
+DV1365,Transport Dec,Term 2,2026-12-05,1200
+DV1365,Transport Jan,Term 2,2027-01-05,1200
+DV1365,Transport Feb,Term 3,2027-02-05,1200
+DV1365,Transport Mar,Term 3,2027-03-05,1200
+DV1382,Tuition Term 1,Term 1,2026-06-15,12500
+DV1382,Tuition Term 2,Term 2,2026-10-15,12500
+DV1382,Tuition Term 3,Term 3,2027-01-15,12500
+DV1351,Tuition Term 1,Term 1,2026-06-15,12500
+DV1351,Tuition Term 2,Term 2,2026-10-15,12500
+DV1351,Tuition Term 3,Term 3,2027-01-15,12500
+DV1379,Tuition Term 1,Term 1,2026-06-15,12500
+DV1379,Tuition Term 2,Term 2,2026-10-15,12500
+DV1379,Tuition Term 3,Term 3,2027-01-15,12500
+DV1359,Tuition Term 1,Term 1,2026-06-15,12500
+DV1359,Tuition Term 2,Term 2,2026-10-15,12500
+DV1359,Tuition Term 3,Term 3,2027-01-15,12500
+DV1359,Transport Jun,Term 1,2026-06-05,1200
+DV1359,Transport Jul,Term 1,2026-07-05,1200
+DV1359,Transport Aug,Term 1,2026-08-05,1200
+DV1359,Transport Sep,Term 1,2026-09-05,1200
+DV1359,Transport Oct,Term 1,2026-10-05,1200
+DV1359,Transport Nov,Term 2,2026-11-05,1200
+DV1359,Transport Dec,Term 2,2026-12-05,1200
+DV1359,Transport Jan,Term 2,2027-01-05,1200
+DV1359,Transport Feb,Term 3,2027-02-05,1200
+DV1359,Transport Mar,Term 3,2027-03-05,1200
+DV1376,Tuition Term 1,Term 1,2026-06-15,12500
+DV1376,Tuition Term 2,Term 2,2026-10-15,12500
+DV1376,Tuition Term 3,Term 3,2027-01-15,12500
+DV1378,Tuition Term 1,Term 1,2026-06-15,12500
+DV1378,Tuition Term 2,Term 2,2026-10-15,12500
+DV1378,Tuition Term 3,Term 3,2027-01-15,12500
+DV1378,Transport Jun,Term 1,2026-06-05,1200
+DV1378,Transport Jul,Term 1,2026-07-05,1200
+DV1378,Transport Aug,Term 1,2026-08-05,1200
+DV1378,Transport Sep,Term 1,2026-09-05,1200
+DV1378,Transport Oct,Term 1,2026-10-05,1200
+DV1378,Transport Nov,Term 2,2026-11-05,1200
+DV1378,Transport Dec,Term 2,2026-12-05,1200
+DV1378,Transport Jan,Term 2,2027-01-05,1200
+DV1378,Transport Feb,Term 3,2027-02-05,1200
+DV1378,Transport Mar,Term 3,2027-03-05,1200
+DV1368,Tuition Term 1,Term 1,2026-06-15,12500
+DV1368,Tuition Term 2,Term 2,2026-10-15,12500
+DV1368,Tuition Term 3,Term 3,2027-01-15,12500
+DV1362,Tuition Term 1,Term 1,2026-06-15,12500
+DV1362,Tuition Term 2,Term 2,2026-10-15,12500
+DV1362,Tuition Term 3,Term 3,2027-01-15,12500
+DV1345,Tuition Term 1,Term 1,2026-06-15,12500
+DV1345,Tuition Term 2,Term 2,2026-10-15,12500
+DV1345,Tuition Term 3,Term 3,2027-01-15,12500
+DV1345,Transport Jun,Term 1,2026-06-05,1200
+DV1345,Transport Jul,Term 1,2026-07-05,1200
+DV1345,Transport Aug,Term 1,2026-08-05,1200
+DV1345,Transport Sep,Term 1,2026-09-05,1200
+DV1345,Transport Oct,Term 1,2026-10-05,1200
+DV1345,Transport Nov,Term 2,2026-11-05,1200
+DV1345,Transport Dec,Term 2,2026-12-05,1200
+DV1345,Transport Jan,Term 2,2027-01-05,1200
+DV1345,Transport Feb,Term 3,2027-02-05,1200
+DV1345,Transport Mar,Term 3,2027-03-05,1200
+DV1353,Tuition Term 1,Term 1,2026-06-15,12500
+DV1353,Tuition Term 2,Term 2,2026-10-15,12500
+DV1353,Tuition Term 3,Term 3,2027-01-15,12500
+DV1353,Transport Jun,Term 1,2026-06-05,1200
+DV1353,Transport Jul,Term 1,2026-07-05,1200
+DV1353,Transport Aug,Term 1,2026-08-05,1200
+DV1353,Transport Sep,Term 1,2026-09-05,1200
+DV1353,Transport Oct,Term 1,2026-10-05,1200
+DV1353,Transport Nov,Term 2,2026-11-05,1200
+DV1353,Transport Dec,Term 2,2026-12-05,1200
+DV1353,Transport Jan,Term 2,2027-01-05,1200
+DV1353,Transport Feb,Term 3,2027-02-05,1200
+DV1353,Transport Mar,Term 3,2027-03-05,1200
+DV1356,Tuition Term 1,Term 1,2026-06-15,12500
+DV1356,Tuition Term 2,Term 2,2026-10-15,12500
+DV1356,Tuition Term 3,Term 3,2027-01-15,12500
+DV1356,Transport Jun,Term 1,2026-06-05,1200
+DV1356,Transport Jul,Term 1,2026-07-05,1200
+DV1356,Transport Aug,Term 1,2026-08-05,1200
+DV1356,Transport Sep,Term 1,2026-09-05,1200
+DV1356,Transport Oct,Term 1,2026-10-05,1200
+DV1356,Transport Nov,Term 2,2026-11-05,1200
+DV1356,Transport Dec,Term 2,2026-12-05,1200
+DV1356,Transport Jan,Term 2,2027-01-05,1200
+DV1356,Transport Feb,Term 3,2027-02-05,1200
+DV1356,Transport Mar,Term 3,2027-03-05,1200
+DV1380,Tuition Term 1,Term 1,2026-06-15,12500
+DV1380,Tuition Term 2,Term 2,2026-10-15,12500
+DV1380,Tuition Term 3,Term 3,2027-01-15,12500
+DV1579,Tuition Term 2,Term 2,2026-11-07,12500
+DV1579,Tuition Term 3,Term 3,2027-01-15,12500
+DV1366,Tuition Term 1,Term 1,2026-06-15,12500
+DV1366,Tuition Term 2,Term 2,2026-10-15,12500
+DV1366,Tuition Term 3,Term 3,2027-01-15,12500
+DV1375,Tuition Term 1,Term 1,2026-06-15,12500
+DV1375,Tuition Term 2,Term 2,2026-10-15,12500
+DV1375,Tuition Term 3,Term 3,2027-01-15,12500
+DV1355,Tuition Term 1,Term 1,2026-06-15,12500
+DV1355,Tuition Term 2,Term 2,2026-10-15,12500
+DV1355,Tuition Term 3,Term 3,2027-01-15,12500
+DV1344,Tuition Term 1,Term 1,2026-06-15,12500
+DV1344,Tuition Term 2,Term 2,2026-10-15,12500
+DV1344,Tuition Term 3,Term 3,2027-01-15,12500
+DV1346,Tuition Term 1,Term 1,2026-06-15,12500
+DV1346,Tuition Term 2,Term 2,2026-10-15,12500
+DV1346,Tuition Term 3,Term 3,2027-01-15,12500
+DV1346,Transport Jun,Term 1,2026-06-05,1200
+DV1346,Transport Jul,Term 1,2026-07-05,1200
+DV1346,Transport Aug,Term 1,2026-08-05,1200
+DV1346,Transport Sep,Term 1,2026-09-05,1200
+DV1346,Transport Oct,Term 1,2026-10-05,1200
+DV1346,Transport Nov,Term 2,2026-11-05,1200
+DV1346,Transport Dec,Term 2,2026-12-05,1200
+DV1346,Transport Jan,Term 2,2027-01-05,1200
+DV1346,Transport Feb,Term 3,2027-02-05,1200
+DV1346,Transport Mar,Term 3,2027-03-05,1200
+DV1374,Tuition Term 1,Term 1,2026-06-15,12500
+DV1374,Tuition Term 2,Term 2,2026-10-15,12500
+DV1374,Tuition Term 3,Term 3,2027-01-15,12500
+DV1532,Tuition Term 1,Term 1,2026-06-15,12500
+DV1532,Tuition Term 2,Term 2,2026-10-15,12500
+DV1532,Tuition Term 3,Term 3,2027-01-15,12500
+DV1360,Tuition Term 1,Term 1,2026-06-15,12500
+DV1360,Tuition Term 2,Term 2,2026-10-15,12500
+DV1360,Tuition Term 3,Term 3,2027-01-15,12500
+DV1360,Transport Jun,Term 1,2026-06-05,1200
+DV1360,Transport Jul,Term 1,2026-07-05,1200
+DV1360,Transport Aug,Term 1,2026-08-05,1200
+DV1360,Transport Sep,Term 1,2026-09-05,1200
+DV1360,Transport Oct,Term 1,2026-10-05,1200
+DV1360,Transport Nov,Term 2,2026-11-05,1200
+DV1360,Transport Dec,Term 2,2026-12-05,1200
+DV1360,Transport Jan,Term 2,2027-01-05,1200
+DV1360,Transport Feb,Term 3,2027-02-05,1200
+DV1360,Transport Mar,Term 3,2027-03-05,1200
+DV1372,Tuition Term 1,Term 1,2026-06-15,12500
+DV1372,Tuition Term 2,Term 2,2026-10-15,12500
+DV1372,Tuition Term 3,Term 3,2027-01-15,12500
+DV1372,Transport Jun,Term 1,2026-06-05,1200
+DV1372,Transport Jul,Term 1,2026-07-05,1200
+DV1372,Transport Aug,Term 1,2026-08-05,1200
+DV1372,Transport Sep,Term 1,2026-09-05,1200
+DV1372,Transport Oct,Term 1,2026-10-05,1200
+DV1372,Transport Nov,Term 2,2026-11-05,1200
+DV1372,Transport Dec,Term 2,2026-12-05,1200
+DV1372,Transport Jan,Term 2,2027-01-05,1200
+DV1372,Transport Feb,Term 3,2027-02-05,1200
+DV1372,Transport Mar,Term 3,2027-03-05,1200
+DV1347,Tuition Term 1,Term 1,2026-06-15,12500
+DV1347,Tuition Term 2,Term 2,2026-10-15,12500
+DV1347,Tuition Term 3,Term 3,2027-01-15,12500
+DV1377,Tuition Term 1,Term 1,2026-06-15,12500
+DV1377,Tuition Term 2,Term 2,2026-10-15,12500
+DV1377,Tuition Term 3,Term 3,2027-01-15,12500
+DV1361,Tuition Term 1,Term 1,2026-06-15,12500
+DV1361,Tuition Term 2,Term 2,2026-10-15,12500
+DV1361,Tuition Term 3,Term 3,2027-01-15,12500
+DV1348,Tuition Term 1,Term 1,2026-06-15,12500
+DV1348,Tuition Term 2,Term 2,2026-10-15,12500
+DV1348,Tuition Term 3,Term 3,2027-01-15,12500
+DV1367,Tuition Term 1,Term 1,2026-06-15,12500
+DV1367,Tuition Term 2,Term 2,2026-10-15,12500
+DV1367,Tuition Term 3,Term 3,2027-01-15,12500
+DV1363,Tuition Term 1,Term 1,2026-06-15,12500
+DV1363,Tuition Term 2,Term 2,2026-10-15,12500
+DV1363,Tuition Term 3,Term 3,2027-01-15,12500
+DV1354,Tuition Term 1,Term 1,2026-06-15,12500
+DV1354,Tuition Term 2,Term 2,2026-10-15,12500
+DV1354,Tuition Term 3,Term 3,2027-01-15,12500
+DV1370,Tuition Term 1,Term 1,2026-06-15,12500
+DV1370,Tuition Term 2,Term 2,2026-10-15,12500
+DV1370,Tuition Term 3,Term 3,2027-01-15,12500
+DV1373,Tuition Term 1,Term 1,2026-06-15,12500
+DV1373,Tuition Term 2,Term 2,2026-10-15,12500
+DV1373,Tuition Term 3,Term 3,2027-01-15,12500
+DV1373,Transport Jun,Term 1,2026-06-05,1200
+DV1373,Transport Jul,Term 1,2026-07-05,1200
+DV1373,Transport Aug,Term 1,2026-08-05,1200
+DV1373,Transport Sep,Term 1,2026-09-05,1200
+DV1373,Transport Oct,Term 1,2026-10-05,1200
+DV1373,Transport Nov,Term 2,2026-11-05,1200
+DV1373,Transport Dec,Term 2,2026-12-05,1200
+DV1373,Transport Jan,Term 2,2027-01-05,1200
+DV1373,Transport Feb,Term 3,2027-02-05,1200
+DV1373,Transport Mar,Term 3,2027-03-05,1200
+DV1352,Tuition Term 1,Term 1,2026-06-15,12500
+DV1352,Tuition Term 2,Term 2,2026-10-15,12500
+DV1352,Tuition Term 3,Term 3,2027-01-15,12500
+DV1352,Transport Jun,Term 1,2026-06-05,1200
+DV1352,Transport Jul,Term 1,2026-07-05,1200
+DV1352,Transport Aug,Term 1,2026-08-05,1200
+DV1352,Transport Sep,Term 1,2026-09-05,1200
+DV1352,Transport Oct,Term 1,2026-10-05,1200
+DV1352,Transport Nov,Term 2,2026-11-05,1200
+DV1352,Transport Dec,Term 2,2026-12-05,1200
+DV1352,Transport Jan,Term 2,2027-01-05,1200
+DV1352,Transport Feb,Term 3,2027-02-05,1200
+DV1352,Transport Mar,Term 3,2027-03-05,1200
+DV1381,Tuition Term 1,Term 1,2026-06-15,12500
+DV1381,Tuition Term 2,Term 2,2026-10-15,12500
+DV1381,Tuition Term 3,Term 3,2027-01-15,12500
+DV1364,Tuition Term 1,Term 1,2026-06-15,12500
+DV1364,Tuition Term 2,Term 2,2026-10-15,12500
+DV1364,Tuition Term 3,Term 3,2027-01-15,12500
+DV1369,Tuition Term 1,Term 1,2026-06-15,12500
+DV1369,Tuition Term 2,Term 2,2026-10-15,12500
+DV1369,Tuition Term 3,Term 3,2027-01-15,12500
+DV1369,Transport Jun,Term 1,2026-06-05,1200
+DV1369,Transport Jul,Term 1,2026-07-05,1200
+DV1369,Transport Aug,Term 1,2026-08-05,1200
+DV1369,Transport Sep,Term 1,2026-09-05,1200
+DV1369,Transport Oct,Term 1,2026-10-05,1200
+DV1369,Transport Nov,Term 2,2026-11-05,1200
+DV1369,Transport Dec,Term 2,2026-12-05,1200
+DV1369,Transport Jan,Term 2,2027-01-05,1200
+DV1369,Transport Feb,Term 3,2027-02-05,1200
+DV1369,Transport Mar,Term 3,2027-03-05,1200
+DV1358,Tuition Term 1,Term 1,2026-06-15,12500
+DV1358,Tuition Term 2,Term 2,2026-10-15,12500
+DV1358,Tuition Term 3,Term 3,2027-01-15,12500
+DV1371,Tuition Term 1,Term 1,2026-06-15,12500
+DV1371,Tuition Term 2,Term 2,2026-10-15,12500
+DV1371,Tuition Term 3,Term 3,2027-01-15,12500
+DV1557,Tuition Term 1,Term 1,2026-06-28,12500
+DV1557,Tuition Term 2,Term 2,2026-10-15,12500
+DV1557,Tuition Term 3,Term 3,2027-01-15,12500
+DV1508,Tuition Term 1,Term 1,2026-06-15,12500
+DV1508,Tuition Term 2,Term 2,2026-10-15,12500
+DV1508,Tuition Term 3,Term 3,2027-01-15,12500
+DV1350,Tuition Term 1,Term 1,2026-06-15,12500
+DV1350,Tuition Term 2,Term 2,2026-10-15,12500
+DV1350,Tuition Term 3,Term 3,2027-01-15,12500
+DV1349,Tuition Term 1,Term 1,2026-06-15,12500
+DV1349,Tuition Term 2,Term 2,2026-10-15,12500
+DV1349,Tuition Term 3,Term 3,2027-01-15,12500
+DV1349,Transport Jun,Term 1,2026-06-05,1200
+DV1349,Transport Jul,Term 1,2026-07-05,1200
+DV1349,Transport Aug,Term 1,2026-08-05,1200
+DV1349,Transport Sep,Term 1,2026-09-05,1200
+DV1349,Transport Oct,Term 1,2026-10-05,1200
+DV1349,Transport Nov,Term 2,2026-11-05,1200
+DV1349,Transport Dec,Term 2,2026-12-05,1200
+DV1349,Transport Jan,Term 2,2027-01-05,1200
+DV1349,Transport Feb,Term 3,2027-02-05,1200
+DV1349,Transport Mar,Term 3,2027-03-05,1200
+DV1405,Tuition Term 1,Term 1,2026-06-15,13300
+DV1405,Tuition Term 2,Term 2,2026-10-15,13300
+DV1405,Tuition Term 3,Term 3,2027-01-15,13300
+DV1401,Tuition Term 1,Term 1,2026-06-15,13300
+DV1401,Tuition Term 2,Term 2,2026-10-15,13300
+DV1401,Tuition Term 3,Term 3,2027-01-15,13300
+DV1400,Tuition Term 1,Term 1,2026-06-15,13300
+DV1400,Tuition Term 2,Term 2,2026-10-15,13300
+DV1400,Tuition Term 3,Term 3,2027-01-15,13300
+DV1563,Tuition Term 1,Term 1,2026-07-19,13300
+DV1563,Tuition Term 2,Term 2,2026-10-15,13300
+DV1563,Tuition Term 3,Term 3,2027-01-15,13300
+DV1395,Tuition Term 1,Term 1,2026-06-15,13300
+DV1395,Tuition Term 2,Term 2,2026-10-15,13300
+DV1395,Tuition Term 3,Term 3,2027-01-15,13300
+DV1397,Tuition Term 1,Term 1,2026-06-15,13300
+DV1397,Tuition Term 2,Term 2,2026-10-15,13300
+DV1397,Tuition Term 3,Term 3,2027-01-15,13300
+DV1516,Tuition Term 1,Term 1,2026-06-15,13300
+DV1516,Tuition Term 2,Term 2,2026-10-15,13300
+DV1516,Tuition Term 3,Term 3,2027-01-15,13300
+DV1516,Transport Jun,Term 1,2026-06-05,1200
+DV1516,Transport Jul,Term 1,2026-07-05,1200
+DV1516,Transport Aug,Term 1,2026-08-05,1200
+DV1516,Transport Sep,Term 1,2026-09-05,1200
+DV1516,Transport Oct,Term 1,2026-10-05,1200
+DV1516,Transport Nov,Term 2,2026-11-05,1200
+DV1516,Transport Dec,Term 2,2026-12-05,1200
+DV1516,Transport Jan,Term 2,2027-01-05,1200
+DV1516,Transport Feb,Term 3,2027-02-05,1200
+DV1516,Transport Mar,Term 3,2027-03-05,1200
+DV1385,Tuition Term 1,Term 1,2026-06-15,13300
+DV1385,Tuition Term 2,Term 2,2026-10-15,13300
+DV1385,Tuition Term 3,Term 3,2027-01-15,13300
+DV1408,Tuition Term 1,Term 1,2026-06-15,13300
+DV1408,Tuition Term 2,Term 2,2026-10-15,13300
+DV1408,Tuition Term 3,Term 3,2027-01-15,13300
+DV1411,Tuition Term 1,Term 1,2026-06-15,13300
+DV1411,Tuition Term 2,Term 2,2026-10-15,13300
+DV1411,Tuition Term 3,Term 3,2027-01-15,13300
+DV1404,Tuition Term 1,Term 1,2026-06-15,13300
+DV1404,Tuition Term 2,Term 2,2026-10-15,13300
+DV1404,Tuition Term 3,Term 3,2027-01-15,13300
+DV1406,Tuition Term 1,Term 1,2026-06-15,13300
+DV1406,Tuition Term 2,Term 2,2026-10-15,13300
+DV1406,Tuition Term 3,Term 3,2027-01-15,13300
+DV1407,Tuition Term 1,Term 1,2026-06-15,13300
+DV1407,Tuition Term 2,Term 2,2026-10-15,13300
+DV1407,Tuition Term 3,Term 3,2027-01-15,13300
+DV1407,Transport Jun,Term 1,2026-06-05,1200
+DV1407,Transport Jul,Term 1,2026-07-05,1200
+DV1407,Transport Aug,Term 1,2026-08-05,1200
+DV1407,Transport Sep,Term 1,2026-09-05,1200
+DV1407,Transport Oct,Term 1,2026-10-05,1200
+DV1407,Transport Nov,Term 2,2026-11-05,1200
+DV1407,Transport Dec,Term 2,2026-12-05,1200
+DV1407,Transport Jan,Term 2,2027-01-05,1200
+DV1407,Transport Feb,Term 3,2027-02-05,1200
+DV1407,Transport Mar,Term 3,2027-03-05,1200
+DV1398,Tuition Term 1,Term 1,2026-06-15,13300
+DV1398,Tuition Term 2,Term 2,2026-10-15,13300
+DV1398,Tuition Term 3,Term 3,2027-01-15,13300
+DV1398,Transport Jun,Term 1,2026-06-05,1200
+DV1398,Transport Jul,Term 1,2026-07-05,1200
+DV1398,Transport Aug,Term 1,2026-08-05,1200
+DV1398,Transport Sep,Term 1,2026-09-05,1200
+DV1398,Transport Oct,Term 1,2026-10-05,1200
+DV1398,Transport Nov,Term 2,2026-11-05,1200
+DV1398,Transport Dec,Term 2,2026-12-05,1200
+DV1398,Transport Jan,Term 2,2027-01-05,1200
+DV1398,Transport Feb,Term 3,2027-02-05,1200
+DV1398,Transport Mar,Term 3,2027-03-05,1200
+DV1418,Tuition Term 1,Term 1,2026-06-15,13300
+DV1418,Tuition Term 2,Term 2,2026-10-15,13300
+DV1418,Tuition Term 3,Term 3,2027-01-15,13300
+DV1418,Transport Jun,Term 1,2026-06-05,1200
+DV1418,Transport Jul,Term 1,2026-07-05,1200
+DV1418,Transport Aug,Term 1,2026-08-05,1200
+DV1418,Transport Sep,Term 1,2026-09-05,1200
+DV1418,Transport Oct,Term 1,2026-10-05,1200
+DV1418,Transport Nov,Term 2,2026-11-05,1200
+DV1418,Transport Dec,Term 2,2026-12-05,1200
+DV1418,Transport Jan,Term 2,2027-01-05,1200
+DV1418,Transport Feb,Term 3,2027-02-05,1200
+DV1418,Transport Mar,Term 3,2027-03-05,1200
+DV1553,Tuition Term 1,Term 1,2026-06-24,13300
+DV1553,Tuition Term 2,Term 2,2026-10-15,13300
+DV1553,Tuition Term 3,Term 3,2027-01-15,13300
+DV1553,Transport Jun,Term 1,2026-06-24,1200
+DV1553,Transport Jul,Term 1,2026-07-05,1200
+DV1553,Transport Aug,Term 1,2026-08-05,1200
+DV1553,Transport Sep,Term 1,2026-09-05,1200
+DV1553,Transport Oct,Term 1,2026-10-05,1200
+DV1553,Transport Nov,Term 2,2026-11-05,1200
+DV1553,Transport Dec,Term 2,2026-12-05,1200
+DV1553,Transport Jan,Term 2,2027-01-05,1200
+DV1553,Transport Feb,Term 3,2027-02-05,1200
+DV1553,Transport Mar,Term 3,2027-03-05,1200
+DV1506,Tuition Term 1,Term 1,2026-06-15,13300
+DV1506,Tuition Term 2,Term 2,2026-10-15,13300
+DV1506,Tuition Term 3,Term 3,2027-01-15,13300
+DV1388,Tuition Term 1,Term 1,2026-06-15,13300
+DV1388,Tuition Term 2,Term 2,2026-10-15,13300
+DV1388,Tuition Term 3,Term 3,2027-01-15,13300
+DV1388,Transport Jun,Term 1,2026-06-05,1200
+DV1388,Transport Jul,Term 1,2026-07-05,1200
+DV1388,Transport Aug,Term 1,2026-08-05,1200
+DV1388,Transport Sep,Term 1,2026-09-05,1200
+DV1388,Transport Oct,Term 1,2026-10-05,1200
+DV1388,Transport Nov,Term 2,2026-11-05,1200
+DV1388,Transport Dec,Term 2,2026-12-05,1200
+DV1388,Transport Jan,Term 2,2027-01-05,1200
+DV1388,Transport Feb,Term 3,2027-02-05,1200
+DV1388,Transport Mar,Term 3,2027-03-05,1200
+DV1386,Tuition Term 1,Term 1,2026-06-15,13300
+DV1386,Tuition Term 2,Term 2,2026-10-15,13300
+DV1386,Tuition Term 3,Term 3,2027-01-15,13300
+DV1414,Tuition Term 1,Term 1,2026-06-15,13300
+DV1414,Tuition Term 2,Term 2,2026-10-15,13300
+DV1414,Tuition Term 3,Term 3,2027-01-15,13300
+DV1384,Tuition Term 1,Term 1,2026-06-15,13300
+DV1384,Tuition Term 2,Term 2,2026-10-15,13300
+DV1384,Tuition Term 3,Term 3,2027-01-15,13300
+DV1384,Transport Jun,Term 1,2026-06-05,1200
+DV1384,Transport Jul,Term 1,2026-07-05,1200
+DV1384,Transport Aug,Term 1,2026-08-05,1200
+DV1384,Transport Sep,Term 1,2026-09-05,1200
+DV1384,Transport Oct,Term 1,2026-10-05,1200
+DV1384,Transport Nov,Term 2,2026-11-05,1200
+DV1384,Transport Dec,Term 2,2026-12-05,1200
+DV1384,Transport Jan,Term 2,2027-01-05,1200
+DV1384,Transport Feb,Term 3,2027-02-05,1200
+DV1384,Transport Mar,Term 3,2027-03-05,1200
+DV1410,Tuition Term 1,Term 1,2026-06-15,13300
+DV1410,Tuition Term 2,Term 2,2026-10-15,13300
+DV1410,Tuition Term 3,Term 3,2027-01-15,13300
+DV1403,Tuition Term 1,Term 1,2026-06-15,13300
+DV1403,Tuition Term 2,Term 2,2026-10-15,13300
+DV1403,Tuition Term 3,Term 3,2027-01-15,13300
+DV1383,Tuition Term 1,Term 1,2026-06-15,13300
+DV1383,Tuition Term 2,Term 2,2026-10-15,13300
+DV1383,Tuition Term 3,Term 3,2027-01-15,13300
+DV1409,Tuition Term 1,Term 1,2026-06-15,13300
+DV1409,Tuition Term 2,Term 2,2026-10-15,13300
+DV1409,Tuition Term 3,Term 3,2027-01-15,13300
+DV1415,Tuition Term 1,Term 1,2026-06-15,13300
+DV1415,Tuition Term 2,Term 2,2026-10-15,13300
+DV1415,Tuition Term 3,Term 3,2027-01-15,13300
+DV1415,Transport Jun,Term 1,2026-06-05,1200
+DV1415,Transport Jul,Term 1,2026-07-05,1200
+DV1415,Transport Aug,Term 1,2026-08-05,1200
+DV1415,Transport Sep,Term 1,2026-09-05,1200
+DV1415,Transport Oct,Term 1,2026-10-05,1200
+DV1415,Transport Nov,Term 2,2026-11-05,1200
+DV1415,Transport Dec,Term 2,2026-12-05,1200
+DV1415,Transport Jan,Term 2,2027-01-05,1200
+DV1415,Transport Feb,Term 3,2027-02-05,1200
+DV1415,Transport Mar,Term 3,2027-03-05,1200
+DV1391,Tuition Term 1,Term 1,2026-06-15,13300
+DV1391,Tuition Term 2,Term 2,2026-10-15,13300
+DV1391,Tuition Term 3,Term 3,2027-01-15,13300
+DV1584,Tuition Term 2,Term 2,2026-12-16,13300
+DV1584,Tuition Term 3,Term 3,2027-01-15,13300
+DV1584,Transport Dec,Term 2,2026-12-16,1200
+DV1584,Transport Jan,Term 2,2027-01-05,1200
+DV1584,Transport Feb,Term 3,2027-02-05,1200
+DV1584,Transport Mar,Term 3,2027-03-05,1200
+DV1413,Tuition Term 1,Term 1,2026-06-15,13300
+DV1413,Tuition Term 2,Term 2,2026-10-15,13300
+DV1413,Tuition Term 3,Term 3,2027-01-15,13300
+DV1390,Tuition Term 1,Term 1,2026-06-15,13300
+DV1390,Tuition Term 2,Term 2,2026-10-15,13300
+DV1390,Tuition Term 3,Term 3,2027-01-15,13300
+DV1390,Transport Jun,Term 1,2026-06-05,1200
+DV1390,Transport Jul,Term 1,2026-07-05,1200
+DV1390,Transport Aug,Term 1,2026-08-05,1200
+DV1390,Transport Sep,Term 1,2026-09-05,1200
+DV1390,Transport Oct,Term 1,2026-10-05,1200
+DV1390,Transport Nov,Term 2,2026-11-05,1200
+DV1390,Transport Dec,Term 2,2026-12-05,1200
+DV1390,Transport Jan,Term 2,2027-01-05,1200
+DV1390,Transport Feb,Term 3,2027-02-05,1200
+DV1390,Transport Mar,Term 3,2027-03-05,1200
+DV1394,Tuition Term 1,Term 1,2026-06-15,13300
+DV1394,Tuition Term 2,Term 2,2026-10-15,13300
+DV1394,Tuition Term 3,Term 3,2027-01-15,13300
+DV1394,Transport Jun,Term 1,2026-06-05,1200
+DV1394,Transport Jul,Term 1,2026-07-05,1200
+DV1394,Transport Aug,Term 1,2026-08-05,1200
+DV1394,Transport Sep,Term 1,2026-09-05,1200
+DV1394,Transport Oct,Term 1,2026-10-05,1200
+DV1394,Transport Nov,Term 2,2026-11-05,1200
+DV1394,Transport Dec,Term 2,2026-12-05,1200
+DV1394,Transport Jan,Term 2,2027-01-05,1200
+DV1394,Transport Feb,Term 3,2027-02-05,1200
+DV1394,Transport Mar,Term 3,2027-03-05,1200
+DV1396,Tuition Term 1,Term 1,2026-06-15,13300
+DV1396,Tuition Term 2,Term 2,2026-10-15,13300
+DV1396,Tuition Term 3,Term 3,2027-01-15,13300
+DV1396,Transport Jun,Term 1,2026-06-05,1200
+DV1396,Transport Jul,Term 1,2026-07-05,1200
+DV1396,Transport Aug,Term 1,2026-08-05,1200
+DV1396,Transport Sep,Term 1,2026-09-05,1200
+DV1396,Transport Oct,Term 1,2026-10-05,1200
+DV1396,Transport Nov,Term 2,2026-11-05,1200
+DV1396,Transport Dec,Term 2,2026-12-05,1200
+DV1396,Transport Jan,Term 2,2027-01-05,1200
+DV1396,Transport Feb,Term 3,2027-02-05,1200
+DV1396,Transport Mar,Term 3,2027-03-05,1200
+DV1419,Tuition Term 1,Term 1,2026-06-15,13300
+DV1419,Tuition Term 2,Term 2,2026-10-15,13300
+DV1419,Tuition Term 3,Term 3,2027-01-15,13300
+DV1419,Transport Jun,Term 1,2026-06-05,1200
+DV1419,Transport Jul,Term 1,2026-07-05,1200
+DV1419,Transport Aug,Term 1,2026-08-05,1200
+DV1419,Transport Sep,Term 1,2026-09-05,1200
+DV1419,Transport Oct,Term 1,2026-10-05,1200
+DV1419,Transport Nov,Term 2,2026-11-05,1200
+DV1419,Transport Dec,Term 2,2026-12-05,1200
+DV1419,Transport Jan,Term 2,2027-01-05,1200
+DV1419,Transport Feb,Term 3,2027-02-05,1200
+DV1419,Transport Mar,Term 3,2027-03-05,1200
+DV1538,Tuition Term 1,Term 1,2026-06-15,13300
+DV1538,Tuition Term 2,Term 2,2026-10-15,13300
+DV1538,Tuition Term 3,Term 3,2027-01-15,13300
+DV1538,Transport Jun,Term 1,2026-06-05,1200
+DV1538,Transport Jul,Term 1,2026-07-05,1200
+DV1538,Transport Aug,Term 1,2026-08-05,1200
+DV1538,Transport Sep,Term 1,2026-09-05,1200
+DV1538,Transport Oct,Term 1,2026-10-05,1200
+DV1538,Transport Nov,Term 2,2026-11-05,1200
+DV1538,Transport Dec,Term 2,2026-12-05,1200
+DV1538,Transport Jan,Term 2,2027-01-05,1200
+DV1538,Transport Feb,Term 3,2027-02-05,1200
+DV1538,Transport Mar,Term 3,2027-03-05,1200
+DV1387,Tuition Term 1,Term 1,2026-06-15,13300
+DV1387,Tuition Term 2,Term 2,2026-10-15,13300
+DV1387,Tuition Term 3,Term 3,2027-01-15,13300
+DV1412,Tuition Term 1,Term 1,2026-06-15,13300
+DV1412,Tuition Term 2,Term 2,2026-10-15,13300
+DV1412,Tuition Term 3,Term 3,2027-01-15,13300
+DV1402,Tuition Term 1,Term 1,2026-06-15,13300
+DV1402,Tuition Term 2,Term 2,2026-10-15,13300
+DV1402,Tuition Term 3,Term 3,2027-01-15,13300
+DV1417,Tuition Term 1,Term 1,2026-06-15,13300
+DV1417,Tuition Term 2,Term 2,2026-10-15,13300
+DV1417,Tuition Term 3,Term 3,2027-01-15,13300
+DV1417,Transport Jun,Term 1,2026-06-05,1200
+DV1417,Transport Jul,Term 1,2026-07-05,1200
+DV1417,Transport Aug,Term 1,2026-08-05,1200
+DV1417,Transport Sep,Term 1,2026-09-05,1200
+DV1417,Transport Oct,Term 1,2026-10-05,1200
+DV1417,Transport Nov,Term 2,2026-11-05,1200
+DV1417,Transport Dec,Term 2,2026-12-05,1200
+DV1417,Transport Jan,Term 2,2027-01-05,1200
+DV1417,Transport Feb,Term 3,2027-02-05,1200
+DV1417,Transport Mar,Term 3,2027-03-05,1200
+DV1416,Tuition Term 1,Term 1,2026-06-15,13300
+DV1416,Tuition Term 2,Term 2,2026-10-15,13300
+DV1416,Tuition Term 3,Term 3,2027-01-15,13300
+DV1392,Tuition Term 1,Term 1,2026-06-15,13300
+DV1392,Tuition Term 2,Term 2,2026-10-15,13300
+DV1392,Tuition Term 3,Term 3,2027-01-15,13300
+DV1507,Tuition Term 1,Term 1,2026-06-15,13300
+DV1507,Tuition Term 2,Term 2,2026-10-15,13300
+DV1507,Tuition Term 3,Term 3,2027-01-15,13300
+DV1507,Transport Jun,Term 1,2026-06-05,1200
+DV1507,Transport Jul,Term 1,2026-07-05,1200
+DV1507,Transport Aug,Term 1,2026-08-05,1200
+DV1507,Transport Sep,Term 1,2026-09-05,1200
+DV1507,Transport Oct,Term 1,2026-10-05,1200
+DV1507,Transport Nov,Term 2,2026-11-05,1200
+DV1507,Transport Dec,Term 2,2026-12-05,1200
+DV1507,Transport Jan,Term 2,2027-01-05,1200
+DV1507,Transport Feb,Term 3,2027-02-05,1200
+DV1507,Transport Mar,Term 3,2027-03-05,1200
+DV1393,Tuition Term 1,Term 1,2026-06-15,13300
+DV1393,Tuition Term 2,Term 2,2026-10-15,13300
+DV1393,Tuition Term 3,Term 3,2027-01-15,13300
+DV1393,Transport Jun,Term 1,2026-06-05,1200
+DV1393,Transport Jul,Term 1,2026-07-05,1200
+DV1393,Transport Aug,Term 1,2026-08-05,1200
+DV1393,Transport Sep,Term 1,2026-09-05,1200
+DV1393,Transport Oct,Term 1,2026-10-05,1200
+DV1393,Transport Nov,Term 2,2026-11-05,1200
+DV1393,Transport Dec,Term 2,2026-12-05,1200
+DV1393,Transport Jan,Term 2,2027-01-05,1200
+DV1393,Transport Feb,Term 3,2027-02-05,1200
+DV1393,Transport Mar,Term 3,2027-03-05,1200
+DV1399,Tuition Term 1,Term 1,2026-06-15,13300
+DV1399,Tuition Term 2,Term 2,2026-10-15,13300
+DV1399,Tuition Term 3,Term 3,2027-01-15,13300
+DV1389,Tuition Term 1,Term 1,2026-06-15,13300
+DV1389,Tuition Term 2,Term 2,2026-10-15,13300
+DV1389,Tuition Term 3,Term 3,2027-01-15,13300
+DV1389,Transport Jun,Term 1,2026-06-05,1200
+DV1389,Transport Jul,Term 1,2026-07-05,1200
+DV1389,Transport Aug,Term 1,2026-08-05,1200
+DV1389,Transport Sep,Term 1,2026-09-05,1200
+DV1389,Transport Oct,Term 1,2026-10-05,1200
+DV1389,Transport Nov,Term 2,2026-11-05,1200
+DV1389,Transport Dec,Term 2,2026-12-05,1200
+DV1389,Transport Jan,Term 2,2027-01-05,1200
+DV1389,Transport Feb,Term 3,2027-02-05,1200
+DV1389,Transport Mar,Term 3,2027-03-05,1200
+DV1435,Tuition Term 1,Term 1,2026-06-15,14200
+DV1435,Tuition Term 2,Term 2,2026-10-15,14200
+DV1435,Tuition Term 3,Term 3,2027-01-15,14200
+DV1453,Tuition Term 1,Term 1,2026-06-15,14200
+DV1453,Tuition Term 2,Term 2,2026-10-15,14200
+DV1453,Tuition Term 3,Term 3,2027-01-15,14200
+DV1437,Tuition Term 1,Term 1,2026-06-15,14200
+DV1437,Tuition Term 2,Term 2,2026-10-15,14200
+DV1437,Tuition Term 3,Term 3,2027-01-15,14200
+DV1446,Tuition Term 1,Term 1,2026-06-15,14200
+DV1446,Tuition Term 2,Term 2,2026-10-15,14200
+DV1446,Tuition Term 3,Term 3,2027-01-15,14200
+DV1547,Tuition Term 1,Term 1,2026-06-15,14200
+DV1547,Tuition Term 2,Term 2,2026-10-15,14200
+DV1547,Tuition Term 3,Term 3,2027-01-15,14200
+DV1547,Transport Jun,Term 1,2026-06-05,1200
+DV1547,Transport Jul,Term 1,2026-07-05,1200
+DV1547,Transport Aug,Term 1,2026-08-05,1200
+DV1547,Transport Sep,Term 1,2026-09-05,1200
+DV1547,Transport Oct,Term 1,2026-10-05,1200
+DV1547,Transport Nov,Term 2,2026-11-05,1200
+DV1547,Transport Dec,Term 2,2026-12-05,1200
+DV1547,Transport Jan,Term 2,2027-01-05,1200
+DV1547,Transport Feb,Term 3,2027-02-05,1200
+DV1547,Transport Mar,Term 3,2027-03-05,1200
+DV1424,Tuition Term 1,Term 1,2026-06-15,14200
+DV1424,Tuition Term 2,Term 2,2026-10-15,14200
+DV1424,Tuition Term 3,Term 3,2027-01-15,14200
+DV1443,Tuition Term 1,Term 1,2026-06-15,14200
+DV1443,Tuition Term 2,Term 2,2026-10-15,14200
+DV1443,Tuition Term 3,Term 3,2027-01-15,14200
+DV1449,Tuition Term 1,Term 1,2026-06-15,14200
+DV1449,Tuition Term 2,Term 2,2026-10-15,14200
+DV1449,Tuition Term 3,Term 3,2027-01-15,14200
+DV1432,Tuition Term 1,Term 1,2026-06-15,14200
+DV1432,Tuition Term 2,Term 2,2026-10-15,14200
+DV1432,Tuition Term 3,Term 3,2027-01-15,14200
+DV1432,Transport Jun,Term 1,2026-06-05,1200
+DV1432,Transport Jul,Term 1,2026-07-05,1200
+DV1432,Transport Aug,Term 1,2026-08-05,1200
+DV1432,Transport Sep,Term 1,2026-09-05,1200
+DV1432,Transport Oct,Term 1,2026-10-05,1200
+DV1432,Transport Nov,Term 2,2026-11-05,1200
+DV1432,Transport Dec,Term 2,2026-12-05,1200
+DV1432,Transport Jan,Term 2,2027-01-05,1200
+DV1432,Transport Feb,Term 3,2027-02-05,1200
+DV1432,Transport Mar,Term 3,2027-03-05,1200
+DV1515,Tuition Term 1,Term 1,2026-06-15,14200
+DV1515,Tuition Term 2,Term 2,2026-10-15,14200
+DV1515,Tuition Term 3,Term 3,2027-01-15,14200
+DV1515,Transport Jun,Term 1,2026-06-05,1200
+DV1515,Transport Jul,Term 1,2026-07-05,1200
+DV1515,Transport Aug,Term 1,2026-08-05,1200
+DV1515,Transport Sep,Term 1,2026-09-05,1200
+DV1515,Transport Oct,Term 1,2026-10-05,1200
+DV1515,Transport Nov,Term 2,2026-11-05,1200
+DV1515,Transport Dec,Term 2,2026-12-05,1200
+DV1515,Transport Jan,Term 2,2027-01-05,1200
+DV1515,Transport Feb,Term 3,2027-02-05,1200
+DV1515,Transport Mar,Term 3,2027-03-05,1200
+DV1430,Tuition Term 1,Term 1,2026-06-15,14200
+DV1430,Tuition Term 2,Term 2,2026-10-15,14200
+DV1430,Tuition Term 3,Term 3,2027-01-15,14200
+DV1430,Transport Jun,Term 1,2026-06-05,1200
+DV1430,Transport Jul,Term 1,2026-07-05,1200
+DV1430,Transport Aug,Term 1,2026-08-05,1200
+DV1430,Transport Sep,Term 1,2026-09-05,1200
+DV1430,Transport Oct,Term 1,2026-10-05,1200
+DV1430,Transport Nov,Term 2,2026-11-05,1200
+DV1430,Transport Dec,Term 2,2026-12-05,1200
+DV1430,Transport Jan,Term 2,2027-01-05,1200
+DV1430,Transport Feb,Term 3,2027-02-05,1200
+DV1430,Transport Mar,Term 3,2027-03-05,1200
+DV1438,Tuition Term 1,Term 1,2026-06-15,14200
+DV1438,Tuition Term 2,Term 2,2026-10-15,14200
+DV1438,Tuition Term 3,Term 3,2027-01-15,14200
+DV1438,Transport Jun,Term 1,2026-06-05,1200
+DV1438,Transport Jul,Term 1,2026-07-05,1200
+DV1438,Transport Aug,Term 1,2026-08-05,1200
+DV1438,Transport Sep,Term 1,2026-09-05,1200
+DV1438,Transport Oct,Term 1,2026-10-05,1200
+DV1438,Transport Nov,Term 2,2026-11-05,1200
+DV1438,Transport Dec,Term 2,2026-12-05,1200
+DV1438,Transport Jan,Term 2,2027-01-05,1200
+DV1438,Transport Feb,Term 3,2027-02-05,1200
+DV1438,Transport Mar,Term 3,2027-03-05,1200
+DV1457,Tuition Term 1,Term 1,2026-06-15,14200
+DV1457,Tuition Term 2,Term 2,2026-10-15,14200
+DV1457,Tuition Term 3,Term 3,2027-01-15,14200
+DV1456,Tuition Term 1,Term 1,2026-06-15,14200
+DV1456,Tuition Term 2,Term 2,2026-10-15,14200
+DV1456,Tuition Term 3,Term 3,2027-01-15,14200
+DV1456,Transport Jun,Term 1,2026-06-05,1200
+DV1456,Transport Jul,Term 1,2026-07-05,1200
+DV1456,Transport Aug,Term 1,2026-08-05,1200
+DV1456,Transport Sep,Term 1,2026-09-05,1200
+DV1456,Transport Oct,Term 1,2026-10-05,1200
+DV1456,Transport Nov,Term 2,2026-11-05,1200
+DV1456,Transport Dec,Term 2,2026-12-05,1200
+DV1456,Transport Jan,Term 2,2027-01-05,1200
+DV1456,Transport Feb,Term 3,2027-02-05,1200
+DV1456,Transport Mar,Term 3,2027-03-05,1200
+DV1518,Tuition Term 1,Term 1,2026-06-15,14200
+DV1518,Tuition Term 2,Term 2,2026-10-15,14200
+DV1518,Tuition Term 3,Term 3,2027-01-15,14200
+DV1441,Tuition Term 1,Term 1,2026-06-15,14200
+DV1441,Tuition Term 2,Term 2,2026-10-15,14200
+DV1441,Tuition Term 3,Term 3,2027-01-15,14200
+DV1422,Tuition Term 1,Term 1,2026-06-15,14200
+DV1422,Tuition Term 2,Term 2,2026-10-15,14200
+DV1422,Tuition Term 3,Term 3,2027-01-15,14200
+DV1422,Transport Jun,Term 1,2026-06-05,1200
+DV1422,Transport Jul,Term 1,2026-07-05,1200
+DV1422,Transport Aug,Term 1,2026-08-05,1200
+DV1422,Transport Sep,Term 1,2026-09-05,1200
+DV1422,Transport Oct,Term 1,2026-10-05,1200
+DV1422,Transport Nov,Term 2,2026-11-05,1200
+DV1422,Transport Dec,Term 2,2026-12-05,1200
+DV1422,Transport Jan,Term 2,2027-01-05,1200
+DV1422,Transport Feb,Term 3,2027-02-05,1200
+DV1422,Transport Mar,Term 3,2027-03-05,1200
+DV1447,Tuition Term 1,Term 1,2026-06-15,14200
+DV1447,Tuition Term 2,Term 2,2026-10-15,14200
+DV1447,Tuition Term 3,Term 3,2027-01-15,14200
+DV1433,Tuition Term 1,Term 1,2026-06-15,14200
+DV1433,Tuition Term 2,Term 2,2026-10-15,14200
+DV1433,Tuition Term 3,Term 3,2027-01-15,14200
+DV1444,Tuition Term 1,Term 1,2026-06-15,14200
+DV1444,Tuition Term 2,Term 2,2026-10-15,14200
+DV1444,Tuition Term 3,Term 3,2027-01-15,14200
+DV1501,Tuition Term 1,Term 1,2026-06-15,14200
+DV1501,Tuition Term 2,Term 2,2026-10-15,14200
+DV1501,Tuition Term 3,Term 3,2027-01-15,14200
+DV1425,Tuition Term 1,Term 1,2026-06-15,14200
+DV1425,Tuition Term 2,Term 2,2026-10-15,14200
+DV1425,Tuition Term 3,Term 3,2027-01-15,14200
+DV1448,Tuition Term 1,Term 1,2026-06-15,14200
+DV1448,Tuition Term 2,Term 2,2026-10-15,14200
+DV1448,Tuition Term 3,Term 3,2027-01-15,14200
+DV1431,Tuition Term 1,Term 1,2026-06-15,14200
+DV1431,Tuition Term 2,Term 2,2026-10-15,14200
+DV1431,Tuition Term 3,Term 3,2027-01-15,14200
+DV1431,Transport Jun,Term 1,2026-06-05,1200
+DV1431,Transport Jul,Term 1,2026-07-05,1200
+DV1431,Transport Aug,Term 1,2026-08-05,1200
+DV1431,Transport Sep,Term 1,2026-09-05,1200
+DV1431,Transport Oct,Term 1,2026-10-05,1200
+DV1431,Transport Nov,Term 2,2026-11-05,1200
+DV1431,Transport Dec,Term 2,2026-12-05,1200
+DV1431,Transport Jan,Term 2,2027-01-05,1200
+DV1431,Transport Feb,Term 3,2027-02-05,1200
+DV1431,Transport Mar,Term 3,2027-03-05,1200
+DV1429,Tuition Term 1,Term 1,2026-06-15,14200
+DV1429,Tuition Term 2,Term 2,2026-10-15,14200
+DV1429,Tuition Term 3,Term 3,2027-01-15,14200
+DV1429,Transport Jun,Term 1,2026-06-05,1200
+DV1429,Transport Jul,Term 1,2026-07-05,1200
+DV1429,Transport Aug,Term 1,2026-08-05,1200
+DV1429,Transport Sep,Term 1,2026-09-05,1200
+DV1429,Transport Oct,Term 1,2026-10-05,1200
+DV1429,Transport Nov,Term 2,2026-11-05,1200
+DV1429,Transport Dec,Term 2,2026-12-05,1200
+DV1429,Transport Jan,Term 2,2027-01-05,1200
+DV1429,Transport Feb,Term 3,2027-02-05,1200
+DV1429,Transport Mar,Term 3,2027-03-05,1200
+DV1428,Tuition Term 1,Term 1,2026-06-15,14200
+DV1428,Tuition Term 2,Term 2,2026-10-15,14200
+DV1428,Tuition Term 3,Term 3,2027-01-15,14200
+DV1428,Transport Jun,Term 1,2026-06-05,1200
+DV1428,Transport Jul,Term 1,2026-07-05,1200
+DV1428,Transport Aug,Term 1,2026-08-05,1200
+DV1428,Transport Sep,Term 1,2026-09-05,1200
+DV1428,Transport Oct,Term 1,2026-10-05,1200
+DV1428,Transport Nov,Term 2,2026-11-05,1200
+DV1428,Transport Dec,Term 2,2026-12-05,1200
+DV1428,Transport Jan,Term 2,2027-01-05,1200
+DV1428,Transport Feb,Term 3,2027-02-05,1200
+DV1428,Transport Mar,Term 3,2027-03-05,1200
+DV1436,Tuition Term 1,Term 1,2026-06-15,14200
+DV1436,Tuition Term 2,Term 2,2026-10-15,14200
+DV1436,Tuition Term 3,Term 3,2027-01-15,14200
+DV1439,Tuition Term 1,Term 1,2026-06-15,14200
+DV1439,Tuition Term 2,Term 2,2026-10-15,14200
+DV1439,Tuition Term 3,Term 3,2027-01-15,14200
+DV1445,Tuition Term 1,Term 1,2026-06-15,14200
+DV1445,Tuition Term 2,Term 2,2026-10-15,14200
+DV1445,Tuition Term 3,Term 3,2027-01-15,14200
+DV1423,Tuition Term 1,Term 1,2026-06-15,14200
+DV1423,Tuition Term 2,Term 2,2026-10-15,14200
+DV1423,Tuition Term 3,Term 3,2027-01-15,14200
+DV1450,Tuition Term 1,Term 1,2026-06-15,14200
+DV1450,Tuition Term 2,Term 2,2026-10-15,14200
+DV1450,Tuition Term 3,Term 3,2027-01-15,14200
+DV1454,Tuition Term 1,Term 1,2026-06-15,14200
+DV1454,Tuition Term 2,Term 2,2026-10-15,14200
+DV1454,Tuition Term 3,Term 3,2027-01-15,14200
+DV1454,Transport Jun,Term 1,2026-06-05,1200
+DV1454,Transport Jul,Term 1,2026-07-05,1200
+DV1454,Transport Aug,Term 1,2026-08-05,1200
+DV1454,Transport Sep,Term 1,2026-09-05,1200
+DV1454,Transport Oct,Term 1,2026-10-05,1200
+DV1454,Transport Nov,Term 2,2026-11-05,1200
+DV1454,Transport Dec,Term 2,2026-12-05,1200
+DV1454,Transport Jan,Term 2,2027-01-05,1200
+DV1454,Transport Feb,Term 3,2027-02-05,1200
+DV1454,Transport Mar,Term 3,2027-03-05,1200
+DV1420,Tuition Term 1,Term 1,2026-06-15,14200
+DV1420,Tuition Term 2,Term 2,2026-10-15,14200
+DV1420,Tuition Term 3,Term 3,2027-01-15,14200
+DV1455,Tuition Term 1,Term 1,2026-06-15,14200
+DV1455,Tuition Term 2,Term 2,2026-10-15,14200
+DV1455,Tuition Term 3,Term 3,2027-01-15,14200
+DV1451,Tuition Term 1,Term 1,2026-06-15,14200
+DV1451,Tuition Term 2,Term 2,2026-10-15,14200
+DV1451,Tuition Term 3,Term 3,2027-01-15,14200
+DV1434,Tuition Term 1,Term 1,2026-06-15,14200
+DV1434,Tuition Term 2,Term 2,2026-10-15,14200
+DV1434,Tuition Term 3,Term 3,2027-01-15,14200
+DV1434,Transport Jun,Term 1,2026-06-05,1200
+DV1434,Transport Jul,Term 1,2026-07-05,1200
+DV1434,Transport Aug,Term 1,2026-08-05,1200
+DV1434,Transport Sep,Term 1,2026-09-05,1200
+DV1434,Transport Oct,Term 1,2026-10-05,1200
+DV1434,Transport Nov,Term 2,2026-11-05,1200
+DV1434,Transport Dec,Term 2,2026-12-05,1200
+DV1434,Transport Jan,Term 2,2027-01-05,1200
+DV1434,Transport Feb,Term 3,2027-02-05,1200
+DV1434,Transport Mar,Term 3,2027-03-05,1200
+DV1440,Tuition Term 1,Term 1,2026-06-15,14200
+DV1440,Tuition Term 2,Term 2,2026-10-15,14200
+DV1440,Tuition Term 3,Term 3,2027-01-15,14200
+DV1427,Tuition Term 1,Term 1,2026-06-15,14200
+DV1427,Tuition Term 2,Term 2,2026-10-15,14200
+DV1427,Tuition Term 3,Term 3,2027-01-15,14200
+DV1452,Tuition Term 1,Term 1,2026-06-15,14200
+DV1452,Tuition Term 2,Term 2,2026-10-15,14200
+DV1452,Tuition Term 3,Term 3,2027-01-15,14200
+DV1546,Tuition Term 1,Term 1,2026-06-15,14200
+DV1546,Tuition Term 2,Term 2,2026-10-15,14200
+DV1546,Tuition Term 3,Term 3,2027-01-15,14200
+DV1426,Tuition Term 1,Term 1,2026-06-15,14200
+DV1426,Tuition Term 2,Term 2,2026-10-15,14200
+DV1426,Tuition Term 3,Term 3,2027-01-15,14200
+DV1569,Tuition Term 1,Term 1,2026-08-10,14200
+DV1569,Tuition Term 2,Term 2,2026-10-15,14200
+DV1569,Tuition Term 3,Term 3,2027-01-15,14200
+DV1421,Tuition Term 1,Term 1,2026-06-15,14200
+DV1421,Tuition Term 2,Term 2,2026-10-15,14200
+DV1421,Tuition Term 3,Term 3,2027-01-15,14200
+DV1421,Transport Jun,Term 1,2026-06-05,1200
+DV1421,Transport Jul,Term 1,2026-07-05,1200
+DV1421,Transport Aug,Term 1,2026-08-05,1200
+DV1421,Transport Sep,Term 1,2026-09-05,1200
+DV1421,Transport Oct,Term 1,2026-10-05,1200
+DV1421,Transport Nov,Term 2,2026-11-05,1200
+DV1421,Transport Dec,Term 2,2026-12-05,1200
+DV1421,Transport Jan,Term 2,2027-01-05,1200
+DV1421,Transport Feb,Term 3,2027-02-05,1200
+DV1421,Transport Mar,Term 3,2027-03-05,1200
+DV1442,Tuition Term 1,Term 1,2026-06-15,14200
+DV1442,Tuition Term 2,Term 2,2026-10-15,14200
+DV1442,Tuition Term 3,Term 3,2027-01-15,14200
+DV1482,Tuition Term 1,Term 1,2026-06-15,15000
+DV1482,Tuition Term 2,Term 2,2026-10-15,15000
+DV1482,Tuition Term 3,Term 3,2027-01-15,15000
+DV1496,Tuition Term 1,Term 1,2026-06-15,15000
+DV1496,Tuition Term 2,Term 2,2026-10-15,15000
+DV1496,Tuition Term 3,Term 3,2027-01-15,15000
+DV1496,Transport Jun,Term 1,2026-06-05,1200
+DV1496,Transport Jul,Term 1,2026-07-05,1200
+DV1496,Transport Aug,Term 1,2026-08-05,1200
+DV1496,Transport Sep,Term 1,2026-09-05,1200
+DV1496,Transport Oct,Term 1,2026-10-05,1200
+DV1496,Transport Nov,Term 2,2026-11-05,1200
+DV1496,Transport Dec,Term 2,2026-12-05,1200
+DV1496,Transport Jan,Term 2,2027-01-05,1200
+DV1496,Transport Feb,Term 3,2027-02-05,1200
+DV1496,Transport Mar,Term 3,2027-03-05,1200
+DV1470,Tuition Term 1,Term 1,2026-06-15,15000
+DV1470,Tuition Term 2,Term 2,2026-10-15,15000
+DV1470,Tuition Term 3,Term 3,2027-01-15,15000
+DV1468,Tuition Term 1,Term 1,2026-06-15,15000
+DV1468,Tuition Term 2,Term 2,2026-10-15,15000
+DV1468,Tuition Term 3,Term 3,2027-01-15,15000
+DV1465,Tuition Term 1,Term 1,2026-06-15,15000
+DV1465,Tuition Term 2,Term 2,2026-10-15,15000
+DV1465,Tuition Term 3,Term 3,2027-01-15,15000
+DV1459,Tuition Term 1,Term 1,2026-06-15,15000
+DV1459,Tuition Term 2,Term 2,2026-10-15,15000
+DV1459,Tuition Term 3,Term 3,2027-01-15,15000
+DV1486,Tuition Term 1,Term 1,2026-06-15,15000
+DV1486,Tuition Term 2,Term 2,2026-10-15,15000
+DV1486,Tuition Term 3,Term 3,2027-01-15,15000
+DV1488,Tuition Term 1,Term 1,2026-06-15,15000
+DV1488,Tuition Term 2,Term 2,2026-10-15,15000
+DV1488,Tuition Term 3,Term 3,2027-01-15,15000
+DV1492,Tuition Term 1,Term 1,2026-06-15,15000
+DV1492,Tuition Term 2,Term 2,2026-10-15,15000
+DV1492,Tuition Term 3,Term 3,2027-01-15,15000
+DV1492,Transport Jun,Term 1,2026-06-05,1200
+DV1492,Transport Jul,Term 1,2026-07-05,1200
+DV1492,Transport Aug,Term 1,2026-08-05,1200
+DV1492,Transport Sep,Term 1,2026-09-05,1200
+DV1492,Transport Oct,Term 1,2026-10-05,1200
+DV1492,Transport Nov,Term 2,2026-11-05,1200
+DV1492,Transport Dec,Term 2,2026-12-05,1200
+DV1492,Transport Jan,Term 2,2027-01-05,1200
+DV1492,Transport Feb,Term 3,2027-02-05,1200
+DV1492,Transport Mar,Term 3,2027-03-05,1200
+DV1463,Tuition Term 1,Term 1,2026-06-15,15000
+DV1463,Tuition Term 2,Term 2,2026-10-15,15000
+DV1463,Tuition Term 3,Term 3,2027-01-15,15000
+DV1528,Tuition Term 1,Term 1,2026-06-15,15000
+DV1528,Tuition Term 2,Term 2,2026-10-15,15000
+DV1528,Tuition Term 3,Term 3,2027-01-15,15000
+DV1472,Tuition Term 1,Term 1,2026-06-15,15000
+DV1472,Tuition Term 2,Term 2,2026-10-15,15000
+DV1472,Tuition Term 3,Term 3,2027-01-15,15000
+DV1472,Transport Jun,Term 1,2026-06-05,1200
+DV1472,Transport Jul,Term 1,2026-07-05,1200
+DV1472,Transport Aug,Term 1,2026-08-05,1200
+DV1472,Transport Sep,Term 1,2026-09-05,1200
+DV1472,Transport Oct,Term 1,2026-10-05,1200
+DV1472,Transport Nov,Term 2,2026-11-05,1200
+DV1472,Transport Dec,Term 2,2026-12-05,1200
+DV1472,Transport Jan,Term 2,2027-01-05,1200
+DV1472,Transport Feb,Term 3,2027-02-05,1200
+DV1472,Transport Mar,Term 3,2027-03-05,1200
+DV1464,Tuition Term 1,Term 1,2026-06-15,15000
+DV1464,Tuition Term 2,Term 2,2026-10-15,15000
+DV1464,Tuition Term 3,Term 3,2027-01-15,15000
+DV1460,Tuition Term 1,Term 1,2026-06-15,15000
+DV1460,Tuition Term 2,Term 2,2026-10-15,15000
+DV1460,Tuition Term 3,Term 3,2027-01-15,15000
+DV1460,Transport Jun,Term 1,2026-06-05,1200
+DV1460,Transport Jul,Term 1,2026-07-05,1200
+DV1460,Transport Aug,Term 1,2026-08-05,1200
+DV1460,Transport Sep,Term 1,2026-09-05,1200
+DV1460,Transport Oct,Term 1,2026-10-05,1200
+DV1460,Transport Nov,Term 2,2026-11-05,1200
+DV1460,Transport Dec,Term 2,2026-12-05,1200
+DV1460,Transport Jan,Term 2,2027-01-05,1200
+DV1460,Transport Feb,Term 3,2027-02-05,1200
+DV1460,Transport Mar,Term 3,2027-03-05,1200
+DV1495,Tuition Term 1,Term 1,2026-06-15,15000
+DV1495,Tuition Term 2,Term 2,2026-10-15,15000
+DV1495,Tuition Term 3,Term 3,2027-01-15,15000
+DV1495,Transport Jun,Term 1,2026-06-05,1200
+DV1495,Transport Jul,Term 1,2026-07-05,1200
+DV1495,Transport Aug,Term 1,2026-08-05,1200
+DV1495,Transport Sep,Term 1,2026-09-05,1200
+DV1495,Transport Oct,Term 1,2026-10-05,1200
+DV1495,Transport Nov,Term 2,2026-11-05,1200
+DV1495,Transport Dec,Term 2,2026-12-05,1200
+DV1495,Transport Jan,Term 2,2027-01-05,1200
+DV1495,Transport Feb,Term 3,2027-02-05,1200
+DV1495,Transport Mar,Term 3,2027-03-05,1200
+DV1491,Tuition Term 1,Term 1,2026-06-15,15000
+DV1491,Tuition Term 2,Term 2,2026-10-15,15000
+DV1491,Tuition Term 3,Term 3,2027-01-15,15000
+DV1491,Transport Jun,Term 1,2026-06-05,1200
+DV1491,Transport Jul,Term 1,2026-07-05,1200
+DV1491,Transport Aug,Term 1,2026-08-05,1200
+DV1491,Transport Sep,Term 1,2026-09-05,1200
+DV1491,Transport Oct,Term 1,2026-10-05,1200
+DV1491,Transport Nov,Term 2,2026-11-05,1200
+DV1491,Transport Dec,Term 2,2026-12-05,1200
+DV1491,Transport Jan,Term 2,2027-01-05,1200
+DV1491,Transport Feb,Term 3,2027-02-05,1200
+DV1491,Transport Mar,Term 3,2027-03-05,1200
+DV1467,Tuition Term 1,Term 1,2026-06-15,15000
+DV1467,Tuition Term 2,Term 2,2026-10-15,15000
+DV1467,Tuition Term 3,Term 3,2027-01-15,15000
+DV1477,Tuition Term 1,Term 1,2026-06-15,15000
+DV1477,Tuition Term 2,Term 2,2026-10-15,15000
+DV1477,Tuition Term 3,Term 3,2027-01-15,15000
+DV1476,Tuition Term 1,Term 1,2026-06-15,15000
+DV1476,Tuition Term 2,Term 2,2026-10-15,15000
+DV1476,Tuition Term 3,Term 3,2027-01-15,15000
+DV1461,Tuition Term 1,Term 1,2026-06-15,15000
+DV1461,Tuition Term 2,Term 2,2026-10-15,15000
+DV1461,Tuition Term 3,Term 3,2027-01-15,15000
+DV1461,Transport Jun,Term 1,2026-06-05,1200
+DV1461,Transport Jul,Term 1,2026-07-05,1200
+DV1461,Transport Aug,Term 1,2026-08-05,1200
+DV1461,Transport Sep,Term 1,2026-09-05,1200
+DV1461,Transport Oct,Term 1,2026-10-05,1200
+DV1461,Transport Nov,Term 2,2026-11-05,1200
+DV1461,Transport Dec,Term 2,2026-12-05,1200
+DV1461,Transport Jan,Term 2,2027-01-05,1200
+DV1461,Transport Feb,Term 3,2027-02-05,1200
+DV1461,Transport Mar,Term 3,2027-03-05,1200
+DV1485,Tuition Term 1,Term 1,2026-06-15,15000
+DV1485,Tuition Term 2,Term 2,2026-10-15,15000
+DV1485,Tuition Term 3,Term 3,2027-01-15,15000
+DV1485,Transport Jun,Term 1,2026-06-05,1200
+DV1485,Transport Jul,Term 1,2026-07-05,1200
+DV1485,Transport Aug,Term 1,2026-08-05,1200
+DV1485,Transport Sep,Term 1,2026-09-05,1200
+DV1485,Transport Oct,Term 1,2026-10-05,1200
+DV1485,Transport Nov,Term 2,2026-11-05,1200
+DV1485,Transport Dec,Term 2,2026-12-05,1200
+DV1485,Transport Jan,Term 2,2027-01-05,1200
+DV1485,Transport Feb,Term 3,2027-02-05,1200
+DV1485,Transport Mar,Term 3,2027-03-05,1200
+DV1497,Tuition Term 1,Term 1,2026-06-15,15000
+DV1497,Tuition Term 2,Term 2,2026-10-15,15000
+DV1497,Tuition Term 3,Term 3,2027-01-15,15000
+DV1497,Transport Jun,Term 1,2026-06-05,1200
+DV1497,Transport Jul,Term 1,2026-07-05,1200
+DV1497,Transport Aug,Term 1,2026-08-05,1200
+DV1497,Transport Sep,Term 1,2026-09-05,1200
+DV1497,Transport Oct,Term 1,2026-10-05,1200
+DV1497,Transport Nov,Term 2,2026-11-05,1200
+DV1497,Transport Dec,Term 2,2026-12-05,1200
+DV1497,Transport Jan,Term 2,2027-01-05,1200
+DV1497,Transport Feb,Term 3,2027-02-05,1200
+DV1497,Transport Mar,Term 3,2027-03-05,1200
+DV1540,Tuition Term 1,Term 1,2026-06-15,15000
+DV1540,Tuition Term 2,Term 2,2026-10-15,15000
+DV1540,Tuition Term 3,Term 3,2027-01-15,15000
+DV1540,Transport Jun,Term 1,2026-06-05,1200
+DV1540,Transport Jul,Term 1,2026-07-05,1200
+DV1540,Transport Aug,Term 1,2026-08-05,1200
+DV1540,Transport Sep,Term 1,2026-09-05,1200
+DV1540,Transport Oct,Term 1,2026-10-05,1200
+DV1540,Transport Nov,Term 2,2026-11-05,1200
+DV1540,Transport Dec,Term 2,2026-12-05,1200
+DV1540,Transport Jan,Term 2,2027-01-05,1200
+DV1540,Transport Feb,Term 3,2027-02-05,1200
+DV1540,Transport Mar,Term 3,2027-03-05,1200
+DV1490,Tuition Term 1,Term 1,2026-06-15,15000
+DV1490,Tuition Term 2,Term 2,2026-10-15,15000
+DV1490,Tuition Term 3,Term 3,2027-01-15,15000
+DV1499,Tuition Term 1,Term 1,2026-06-15,15000
+DV1499,Tuition Term 2,Term 2,2026-10-15,15000
+DV1499,Tuition Term 3,Term 3,2027-01-15,15000
+DV1499,Transport Jun,Term 1,2026-06-05,1200
+DV1499,Transport Jul,Term 1,2026-07-05,1200
+DV1499,Transport Aug,Term 1,2026-08-05,1200
+DV1499,Transport Sep,Term 1,2026-09-05,1200
+DV1499,Transport Oct,Term 1,2026-10-05,1200
+DV1499,Transport Nov,Term 2,2026-11-05,1200
+DV1499,Transport Dec,Term 2,2026-12-05,1200
+DV1499,Transport Jan,Term 2,2027-01-05,1200
+DV1499,Transport Feb,Term 3,2027-02-05,1200
+DV1499,Transport Mar,Term 3,2027-03-05,1200
+DV1484,Tuition Term 1,Term 1,2026-06-15,15000
+DV1484,Tuition Term 2,Term 2,2026-10-15,15000
+DV1484,Tuition Term 3,Term 3,2027-01-15,15000
+DV1473,Tuition Term 1,Term 1,2026-06-15,15000
+DV1473,Tuition Term 2,Term 2,2026-10-15,15000
+DV1473,Tuition Term 3,Term 3,2027-01-15,15000
+DV1474,Tuition Term 1,Term 1,2026-06-15,15000
+DV1474,Tuition Term 2,Term 2,2026-10-15,15000
+DV1474,Tuition Term 3,Term 3,2027-01-15,15000
+DV1474,Transport Jun,Term 1,2026-06-05,1200
+DV1474,Transport Jul,Term 1,2026-07-05,1200
+DV1474,Transport Aug,Term 1,2026-08-05,1200
+DV1474,Transport Sep,Term 1,2026-09-05,1200
+DV1474,Transport Oct,Term 1,2026-10-05,1200
+DV1474,Transport Nov,Term 2,2026-11-05,1200
+DV1474,Transport Dec,Term 2,2026-12-05,1200
+DV1474,Transport Jan,Term 2,2027-01-05,1200
+DV1474,Transport Feb,Term 3,2027-02-05,1200
+DV1474,Transport Mar,Term 3,2027-03-05,1200
+DV1494,Tuition Term 1,Term 1,2026-06-15,15000
+DV1494,Tuition Term 2,Term 2,2026-10-15,15000
+DV1494,Tuition Term 3,Term 3,2027-01-15,15000
+DV1494,Transport Jun,Term 1,2026-06-05,1200
+DV1494,Transport Jul,Term 1,2026-07-05,1200
+DV1494,Transport Aug,Term 1,2026-08-05,1200
+DV1494,Transport Sep,Term 1,2026-09-05,1200
+DV1494,Transport Oct,Term 1,2026-10-05,1200
+DV1494,Transport Nov,Term 2,2026-11-05,1200
+DV1494,Transport Dec,Term 2,2026-12-05,1200
+DV1494,Transport Jan,Term 2,2027-01-05,1200
+DV1494,Transport Feb,Term 3,2027-02-05,1200
+DV1494,Transport Mar,Term 3,2027-03-05,1200
+DV1475,Tuition Term 1,Term 1,2026-06-15,15000
+DV1475,Tuition Term 2,Term 2,2026-10-15,15000
+DV1475,Tuition Term 3,Term 3,2027-01-15,15000
+DV1466,Tuition Term 1,Term 1,2026-06-15,15000
+DV1466,Tuition Term 2,Term 2,2026-10-15,15000
+DV1466,Tuition Term 3,Term 3,2027-01-15,15000
+DV1462,Tuition Term 1,Term 1,2026-06-15,15000
+DV1462,Tuition Term 2,Term 2,2026-10-15,15000
+DV1462,Tuition Term 3,Term 3,2027-01-15,15000
+DV1469,Tuition Term 1,Term 1,2026-06-15,15000
+DV1469,Tuition Term 2,Term 2,2026-10-15,15000
+DV1469,Tuition Term 3,Term 3,2027-01-15,15000
+DV1471,Tuition Term 1,Term 1,2026-06-15,15000
+DV1471,Tuition Term 2,Term 2,2026-10-15,15000
+DV1471,Tuition Term 3,Term 3,2027-01-15,15000
+DV1471,Transport Jun,Term 1,2026-06-05,1200
+DV1471,Transport Jul,Term 1,2026-07-05,1200
+DV1471,Transport Aug,Term 1,2026-08-05,1200
+DV1471,Transport Sep,Term 1,2026-09-05,1200
+DV1471,Transport Oct,Term 1,2026-10-05,1200
+DV1471,Transport Nov,Term 2,2026-11-05,1200
+DV1471,Transport Dec,Term 2,2026-12-05,1200
+DV1471,Transport Jan,Term 2,2027-01-05,1200
+DV1471,Transport Feb,Term 3,2027-02-05,1200
+DV1471,Transport Mar,Term 3,2027-03-05,1200
+DV1481,Tuition Term 1,Term 1,2026-06-15,15000
+DV1481,Tuition Term 2,Term 2,2026-10-15,15000
+DV1481,Tuition Term 3,Term 3,2027-01-15,15000
+DV1481,Transport Jun,Term 1,2026-06-05,1200
+DV1481,Transport Jul,Term 1,2026-07-05,1200
+DV1481,Transport Aug,Term 1,2026-08-05,1200
+DV1481,Transport Sep,Term 1,2026-09-05,1200
+DV1481,Transport Oct,Term 1,2026-10-05,1200
+DV1481,Transport Nov,Term 2,2026-11-05,1200
+DV1481,Transport Dec,Term 2,2026-12-05,1200
+DV1481,Transport Jan,Term 2,2027-01-05,1200
+DV1481,Transport Feb,Term 3,2027-02-05,1200
+DV1481,Transport Mar,Term 3,2027-03-05,1200
+DV1479,Tuition Term 1,Term 1,2026-06-15,15000
+DV1479,Tuition Term 2,Term 2,2026-10-15,15000
+DV1479,Tuition Term 3,Term 3,2027-01-15,15000
+DV1478,Tuition Term 1,Term 1,2026-06-15,15000
+DV1478,Tuition Term 2,Term 2,2026-10-15,15000
+DV1478,Tuition Term 3,Term 3,2027-01-15,15000
+DV1478,Transport Jun,Term 1,2026-06-05,1200
+DV1478,Transport Jul,Term 1,2026-07-05,1200
+DV1478,Transport Aug,Term 1,2026-08-05,1200
+DV1478,Transport Sep,Term 1,2026-09-05,1200
+DV1478,Transport Oct,Term 1,2026-10-05,1200
+DV1478,Transport Nov,Term 2,2026-11-05,1200
+DV1478,Transport Dec,Term 2,2026-12-05,1200
+DV1478,Transport Jan,Term 2,2027-01-05,1200
+DV1478,Transport Feb,Term 3,2027-02-05,1200
+DV1478,Transport Mar,Term 3,2027-03-05,1200
+DV1487,Tuition Term 1,Term 1,2026-06-15,15000
+DV1487,Tuition Term 2,Term 2,2026-10-15,15000
+DV1487,Tuition Term 3,Term 3,2027-01-15,15000
+DV1480,Tuition Term 1,Term 1,2026-06-15,15000
+DV1480,Tuition Term 2,Term 2,2026-10-15,15000
+DV1480,Tuition Term 3,Term 3,2027-01-15,15000
+DV1489,Tuition Term 1,Term 1,2026-06-15,15000
+DV1489,Tuition Term 2,Term 2,2026-10-15,15000
+DV1489,Tuition Term 3,Term 3,2027-01-15,15000
+DV1483,Tuition Term 1,Term 1,2026-06-15,15000
+DV1483,Tuition Term 2,Term 2,2026-10-15,15000
+DV1483,Tuition Term 3,Term 3,2027-01-15,15000
+DV1483,Transport Jun,Term 1,2026-06-05,1200
+DV1483,Transport Jul,Term 1,2026-07-05,1200
+DV1483,Transport Aug,Term 1,2026-08-05,1200
+DV1483,Transport Sep,Term 1,2026-09-05,1200
+DV1483,Transport Oct,Term 1,2026-10-05,1200
+DV1483,Transport Nov,Term 2,2026-11-05,1200
+DV1483,Transport Dec,Term 2,2026-12-05,1200
+DV1483,Transport Jan,Term 2,2027-01-05,1200
+DV1483,Transport Feb,Term 3,2027-02-05,1200
+DV1483,Transport Mar,Term 3,2027-03-05,1200
+DV1493,Tuition Term 1,Term 1,2026-06-15,15000
+DV1493,Tuition Term 2,Term 2,2026-10-15,15000
+DV1493,Tuition Term 3,Term 3,2027-01-15,15000
+DV1493,Transport Jun,Term 1,2026-06-05,1200
+DV1493,Transport Jul,Term 1,2026-07-05,1200
+DV1493,Transport Aug,Term 1,2026-08-05,1200
+DV1493,Transport Sep,Term 1,2026-09-05,1200
+DV1493,Transport Oct,Term 1,2026-10-05,1200
+DV1493,Transport Nov,Term 2,2026-11-05,1200
+DV1493,Transport Dec,Term 2,2026-12-05,1200
+DV1493,Transport Jan,Term 2,2027-01-05,1200
+DV1493,Transport Feb,Term 3,2027-02-05,1200
+DV1493,Transport Mar,Term 3,2027-03-05,1200
+DV1498,Tuition Term 1,Term 1,2026-06-15,15000
+DV1498,Tuition Term 2,Term 2,2026-10-15,15000
+DV1498,Tuition Term 3,Term 3,2027-01-15,15000
+DV1498,Transport Jun,Term 1,2026-06-05,1200
+DV1498,Transport Jul,Term 1,2026-07-05,1200
+DV1498,Transport Aug,Term 1,2026-08-05,1200
+DV1498,Transport Sep,Term 1,2026-09-05,1200
+DV1498,Transport Oct,Term 1,2026-10-05,1200
+DV1498,Transport Nov,Term 2,2026-11-05,1200
+DV1498,Transport Dec,Term 2,2026-12-05,1200
+DV1498,Transport Jan,Term 2,2027-01-05,1200
+DV1498,Transport Feb,Term 3,2027-02-05,1200
+DV1498,Transport Mar,Term 3,2027-03-05,1200
+DV1458,Tuition Term 1,Term 1,2026-06-15,15000
+DV1458,Tuition Term 2,Term 2,2026-10-15,15000
+DV1458,Tuition Term 3,Term 3,2027-01-15,15000

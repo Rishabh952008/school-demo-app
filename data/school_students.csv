@@ -1,0 +1,585 @@
+student_id,name,gender,group,section,label,group_order,parent_name,parent_phone,area,admission_date,transport
+DV1028,Akhil Chowdary,Boy,Nursery,A,Nursery A,0,Odelu Chowdary,8185628940,Subedari,2026-03-02,Yes
+DV1003,Bhavana Gupta,Girl,Nursery,A,Nursery A,0,Ramulu Gupta,8697228408,Hunter Road,2026-06-07,No
+DV1533,Chaitanya Sharma,Boy,Nursery,A,Nursery A,0,Narsimha Sharma,9111080369,Hanamkonda,2026-05-01,No
+DV1021,Chandana Sharma,Girl,Nursery,A,Nursery A,0,Sudhakar Sharma,8232868341,Nakkalagutta,2026-03-31,Yes
+DV1013,Ganesh Raju,Boy,Nursery,A,Nursery A,0,Mohan Raju,9794379199,Warangal Fort,2026-04-03,No
+DV1514,Harish Goud,Boy,Nursery,A,Nursery A,0,Yadagiri Goud,8370864293,Warangal Fort,2026-03-16,No
+DV1029,Harshitha Rathod,Girl,Nursery,A,Nursery A,0,Suresh Rathod,9431335588,Subedari,2026-03-28,Yes
+DV1033,Hemanth Reddy,Boy,Nursery,A,Nursery A,0,Rajender Reddy,7542902184,Nakkalagutta,2026-04-12,Yes
+DV1006,Keerthana Rathod,Girl,Nursery,A,Nursery A,0,Narsimha Rathod,9212637875,Hanamkonda,2026-05-01,No
+DV1026,Lokesh Kumar,Boy,Nursery,A,Nursery A,0,Venkataiah Kumar,7434289073,Hanamkonda,2026-04-18,Yes
+DV1001,Mahesh Chowdary,Boy,Nursery,A,Nursery A,0,Prakash Chowdary,9328806634,Hanamkonda,2026-04-27,Yes
+DV1015,Nandini Shetty,Girl,Nursery,A,Nursery A,0,Ramesh Shetty,8697284810,Hanamkonda,2026-04-06,No
+DV1020,Naveen Achari,Boy,Nursery,A,Nursery A,0,Yadagiri Achari,9014922237,Hunter Road,2026-04-22,No
+DV1014,Pranathi Rao,Girl,Nursery,A,Nursery A,0,Yadagiri Rao,9862966175,Nakkalagutta,2026-03-10,Yes
+DV1509,Raju Mudiraj,Boy,Nursery,A,Nursery A,0,Chandraiah Mudiraj,9036476469,Subedari,2026-02-26,No
+DV1016,Sahithi Goud,Girl,Nursery,A,Nursery A,0,Ravinder Goud,9602546267,Nakkalagutta,2026-03-15,Yes
+DV1025,Sahithi Goud,Girl,Nursery,A,Nursery A,0,Venkataiah Goud,9436775542,Kishanpura,2026-04-12,No
+DV1032,Sahithi Sharma,Girl,Nursery,A,Nursery A,0,Kumaraswamy Sharma,8363134085,Hunter Road,2026-04-01,Yes
+DV1526,Sathvik Varma,Boy,Nursery,A,Nursery A,0,Venkataiah Varma,7039604945,Hanamkonda,2026-04-05,No
+DV1004,Shiva Achari,Boy,Nursery,A,Nursery A,0,Mohan Achari,9522584121,Kazipet,2026-05-02,No
+DV1030,Sindhu Chary,Girl,Nursery,A,Nursery A,0,Satyanarayana Chary,8468715873,Hanamkonda,2026-03-16,Yes
+DV1023,Srinivas Patel,Boy,Nursery,A,Nursery A,0,Anjaiah Patel,7393199351,Warangal Fort,2026-03-24,No
+DV1574,Tarun Shetty,Boy,Nursery,A,Nursery A,0,Ramulu Shetty,7192037108,Hanamkonda,2026-09-09,Yes
+DV1031,Venkatesh Varma,Boy,Nursery,A,Nursery A,0,Ramulu Varma,9559456168,Kazipet,2026-04-03,No
+DV1010,Vinay Chary,Boy,Nursery,A,Nursery A,0,Suresh Chary,9612521667,Subedari,2026-04-03,No
+DV1008,Vishnu Goud,Boy,Nursery,A,Nursery A,0,Suresh Goud,7772606537,Hanamkonda,2026-06-05,No
+DV1005,Arjun Rathod,Boy,Nursery,B,Nursery B,0,Suresh Rathod,9305908570,Kishanpura,2026-03-19,Yes
+DV1560,Chaitanya Patel,Boy,Nursery,B,Nursery B,0,Mallesh Patel,9343378038,Subedari,2026-07-01,Yes
+DV1018,Chaitanya Reddy,Boy,Nursery,B,Nursery B,0,Anjaiah Reddy,7956187236,Kazipet,2026-04-05,Yes
+DV1007,Chandana Sharma,Girl,Nursery,B,Nursery B,0,Raju Sharma,7183914902,Kazipet,2026-06-01,Yes
+DV1027,Divya Reddy,Girl,Nursery,B,Nursery B,0,Odelu Reddy,7557642401,Hanamkonda,2026-03-08,Yes
+DV1012,Harish Chary,Boy,Nursery,B,Nursery B,0,Ramesh Chary,8071821301,Kazipet,2026-05-23,Yes
+DV1035,Hemanth Reddy,Boy,Nursery,B,Nursery B,0,Krishna Reddy,8805845490,Hunter Road,2026-03-12,No
+DV1550,Karthik Raju,Boy,Nursery,B,Nursery B,0,Shankar Raju,7577025911,Warangal Fort,2026-06-14,No
+DV1530,Lavanya Varma,Girl,Nursery,B,Nursery B,0,Kumaraswamy Varma,7224826417,Kishanpura,2026-04-24,No
+DV1024,Meghana Achari,Girl,Nursery,B,Nursery B,0,Venkataiah Achari,9916640021,Hanamkonda,2026-04-18,No
+DV1537,Mounika Rathod,Girl,Nursery,B,Nursery B,0,Chandraiah Rathod,8950037182,Hanamkonda,2026-05-04,Yes
+DV1034,Pallavi Gupta,Girl,Nursery,B,Nursery B,0,Yadagiri Gupta,9128136296,Warangal Fort,2026-04-25,No
+DV1002,Praveen Babu,Boy,Nursery,B,Nursery B,0,Bhaskar Babu,8903156832,Warangal Fort,2026-06-08,No
+DV1568,Ramya Shetty,Girl,Nursery,B,Nursery B,0,Ramesh Shetty,9770507885,Nakkalagutta,2026-08-14,No
+DV1017,Rishi Varma,Boy,Nursery,B,Nursery B,0,Ramulu Varma,7897659840,Hanamkonda,2026-06-03,Yes
+DV1019,Sathvik Reddy,Boy,Nursery,B,Nursery B,0,Ravinder Reddy,8117896412,Subedari,2026-05-21,No
+DV1513,Sathvik Varma,Boy,Nursery,B,Nursery B,0,Sudhakar Varma,9748596274,Hunter Road,2026-03-14,No
+DV1502,Siddharth Naidu,Boy,Nursery,B,Nursery B,0,Sammaiah Naidu,7581081049,Subedari,2026-01-29,No
+DV1567,Sindhu Gupta,Girl,Nursery,B,Nursery B,0,Sammaiah Gupta,9631162363,Nakkalagutta,2026-08-01,No
+DV1009,Teja Achari,Boy,Nursery,B,Nursery B,0,Kumaraswamy Achari,8044611768,Kazipet,2026-03-26,Yes
+DV1011,Teja Gupta,Boy,Nursery,B,Nursery B,0,Yadagiri Gupta,7585007030,Hanamkonda,2026-03-05,No
+DV1022,Teja Shetty,Boy,Nursery,B,Nursery B,0,Srinivas Shetty,9832510001,Hanamkonda,2026-03-04,No
+DV1580,Anusha Achari,Girl,LKG,A,LKG A,1,Raju Achari,7264040455,Warangal Fort,2026-11-22,No
+DV1566,Anusha Sharma,Girl,LKG,A,LKG A,1,Bhaskar Sharma,8974382479,Hanamkonda,2026-08-03,Yes
+DV1582,Bharath Kumar,Boy,LKG,A,LKG A,1,Srinivas Kumar,8529207684,Kishanpura,2026-11-27,No
+DV1050,Bhavana Babu,Girl,LKG,A,LKG A,1,Kishan Babu,9384235318,Kazipet,2026-03-19,No
+DV1047,Deepika Reddy,Girl,LKG,A,LKG A,1,Bhaskar Reddy,8812338755,Hanamkonda,2026-05-20,Yes
+DV1061,Dinesh Naidu,Boy,LKG,A,LKG A,1,Krishna Naidu,9047802459,Hanamkonda,2026-03-31,Yes
+DV1505,Harish Achari,Boy,LKG,A,LKG A,1,Srinivas Achari,7547317159,Kazipet,2026-02-15,No
+DV1056,Harish Raju,Boy,LKG,A,LKG A,1,Yadagiri Raju,8018614067,Kazipet,2025-05-09,No
+DV1044,Hasini Patel,Girl,LKG,A,LKG A,1,Sammaiah Patel,8697057448,Warangal Fort,2026-06-06,Yes
+DV1558,Mahesh Gupta,Boy,LKG,A,LKG A,1,Satyanarayana Gupta,8683304477,Warangal Fort,2026-06-25,No
+DV1038,Meghana Rathod,Girl,LKG,A,LKG A,1,Anjaiah Rathod,8015934340,Nakkalagutta,2025-06-08,Yes
+DV1512,Nandini Babu,Girl,LKG,A,LKG A,1,Yadagiri Babu,7948984392,Nakkalagutta,2026-03-09,No
+DV1048,Pavan Rathod,Boy,LKG,A,LKG A,1,Anjaiah Rathod,9848652315,Kazipet,2026-06-07,No
+DV1057,Pranathi Chary,Girl,LKG,A,LKG A,1,Sudhakar Chary,9527380518,Hunter Road,2025-04-23,Yes
+DV1066,Praveen Yadav,Boy,LKG,A,LKG A,1,Krishna Yadav,9222092119,Kazipet,2025-05-18,Yes
+DV1053,Raju Reddy,Boy,LKG,A,LKG A,1,Yadagiri Reddy,9226122363,Nakkalagutta,2026-06-03,No
+DV1060,Rakesh Chowdary,Boy,LKG,A,LKG A,1,Srinivas Chowdary,9966336026,Hanamkonda,2026-05-16,No
+DV1570,Rohith Reddy,Boy,LKG,A,LKG A,1,Krishna Reddy,7770122191,Kazipet,2026-08-18,No
+DV1583,Sai Charan Reddy,Boy,LKG,A,LKG A,1,Venkataiah Reddy,9355011103,Kazipet,2026-11-18,No
+DV1041,Sai Priya Patel,Girl,LKG,A,LKG A,1,Krishna Patel,9798454754,Nakkalagutta,2026-05-02,No
+DV1544,Sathvik Shetty,Boy,LKG,A,LKG A,1,Rajender Shetty,7740806617,Kazipet,2026-05-20,Yes
+DV1054,Sneha Sharma,Girl,LKG,A,LKG A,1,Shankar Sharma,7329562274,Hunter Road,2025-05-04,No
+DV1037,Sravya Patel,Girl,LKG,A,LKG A,1,Ravinder Patel,8143135608,Kishanpura,2026-05-26,No
+DV1051,Sravya Rao,Girl,LKG,A,LKG A,1,Kumaraswamy Rao,8398893147,Kazipet,2025-05-31,No
+DV1535,Teja Chary,Boy,LKG,A,LKG A,1,Yadagiri Chary,9016813332,Subedari,2026-05-03,No
+DV1052,Vamshi Chowdary,Boy,LKG,A,LKG A,1,Srinivas Chowdary,9958783924,Kazipet,2025-05-06,Yes
+DV1046,Varun Chowdary,Boy,LKG,A,LKG A,1,Yadagiri Chowdary,8191389440,Hanamkonda,2026-05-20,No
+DV1576,Varun Yadav,Boy,LKG,A,LKG A,1,Mallesh Yadav,9487687681,Subedari,2026-10-02,No
+DV1058,Aditya Varma,Boy,LKG,B,LKG B,1,Sudhakar Varma,9224323193,Nakkalagutta,2025-05-07,Yes
+DV1067,Ajay Chary,Boy,LKG,B,LKG B,1,Narsimha Chary,9262669394,Hunter Road,2026-05-19,No
+DV1062,Ajay Patel,Boy,LKG,B,LKG B,1,Mallesh Patel,8817995788,Hunter Road,2025-06-01,No
+DV1539,Bharath Shetty,Boy,LKG,B,LKG B,1,Raju Shetty,9591428492,Kishanpura,2026-05-10,No
+DV1059,Chaitanya Rathod,Boy,LKG,B,LKG B,1,Kishan Rathod,7339522800,Hanamkonda,2026-04-04,No
+DV1043,Dinesh Chary,Boy,LKG,B,LKG B,1,Anjaiah Chary,9985631582,Warangal Fort,2025-05-08,No
+DV1049,Harshitha Gupta,Girl,LKG,B,LKG B,1,Yadagiri Gupta,8650981293,Hunter Road,2025-05-18,No
+DV1063,Likhitha Varma,Girl,LKG,B,LKG B,1,Sammaiah Varma,8681478778,Hanamkonda,2025-05-07,No
+DV1036,Lokesh Rathod,Boy,LKG,B,LKG B,1,Srinivas Rathod,7155504262,Nakkalagutta,2025-05-25,No
+DV1064,Manasa Shetty,Girl,LKG,B,LKG B,1,Sudhakar Shetty,8591792247,Hunter Road,2025-04-17,No
+DV1045,Pallavi Kumar,Girl,LKG,B,LKG B,1,Mallesh Kumar,7879681058,Subedari,2026-06-08,No
+DV1040,Praveen Patel,Boy,LKG,B,LKG B,1,Kishan Patel,9900072447,Hanamkonda,2025-05-19,Yes
+DV1039,Rohith Chowdary,Boy,LKG,B,LKG B,1,Venkataiah Chowdary,9066723980,Nakkalagutta,2025-04-28,Yes
+DV1572,Sathvik Rathod,Boy,LKG,B,LKG B,1,Sammaiah Rathod,8792070098,Hunter Road,2026-08-22,No
+DV1523,Sindhu Shetty,Girl,LKG,B,LKG B,1,Chandraiah Shetty,9540887645,Hunter Road,2026-04-09,No
+DV1055,Sneha Sharma,Girl,LKG,B,LKG B,1,Venkataiah Sharma,9217955744,Hanamkonda,2026-05-07,No
+DV1065,Vamshi Achari,Boy,LKG,B,LKG B,1,Ramesh Achari,9172288735,Hanamkonda,2026-05-26,No
+DV1042,Varshini Varma,Girl,LKG,B,LKG B,1,Chandraiah Varma,9437089556,Warangal Fort,2025-04-14,No
+DV1087,Abhiram Babu,Boy,UKG,A,UKG A,2,Mohan Babu,9731167239,Hanamkonda,2026-03-02,No
+DV1562,Akhil Rao,Boy,UKG,A,UKG A,2,Ravinder Rao,7343933330,Kazipet,2026-07-17,No
+DV1552,Amrutha Kumar,Girl,UKG,A,UKG A,2,Satyanarayana Kumar,9657909153,Warangal Fort,2026-06-20,No
+DV1091,Anil Reddy,Boy,UKG,A,UKG A,2,Satyanarayana Reddy,7745262323,Warangal Fort,2025-05-28,No
+DV1096,Anusha Naidu,Girl,UKG,A,UKG A,2,Sudhakar Naidu,8645433960,Warangal Fort,2024-05-09,No
+DV1517,Bhargavi Goud,Girl,UKG,A,UKG A,2,Mallesh Goud,8123698100,Hunter Road,2026-04-01,No
+DV1086,Bhavana Achari,Girl,UKG,A,UKG A,2,Shankar Achari,9214094989,Subedari,2026-03-01,Yes
+DV1095,Hasini Rathod,Girl,UKG,A,UKG A,2,Satyanarayana Rathod,9417758411,Kazipet,2026-05-02,No
+DV1085,Jashwanth Raju,Boy,UKG,A,UKG A,2,Sammaiah Raju,9629061649,Hanamkonda,2024-05-10,No
+DV1076,Karthik Shetty,Boy,UKG,A,UKG A,2,Krishna Shetty,7211815964,Hanamkonda,2025-05-21,No
+DV1083,Keerthana Chowdary,Girl,UKG,A,UKG A,2,Shankar Chowdary,7697710052,Kishanpura,2024-04-23,Yes
+DV1079,Likhitha Patel,Girl,UKG,A,UKG A,2,Yadagiri Patel,8084855681,Subedari,2026-04-23,No
+DV1098,Manasa Rathod,Girl,UKG,A,UKG A,2,Sudhakar Rathod,9961058457,Kishanpura,2024-05-16,No
+DV1082,Nikhil Reddy,Boy,UKG,A,UKG A,2,Krishna Reddy,9091813681,Hunter Road,2025-05-01,Yes
+DV1100,Raju Varma,Boy,UKG,A,UKG A,2,Ravinder Varma,9674049245,Subedari,2025-05-03,No
+DV1073,Ravi Teja Chowdary,Boy,UKG,A,UKG A,2,Bhaskar Chowdary,8907742368,Nakkalagutta,2026-03-30,No
+DV1101,Rishi Patel,Boy,UKG,A,UKG A,2,Satyanarayana Patel,9226562583,Nakkalagutta,2025-06-08,Yes
+DV1559,Rohith Rao,Boy,UKG,A,UKG A,2,Satyanarayana Rao,9464552240,Subedari,2026-07-04,Yes
+DV1070,Sai Charan Achari,Boy,UKG,A,UKG A,2,Ramesh Achari,9351200146,Nakkalagutta,2026-03-14,No
+DV1503,Sai Teja Rathod,Boy,UKG,A,UKG A,2,Prakash Rathod,9414623353,Hanamkonda,2026-01-23,Yes
+DV1090,Siddharth Gupta,Boy,UKG,A,UKG A,2,Yadagiri Gupta,7625810363,Hunter Road,2024-04-30,Yes
+DV1088,Srinivas Rathod,Boy,UKG,A,UKG A,2,Venkataiah Rathod,9622911950,Nakkalagutta,2025-05-31,No
+DV1549,Tarun Achari,Boy,UKG,A,UKG A,2,Mallesh Achari,8691295223,Subedari,2026-06-14,Yes
+DV1102,Uday Varma,Boy,UKG,A,UKG A,2,Yadagiri Varma,7927392277,Nakkalagutta,2025-05-01,No
+DV1097,Aditya Raju,Boy,UKG,B,UKG B,2,Sudhakar Raju,7653732853,Kazipet,2026-04-02,No
+DV1089,Ajay Achari,Boy,UKG,B,UKG B,2,Sudhakar Achari,9914349772,Nakkalagutta,2024-04-07,No
+DV1084,Akhil Shetty,Boy,UKG,B,UKG B,2,Venkataiah Shetty,7293304461,Subedari,2026-04-23,Yes
+DV1094,Anil Achari,Boy,UKG,B,UKG B,2,Rajender Achari,9194133227,Kazipet,2025-05-04,No
+DV1074,Bhargavi Achari,Girl,UKG,B,UKG B,2,Bhaskar Achari,8202545293,Kazipet,2025-04-29,No
+DV1081,Bhavana Goud,Girl,UKG,B,UKG B,2,Srinivas Goud,9096575257,Subedari,2026-04-24,Yes
+DV1075,Bhavana Naidu,Girl,UKG,B,UKG B,2,Mallesh Naidu,9048086032,Kazipet,2026-04-14,No
+DV1099,Chaitanya Chowdary,Boy,UKG,B,UKG B,2,Shankar Chowdary,9150877176,Subedari,2026-04-21,Yes
+DV1071,Chandana Naidu,Girl,UKG,B,UKG B,2,Narsimha Naidu,9743394021,Hunter Road,2024-04-11,No
+DV1093,Deepika Chowdary,Girl,UKG,B,UKG B,2,Rajender Chowdary,9768981734,Subedari,2026-03-12,Yes
+DV1521,Ganesh Naidu,Boy,UKG,B,UKG B,2,Kishan Naidu,7145044210,Warangal Fort,2026-04-05,No
+DV1069,Jashwanth Yadav,Boy,UKG,B,UKG B,2,Ramesh Yadav,9630081151,Nakkalagutta,2024-04-27,No
+DV1072,Lasya Patel,Girl,UKG,B,UKG B,2,Ramesh Patel,9522138966,Subedari,2025-05-13,No
+DV1092,Meghana Sharma,Girl,UKG,B,UKG B,2,Mallesh Sharma,9812391348,Kishanpura,2025-05-08,No
+DV1581,Mounika Reddy,Girl,UKG,B,UKG B,2,Mallesh Reddy,9582500773,Hanamkonda,2026-11-14,Yes
+DV1573,Pavan Kumar,Boy,UKG,B,UKG B,2,Ramulu Kumar,9188265146,Hunter Road,2026-08-26,Yes
+DV1068,Raju Achari,Boy,UKG,B,UKG B,2,Suresh Achari,9960482942,Subedari,2024-05-17,No
+DV1077,Sai Charan Rao,Boy,UKG,B,UKG B,2,Krishna Rao,8842920590,Kishanpura,2025-05-25,Yes
+DV1080,Sathvik Kumar,Boy,UKG,B,UKG B,2,Ramulu Kumar,7536744288,Kazipet,2025-04-14,No
+DV1500,Shreya Rao,Girl,UKG,B,UKG B,2,Anjaiah Rao,8889180453,Nakkalagutta,2026-01-11,No
+DV1103,Sushma Netha,Girl,UKG,B,UKG B,2,Kishan Netha,9863449986,Hanamkonda,2024-06-08,Yes
+DV1078,Tarun Rathod,Boy,UKG,B,UKG B,2,Yadagiri Rathod,7996730481,Hanamkonda,2025-05-07,Yes
+DV1510,Tarun Varma,Boy,UKG,B,UKG B,2,Narsimha Varma,9444120535,Hanamkonda,2026-03-08,No
+DV1121,Amrutha Rao,Girl,Class 1,A,Class 1A,3,Odelu Rao,8155217252,Kazipet,2024-04-24,No
+DV1125,Divya Shetty,Girl,Class 1,A,Class 1A,3,Bhaskar Shetty,8058832323,Hanamkonda,2023-06-03,Yes
+DV1106,Harish Yadav,Boy,Class 1,A,Class 1A,3,Sammaiah Yadav,9630192641,Hanamkonda,2026-04-26,Yes
+DV1139,Harshitha Rathod,Girl,Class 1,A,Class 1A,3,Venkataiah Rathod,7842193034,Kishanpura,2026-03-21,No
+DV1142,Jyothi Gupta,Girl,Class 1,A,Class 1A,3,Raju Gupta,9214635276,Hanamkonda,2025-05-07,Yes
+DV1123,Mounika Kumar,Girl,Class 1,A,Class 1A,3,Rajender Kumar,9772162979,Hanamkonda,2023-04-13,Yes
+DV1116,Mounika Yadav,Girl,Class 1,A,Class 1A,3,Chandraiah Yadav,8930840860,Hanamkonda,2023-04-18,Yes
+DV1147,Nandini Sharma,Girl,Class 1,A,Class 1A,3,Ravinder Sharma,9487704724,Hunter Road,2025-04-27,No
+DV1575,Raju Babu,Boy,Class 1,A,Class 1A,3,Venkataiah Babu,8830941639,Subedari,2026-09-23,No
+DV1555,Raju Rathod,Boy,Class 1,A,Class 1A,3,Bhaskar Rathod,9134730345,Hanamkonda,2026-06-21,No
+DV1126,Ramya Chary,Girl,Class 1,A,Class 1A,3,Srinivas Chary,8344257018,Kishanpura,2023-05-13,No
+DV1145,Ramya Chary,Girl,Class 1,A,Class 1A,3,Mallesh Chary,8146893386,Hanamkonda,2025-05-05,Yes
+DV1144,Rohith Gupta,Boy,Class 1,A,Class 1A,3,Odelu Gupta,8164784811,Nakkalagutta,2023-05-12,Yes
+DV1114,Rohith Patel,Boy,Class 1,A,Class 1A,3,Sammaiah Patel,7906058722,Hunter Road,2026-04-09,Yes
+DV1127,Shreya Gupta,Girl,Class 1,A,Class 1A,3,Satyanarayana Gupta,8307874643,Kishanpura,2026-04-03,Yes
+DV1113,Sravya Yadav,Girl,Class 1,A,Class 1A,3,Raju Yadav,9159526842,Kishanpura,2024-06-01,Yes
+DV1146,Tarun Chary,Boy,Class 1,A,Class 1A,3,Rajender Chary,9141707879,Hanamkonda,2025-04-03,No
+DV1132,Tarun Chowdary,Boy,Class 1,A,Class 1A,3,Srinivas Chowdary,9364826792,Hanamkonda,2023-06-14,No
+DV1143,Teja Goud,Boy,Class 1,A,Class 1A,3,Srinivas Goud,9044032596,Hanamkonda,2023-04-17,Yes
+DV1117,Tejaswini Babu,Girl,Class 1,A,Class 1A,3,Satyanarayana Babu,8025739974,Subedari,2023-04-10,No
+DV1118,Uday Rathod,Boy,Class 1,A,Class 1A,3,Rajender Rathod,9826895364,Warangal Fort,2026-05-10,Yes
+DV1141,Abhiram Babu,Boy,Class 1,B,Class 1B,3,Sammaiah Babu,9652269769,Hanamkonda,2024-04-11,No
+DV1104,Ajay Goud,Boy,Class 1,B,Class 1B,3,Bhaskar Goud,8892959108,Hanamkonda,2026-04-11,Yes
+DV1135,Akshaya Kumar,Girl,Class 1,B,Class 1B,3,Krishna Kumar,9204620463,Warangal Fort,2026-03-26,No
+DV1105,Bhavana Achari,Girl,Class 1,B,Class 1B,3,Ramesh Achari,8972160547,Warangal Fort,2023-04-09,Yes
+DV1130,Dinesh Chary,Boy,Class 1,B,Class 1B,3,Yadagiri Chary,9971020394,Subedari,2024-06-15,No
+DV1108,Ganesh Patel,Boy,Class 1,B,Class 1B,3,Mohan Patel,8667981445,Warangal Fort,2025-06-01,Yes
+DV1110,Geethika Goud,Girl,Class 1,B,Class 1B,3,Anjaiah Goud,9258967534,Hunter Road,2025-05-15,No
+DV1115,Lavanya Mudiraj,Girl,Class 1,B,Class 1B,3,Kishan Mudiraj,9589506608,Nakkalagutta,2023-05-30,Yes
+DV1134,Mahesh Sharma,Boy,Class 1,B,Class 1B,3,Rajender Sharma,8113901049,Subedari,2026-03-03,Yes
+DV1119,Manasa Chowdary,Girl,Class 1,B,Class 1B,3,Kumaraswamy Chowdary,9347541740,Hanamkonda,2023-06-14,No
+DV1136,Mounika Naidu,Girl,Class 1,B,Class 1B,3,Satyanarayana Naidu,7202880156,Warangal Fort,2026-04-07,Yes
+DV1112,Naveen Chary,Boy,Class 1,B,Class 1B,3,Venkataiah Chary,7199925996,Hanamkonda,2024-05-30,Yes
+DV1124,Nikhil Netha,Boy,Class 1,B,Class 1B,3,Raju Netha,9235235151,Hanamkonda,2025-05-19,Yes
+DV1122,Pavan Achari,Boy,Class 1,B,Class 1B,3,Venkataiah Achari,8777505274,Nakkalagutta,2023-04-26,No
+DV1107,Praveen Kumar,Boy,Class 1,B,Class 1B,3,Sudhakar Kumar,9954279604,Warangal Fort,2024-06-06,Yes
+DV1111,Sai Priya Reddy,Girl,Class 1,B,Class 1B,3,Satyanarayana Reddy,7028054988,Warangal Fort,2025-05-07,Yes
+DV1133,Sai Priya Shetty,Girl,Class 1,B,Class 1B,3,Suresh Shetty,8968295676,Nakkalagutta,2025-05-26,No
+DV1131,Sai Teja Goud,Boy,Class 1,B,Class 1B,3,Kishan Goud,9014374813,Kazipet,2024-05-05,No
+DV1129,Sathvik Varma,Boy,Class 1,B,Class 1B,3,Mallesh Varma,9868772386,Warangal Fort,2024-06-02,Yes
+DV1138,Shreya Goud,Girl,Class 1,B,Class 1B,3,Mohan Goud,8657054906,Hunter Road,2023-06-11,Yes
+DV1140,Sindhu Raju,Girl,Class 1,B,Class 1B,3,Ramulu Raju,7271191843,Nakkalagutta,2024-05-27,No
+DV1137,Sneha Achari,Girl,Class 1,B,Class 1B,3,Odelu Achari,9734881389,Subedari,2024-04-24,Yes
+DV1109,Tarun Mudiraj,Boy,Class 1,B,Class 1B,3,Ravinder Mudiraj,9211145086,Hanamkonda,2023-04-15,No
+DV1128,Varun Sharma,Boy,Class 1,B,Class 1B,3,Rajender Sharma,7209920600,Subedari,2026-04-06,No
+DV1120,Vishnu Chary,Boy,Class 1,B,Class 1B,3,Raju Chary,8178209573,Hanamkonda,2024-04-16,No
+DV1520,Vishnu Netha,Boy,Class 1,B,Class 1B,3,Kishan Netha,9313603097,Kishanpura,2026-04-10,Yes
+DV1541,Yashwanth Mudiraj,Boy,Class 1,B,Class 1B,3,Raju Mudiraj,9107057741,Warangal Fort,2026-05-18,Yes
+DV1173,Abhiram Achari,Boy,Class 2,A,Class 2A,4,Kumaraswamy Achari,8512921403,Warangal Fort,2025-04-24,Yes
+DV1163,Ajay Varma,Boy,Class 2,A,Class 2A,4,Yadagiri Varma,9562575257,Warangal Fort,2022-05-19,No
+DV1159,Akshaya Mudiraj,Girl,Class 2,A,Class 2A,4,Ramulu Mudiraj,9819487791,Kazipet,2025-05-24,No
+DV1157,Amrutha Achari,Girl,Class 2,A,Class 2A,4,Mallesh Achari,9344897047,Subedari,2024-05-04,No
+DV1174,Divya Rathod,Girl,Class 2,A,Class 2A,4,Raju Rathod,7356325627,Hanamkonda,2025-06-09,Yes
+DV1531,Jashwanth Rao,Boy,Class 2,A,Class 2A,4,Shankar Rao,8733768989,Nakkalagutta,2026-04-17,No
+DV1160,Meghana Raju,Girl,Class 2,A,Class 2A,4,Odelu Raju,9081810844,Kazipet,2025-05-22,No
+DV1149,Rakesh Babu,Boy,Class 2,A,Class 2A,4,Krishna Babu,7422649450,Kazipet,2024-04-13,No
+DV1155,Rakesh Chowdary,Boy,Class 2,A,Class 2A,4,Kishan Chowdary,8536999253,Hunter Road,2024-04-07,Yes
+DV1151,Ravi Teja Chowdary,Boy,Class 2,A,Class 2A,4,Rajender Chowdary,9893776103,Nakkalagutta,2024-06-09,Yes
+DV1152,Shiva Rao,Boy,Class 2,A,Class 2A,4,Ravinder Rao,9054563891,Hanamkonda,2023-04-28,No
+DV1169,Sindhu Chowdary,Girl,Class 2,A,Class 2A,4,Prakash Chowdary,7302569955,Nakkalagutta,2022-05-19,No
+DV1156,Sindhu Shetty,Girl,Class 2,A,Class 2A,4,Satyanarayana Shetty,7072995321,Hanamkonda,2026-03-14,No
+DV1182,Sushma Reddy,Girl,Class 2,A,Class 2A,4,Chandraiah Reddy,7407834319,Nakkalagutta,2024-05-27,No
+DV1162,Teja Rao,Boy,Class 2,A,Class 2A,4,Ramesh Rao,7518229786,Hanamkonda,2023-05-17,Yes
+DV1181,Uday Raju,Boy,Class 2,A,Class 2A,4,Srinivas Raju,9978145443,Kishanpura,2025-05-08,No
+DV1165,Vamshi Sharma,Boy,Class 2,A,Class 2A,4,Satyanarayana Sharma,8240295687,Subedari,2024-05-04,Yes
+DV1178,Vamshi Yadav,Boy,Class 2,A,Class 2A,4,Ramulu Yadav,9219528891,Kishanpura,2026-03-18,Yes
+DV1171,Yashwanth Achari,Boy,Class 2,A,Class 2A,4,Sammaiah Achari,9223003035,Nakkalagutta,2023-04-13,No
+DV1186,Akhil Shetty,Boy,Class 2,B,Class 2B,4,Mohan Shetty,8020823876,Nakkalagutta,2024-04-28,Yes
+DV1150,Akhil Yadav,Boy,Class 2,B,Class 2B,4,Mallesh Yadav,8296707378,Kazipet,2026-04-12,No
+DV1184,Anusha Yadav,Girl,Class 2,B,Class 2B,4,Kumaraswamy Yadav,9901091687,Hanamkonda,2026-04-12,No
+DV1185,Chaitanya Patel,Boy,Class 2,B,Class 2B,4,Odelu Patel,8506412795,Kazipet,2026-04-13,Yes
+DV1166,Charan Babu,Boy,Class 2,B,Class 2B,4,Bhaskar Babu,9851264271,Subedari,2022-04-11,No
+DV1172,Karthik Reddy,Boy,Class 2,B,Class 2B,4,Mohan Reddy,9404527839,Kishanpura,2025-05-23,Yes
+DV1153,Manikanta Reddy,Boy,Class 2,B,Class 2B,4,Krishna Reddy,9694099358,Kishanpura,2022-06-10,No
+DV1148,Navya Patel,Girl,Class 2,B,Class 2B,4,Krishna Patel,7749947383,Hanamkonda,2024-04-13,Yes
+DV1179,Navya Rathod,Girl,Class 2,B,Class 2B,4,Sammaiah Rathod,9057596505,Hanamkonda,2023-04-10,Yes
+DV1176,Raju Yadav,Boy,Class 2,B,Class 2B,4,Mallesh Yadav,9858463636,Subedari,2023-06-12,Yes
+DV1545,Ravi Teja Kumar,Boy,Class 2,B,Class 2B,4,Srinivas Kumar,9764712396,Hunter Road,2026-05-24,Yes
+DV1529,Rohith Gupta,Boy,Class 2,B,Class 2B,4,Rajender Gupta,9180361676,Hunter Road,2026-04-14,No
+DV1158,Rohith Raju,Boy,Class 2,B,Class 2B,4,Yadagiri Raju,8400227595,Nakkalagutta,2023-06-05,No
+DV1161,Sai Kiran Chary,Boy,Class 2,B,Class 2B,4,Mallesh Chary,9770237083,Hanamkonda,2024-04-11,No
+DV1525,Shiva Kumar,Boy,Class 2,B,Class 2B,4,Yadagiri Kumar,9119048911,Hanamkonda,2026-04-04,No
+DV1170,Shreya Babu,Girl,Class 2,B,Class 2B,4,Narsimha Babu,8289629248,Hanamkonda,2023-05-15,Yes
+DV1168,Tarun Chary,Boy,Class 2,B,Class 2B,4,Krishna Chary,9257866722,Nakkalagutta,2025-05-20,Yes
+DV1154,Teja Kumar,Boy,Class 2,B,Class 2B,4,Rajender Kumar,8257062360,Subedari,2025-05-11,Yes
+DV1183,Vaishnavi Gupta,Girl,Class 2,B,Class 2B,4,Odelu Gupta,9608678248,Kazipet,2022-06-05,No
+DV1180,Vamshi Yadav,Boy,Class 2,B,Class 2B,4,Yadagiri Yadav,9332253243,Subedari,2022-04-22,No
+DV1175,Varshini Achari,Girl,Class 2,B,Class 2B,4,Odelu Achari,9226502977,Kazipet,2023-05-20,No
+DV1164,Varun Naidu,Boy,Class 2,B,Class 2B,4,Kumaraswamy Naidu,9378188116,Kazipet,2026-06-02,No
+DV1177,Varun Patel,Boy,Class 2,B,Class 2B,4,Suresh Patel,9753621387,Hunter Road,2026-03-01,No
+DV1167,Vishnu Gupta,Boy,Class 2,B,Class 2B,4,Srinivas Gupta,8591493617,Hunter Road,2026-05-22,No
+DV1209,Abhiram Chary,Boy,Class 3,A,Class 3A,5,Yadagiri Chary,8226371153,Kazipet,2024-05-23,Yes
+DV1192,Anil Chowdary,Boy,Class 3,A,Class 3A,5,Krishna Chowdary,8090391070,Subedari,2025-04-23,Yes
+DV1216,Bharath Achari,Boy,Class 3,A,Class 3A,5,Anjaiah Achari,9033930829,Hunter Road,2023-05-21,Yes
+DV1195,Chaitanya Raju,Boy,Class 3,A,Class 3A,5,Rajender Raju,8219213929,Nakkalagutta,2024-04-09,No
+DV1199,Divya Sharma,Girl,Class 3,A,Class 3A,5,Kishan Sharma,9176583567,Subedari,2025-04-29,No
+DV1571,Ganesh Naidu,Boy,Class 3,A,Class 3A,5,Ramulu Naidu,8686980330,Kazipet,2026-08-26,No
+DV1201,Harika Yadav,Girl,Class 3,A,Class 3A,5,Anjaiah Yadav,9923492932,Kazipet,2026-06-09,No
+DV1522,Harshitha Reddy,Girl,Class 3,A,Class 3A,5,Narsimha Reddy,9123738791,Subedari,2026-04-10,No
+DV1190,Jashwanth Reddy,Boy,Class 3,A,Class 3A,5,Rajender Reddy,8026301830,Subedari,2023-05-04,No
+DV1222,Kavya Raju,Girl,Class 3,A,Class 3A,5,Satyanarayana Raju,7290336126,Hunter Road,2023-05-29,Yes
+DV1213,Likhitha Yadav,Girl,Class 3,A,Class 3A,5,Narsimha Yadav,7437564000,Warangal Fort,2025-06-13,Yes
+DV1193,Pallavi Rao,Girl,Class 3,A,Class 3A,5,Narsimha Rao,9603201413,Hanamkonda,2025-05-01,Yes
+DV1188,Pavan Kumar,Boy,Class 3,A,Class 3A,5,Kumaraswamy Kumar,9399495184,Nakkalagutta,2025-05-11,No
+DV1207,Pooja Raju,Girl,Class 3,A,Class 3A,5,Bhaskar Raju,8125822869,Hanamkonda,2023-05-22,Yes
+DV1565,Pooja Sharma,Girl,Class 3,A,Class 3A,5,Suresh Sharma,8313928212,Hunter Road,2026-07-28,Yes
+DV1202,Rakesh Achari,Boy,Class 3,A,Class 3A,5,Prakash Achari,9076883031,Hanamkonda,2021-04-03,No
+DV1219,Sathvik Achari,Boy,Class 3,A,Class 3A,5,Raju Achari,7614141656,Hanamkonda,2022-04-25,No
+DV1196,Sathvik Mudiraj,Boy,Class 3,A,Class 3A,5,Odelu Mudiraj,8032084758,Nakkalagutta,2026-05-10,No
+DV1208,Shreya Chowdary,Girl,Class 3,A,Class 3A,5,Raju Chowdary,9925438904,Subedari,2026-03-21,No
+DV1189,Sindhu Kumar,Girl,Class 3,A,Class 3A,5,Rajender Kumar,8867890718,Hanamkonda,2025-04-10,Yes
+DV1191,Sneha Chary,Girl,Class 3,A,Class 3A,5,Venkataiah Chary,8181964237,Subedari,2025-05-22,Yes
+DV1220,Sravya Mudiraj,Girl,Class 3,A,Class 3A,5,Sudhakar Mudiraj,9119887348,Subedari,2025-06-04,Yes
+DV1194,Vinay Netha,Boy,Class 3,A,Class 3A,5,Venkataiah Netha,9102980924,Subedari,2024-06-11,No
+DV1543,Yashwanth Mudiraj,Boy,Class 3,A,Class 3A,5,Ramesh Mudiraj,9575689172,Hanamkonda,2026-05-19,Yes
+DV1187,Aditya Chowdary,Boy,Class 3,B,Class 3B,5,Kishan Chowdary,9587206109,Hanamkonda,2025-06-03,Yes
+DV1203,Aditya Naidu,Boy,Class 3,B,Class 3B,5,Ravinder Naidu,8224143273,Nakkalagutta,2026-04-04,No
+DV1221,Amrutha Varma,Girl,Class 3,B,Class 3B,5,Krishna Varma,9700965054,Nakkalagutta,2024-04-23,Yes
+DV1548,Bhavana Mudiraj,Girl,Class 3,B,Class 3B,5,Mallesh Mudiraj,9887083498,Nakkalagutta,2026-06-09,No
+DV1200,Geethika Sharma,Girl,Class 3,B,Class 3B,5,Kumaraswamy Sharma,8232807506,Warangal Fort,2022-06-15,Yes
+DV1205,Hasini Kumar,Girl,Class 3,B,Class 3B,5,Kishan Kumar,7296534632,Nakkalagutta,2023-05-20,Yes
+DV1511,Keerthana Sharma,Girl,Class 3,B,Class 3B,5,Ramulu Sharma,9299062121,Kazipet,2026-03-09,No
+DV1214,Lavanya Netha,Girl,Class 3,B,Class 3B,5,Raju Netha,9110666101,Warangal Fort,2023-04-14,Yes
+DV1215,Likhitha Sharma,Girl,Class 3,B,Class 3B,5,Satyanarayana Sharma,9366069729,Hanamkonda,2024-04-11,Yes
+DV1204,Lokesh Patel,Boy,Class 3,B,Class 3B,5,Suresh Patel,8582306777,Nakkalagutta,2024-05-23,Yes
+DV1211,Manikanta Reddy,Boy,Class 3,B,Class 3B,5,Ramesh Reddy,9991699286,Nakkalagutta,2021-05-08,Yes
+DV1217,Navya Raju,Girl,Class 3,B,Class 3B,5,Sudhakar Raju,9834832993,Hanamkonda,2023-04-24,Yes
+DV1197,Pavan Babu,Boy,Class 3,B,Class 3B,5,Prakash Babu,9888320738,Kishanpura,2021-05-20,No
+DV1210,Raju Patel,Boy,Class 3,B,Class 3B,5,Ravinder Patel,8351772430,Kishanpura,2022-06-08,Yes
+DV1198,Shreya Rathod,Girl,Class 3,B,Class 3B,5,Odelu Rathod,9397959771,Warangal Fort,2021-05-16,No
+DV1218,Siddharth Chary,Boy,Class 3,B,Class 3B,5,Srinivas Chary,9853014487,Nakkalagutta,2023-05-17,Yes
+DV1206,Vinay Babu,Boy,Class 3,B,Class 3B,5,Sudhakar Babu,9437080351,Kishanpura,2021-05-07,Yes
+DV1212,Vinay Gupta,Boy,Class 3,B,Class 3B,5,Mallesh Gupta,9058420971,Hanamkonda,2023-04-25,No
+DV1234,Anil Varma,Boy,Class 4,A,Class 4A,6,Suresh Varma,7718250125,Hunter Road,2026-05-16,No
+DV1260,Chaitanya Kumar,Boy,Class 4,A,Class 4A,6,Shankar Kumar,9359946146,Kishanpura,2022-05-22,No
+DV1252,Divya Rathod,Girl,Class 4,A,Class 4A,6,Mohan Rathod,8721184590,Hunter Road,2023-05-11,Yes
+DV1227,Hasini Mudiraj,Girl,Class 4,A,Class 4A,6,Krishna Mudiraj,8542760477,Nakkalagutta,2023-05-13,No
+DV1248,Kavya Chary,Girl,Class 4,A,Class 4A,6,Narsimha Chary,7769881092,Hanamkonda,2020-06-06,No
+DV1246,Lasya Varma,Girl,Class 4,A,Class 4A,6,Shankar Varma,9672355736,Kazipet,2025-05-05,Yes
+DV1237,Mahesh Rao,Boy,Class 4,A,Class 4A,6,Ramulu Rao,9689878769,Kishanpura,2021-05-29,Yes
+DV1240,Meghana Reddy,Girl,Class 4,A,Class 4A,6,Kumaraswamy Reddy,8442006029,Warangal Fort,2026-04-02,No
+DV1229,Nandini Sharma,Girl,Class 4,A,Class 4A,6,Narsimha Sharma,9719410814,Kazipet,2026-03-06,No
+DV1232,Nikhil Rao,Boy,Class 4,A,Class 4A,6,Venkataiah Rao,7692583668,Nakkalagutta,2023-04-10,No
+DV1264,Pavan Rao,Boy,Class 4,A,Class 4A,6,Mallesh Rao,9099384912,Hanamkonda,2024-04-04,No
+DV1258,Rakesh Goud,Boy,Class 4,A,Class 4A,6,Krishna Goud,7622071236,Hunter Road,2025-06-14,No
+DV1554,Sathvik Rathod,Boy,Class 4,A,Class 4A,6,Raju Rathod,7286171599,Kishanpura,2026-06-19,No
+DV1242,Shreya Netha,Girl,Class 4,A,Class 4A,6,Bhaskar Netha,9989141852,Warangal Fort,2023-04-28,No
+DV1257,Sindhu Netha,Girl,Class 4,A,Class 4A,6,Yadagiri Netha,9805426850,Nakkalagutta,2020-04-27,Yes
+DV1564,Sneha Rao,Girl,Class 4,A,Class 4A,6,Raju Rao,9991353720,Kishanpura,2026-07-28,No
+DV1250,Vamshi Sharma,Boy,Class 4,A,Class 4A,6,Rajender Sharma,8141011456,Hanamkonda,2025-05-17,No
+DV1249,Varun Babu,Boy,Class 4,A,Class 4A,6,Krishna Babu,8502667965,Hunter Road,2023-05-13,No
+DV1223,Anusha Netha,Girl,Class 4,B,Class 4B,6,Ravinder Netha,9612199726,Hanamkonda,2024-04-12,Yes
+DV1245,Bharath Babu,Boy,Class 4,B,Class 4B,6,Krishna Babu,8672342333,Warangal Fort,2022-05-22,No
+DV1236,Chandana Netha,Girl,Class 4,B,Class 4B,6,Kumaraswamy Netha,7539966141,Hunter Road,2026-05-02,No
+DV1244,Charan Kumar,Boy,Class 4,B,Class 4B,6,Kumaraswamy Kumar,8565378778,Hanamkonda,2024-05-31,No
+DV1255,Deepika Kumar,Girl,Class 4,B,Class 4B,6,Narsimha Kumar,9196283520,Nakkalagutta,2021-06-02,Yes
+DV1241,Ganesh Babu,Boy,Class 4,B,Class 4B,6,Rajender Babu,9878818829,Hanamkonda,2020-04-28,Yes
+DV1524,Jyothi Rao,Girl,Class 4,B,Class 4B,6,Ramulu Rao,9210908073,Hanamkonda,2026-04-11,No
+DV1230,Karthik Achari,Boy,Class 4,B,Class 4B,6,Prakash Achari,8703268275,Hanamkonda,2023-04-13,No
+DV1263,Likhitha Mudiraj,Girl,Class 4,B,Class 4B,6,Yadagiri Mudiraj,7716818187,Hanamkonda,2022-06-12,No
+DV1243,Likhitha Shetty,Girl,Class 4,B,Class 4B,6,Srinivas Shetty,8311187166,Kishanpura,2020-05-06,No
+DV1231,Meghana Chary,Girl,Class 4,B,Class 4B,6,Raju Chary,9329279771,Warangal Fort,2026-04-14,No
+DV1519,Nandini Goud,Girl,Class 4,B,Class 4B,6,Kishan Goud,7688750024,Kishanpura,2026-04-04,No
+DV1235,Nikhil Reddy,Boy,Class 4,B,Class 4B,6,Kumaraswamy Reddy,9380080976,Subedari,2022-06-08,No
+DV1251,Nikhil Shetty,Boy,Class 4,B,Class 4B,6,Bhaskar Shetty,7343032417,Hanamkonda,2025-04-17,No
+DV1228,Praveen Chary,Boy,Class 4,B,Class 4B,6,Mohan Chary,7064235616,Hanamkonda,2023-04-07,No
+DV1261,Rishi Shetty,Boy,Class 4,B,Class 4B,6,Suresh Shetty,7385401555,Hanamkonda,2021-05-15,No
+DV1253,Sahithi Patel,Girl,Class 4,B,Class 4B,6,Sammaiah Patel,8165271795,Subedari,2021-05-06,Yes
+DV1254,Sathvik Goud,Boy,Class 4,B,Class 4B,6,Odelu Goud,7822547017,Kazipet,2022-05-20,No
+DV1247,Shreya Sharma,Girl,Class 4,B,Class 4B,6,Sudhakar Sharma,8840123936,Nakkalagutta,2025-04-08,No
+DV1256,Siddharth Chary,Boy,Class 4,B,Class 4B,6,Mohan Chary,8571388042,Hanamkonda,2022-06-13,No
+DV1233,Sindhu Patel,Girl,Class 4,B,Class 4B,6,Sammaiah Patel,9952733885,Hanamkonda,2025-05-10,No
+DV1226,Sneha Raju,Girl,Class 4,B,Class 4B,6,Sammaiah Raju,8904155495,Hanamkonda,2026-06-01,No
+DV1259,Sravani Varma,Girl,Class 4,B,Class 4B,6,Satyanarayana Varma,9673381069,Subedari,2023-06-15,No
+DV1224,Sravya Achari,Girl,Class 4,B,Class 4B,6,Ramesh Achari,9883011956,Hunter Road,2025-06-01,No
+DV1262,Sushma Rao,Girl,Class 4,B,Class 4B,6,Kishan Rao,9797901651,Hanamkonda,2021-04-29,Yes
+DV1239,Vaishnavi Reddy,Girl,Class 4,B,Class 4B,6,Yadagiri Reddy,9019949092,Kazipet,2024-06-08,No
+DV1238,Varun Sharma,Boy,Class 4,B,Class 4B,6,Satyanarayana Sharma,7149969609,Kazipet,2020-04-11,No
+DV1225,Yashwanth Mudiraj,Boy,Class 4,B,Class 4B,6,Bhaskar Mudiraj,8492502549,Subedari,2022-04-25,No
+DV1293,Bharath Gupta,Boy,Class 5,A,Class 5A,7,Rajender Gupta,9223517482,Kishanpura,2019-06-06,No
+DV1278,Bhavana Naidu,Girl,Class 5,A,Class 5A,7,Raju Naidu,7014476194,Kishanpura,2025-06-06,No
+DV1279,Harshitha Mudiraj,Girl,Class 5,A,Class 5A,7,Mohan Mudiraj,8330290185,Warangal Fort,2023-04-15,No
+DV1273,Hemanth Chary,Boy,Class 5,A,Class 5A,7,Ravinder Chary,7618114617,Hanamkonda,2024-04-26,No
+DV1268,Kavya Reddy,Girl,Class 5,A,Class 5A,7,Shankar Reddy,9801101560,Hanamkonda,2021-05-20,No
+DV1292,Lasya Kumar,Girl,Class 5,A,Class 5A,7,Mallesh Kumar,7433491584,Kazipet,2020-04-30,No
+DV1284,Mahesh Achari,Boy,Class 5,A,Class 5A,7,Venkataiah Achari,9774381018,Hanamkonda,2019-05-05,Yes
+DV1275,Mahesh Yadav,Boy,Class 5,A,Class 5A,7,Ramulu Yadav,7160593152,Nakkalagutta,2022-04-04,No
+DV1270,Mounika Varma,Girl,Class 5,A,Class 5A,7,Sammaiah Varma,8828748929,Hanamkonda,2025-05-11,Yes
+DV1272,Naveen Rathod,Boy,Class 5,A,Class 5A,7,Shankar Rathod,9352909501,Kazipet,2021-04-14,No
+DV1281,Raju Netha,Boy,Class 5,A,Class 5A,7,Narsimha Netha,9444994988,Kazipet,2020-05-07,Yes
+DV1288,Rakesh Kumar,Boy,Class 5,A,Class 5A,7,Mohan Kumar,9781380981,Warangal Fort,2021-05-04,No
+DV1274,Ramya Rao,Girl,Class 5,A,Class 5A,7,Kishan Rao,8987782713,Kazipet,2021-05-01,No
+DV1267,Ravi Teja Gupta,Boy,Class 5,A,Class 5A,7,Odelu Gupta,9025139004,Hanamkonda,2019-06-06,No
+DV1551,Ravi Teja Gupta,Boy,Class 5,A,Class 5A,7,Rajender Gupta,9712299517,Kazipet,2026-06-19,No
+DV1296,Sai Charan Raju,Boy,Class 5,A,Class 5A,7,Odelu Raju,9210051117,Kishanpura,2022-05-11,Yes
+DV1266,Sai Priya Kumar,Girl,Class 5,A,Class 5A,7,Ramesh Kumar,7165281876,Subedari,2025-04-21,Yes
+DV1504,Sai Teja Gupta,Boy,Class 5,A,Class 5A,7,Srinivas Gupta,7726737887,Kazipet,2026-02-14,Yes
+DV1285,Shiva Babu,Boy,Class 5,A,Class 5A,7,Suresh Babu,9376266174,Warangal Fort,2022-05-16,Yes
+DV1527,Shiva Varma,Boy,Class 5,A,Class 5A,7,Venkataiah Varma,7634774366,Warangal Fort,2026-04-10,Yes
+DV1271,Varun Gupta,Boy,Class 5,A,Class 5A,7,Raju Gupta,7540743615,Hanamkonda,2022-04-30,Yes
+DV1282,Anil Naidu,Boy,Class 5,B,Class 5B,7,Mohan Naidu,7601401711,Hanamkonda,2021-04-07,No
+DV1298,Chaitanya Yadav,Boy,Class 5,B,Class 5B,7,Satyanarayana Yadav,9090212314,Hanamkonda,2022-05-23,No
+DV1280,Hasini Reddy,Girl,Class 5,B,Class 5B,7,Venkataiah Reddy,9631544492,Nakkalagutta,2025-04-21,Yes
+DV1276,Jashwanth Rathod,Boy,Class 5,B,Class 5B,7,Satyanarayana Rathod,9453747429,Warangal Fort,2024-04-01,Yes
+DV1300,Jyothi Kumar,Girl,Class 5,B,Class 5B,7,Venkataiah Kumar,8406371202,Subedari,2025-04-02,Yes
+DV1291,Kavya Raju,Girl,Class 5,B,Class 5B,7,Shankar Raju,9428699475,Warangal Fort,2019-06-08,No
+DV1295,Lokesh Yadav,Boy,Class 5,B,Class 5B,7,Prakash Yadav,9415693113,Warangal Fort,2025-04-10,No
+DV1289,Manasa Goud,Girl,Class 5,B,Class 5B,7,Anjaiah Goud,9237821653,Hunter Road,2019-05-08,No
+DV1277,Manikanta Shetty,Boy,Class 5,B,Class 5B,7,Prakash Shetty,7666107071,Nakkalagutta,2026-03-04,No
+DV1283,Pallavi Raju,Girl,Class 5,B,Class 5B,7,Raju Raju,9443329599,Hanamkonda,2025-04-29,No
+DV1303,Pavan Naidu,Boy,Class 5,B,Class 5B,7,Srinivas Naidu,9987709789,Nakkalagutta,2023-04-27,Yes
+DV1299,Pavan Raju,Boy,Class 5,B,Class 5B,7,Rajender Raju,9158388257,Kishanpura,2022-06-09,No
+DV1269,Raju Kumar,Boy,Class 5,B,Class 5B,7,Satyanarayana Kumar,9010616197,Hanamkonda,2020-04-27,No
+DV1286,Shiva Goud,Boy,Class 5,B,Class 5B,7,Mohan Goud,7529233857,Kishanpura,2026-06-09,No
+DV1265,Shiva Varma,Boy,Class 5,B,Class 5B,7,Kishan Varma,8438350324,Subedari,2020-05-30,No
+DV1301,Shreya Chary,Girl,Class 5,B,Class 5B,7,Odelu Chary,8079217377,Nakkalagutta,2021-05-06,No
+DV1297,Siddharth Mudiraj,Boy,Class 5,B,Class 5B,7,Yadagiri Mudiraj,9495591043,Hunter Road,2023-04-02,No
+DV1294,Siddharth Reddy,Boy,Class 5,B,Class 5B,7,Ramulu Reddy,9284571836,Warangal Fort,2025-04-28,Yes
+DV1304,Sindhu Naidu,Girl,Class 5,B,Class 5B,7,Rajender Naidu,8138006424,Kazipet,2024-05-20,No
+DV1536,Spandana Chary,Girl,Class 5,B,Class 5B,7,Shankar Chary,9930350315,Subedari,2026-05-04,No
+DV1290,Srinivas Yadav,Boy,Class 5,B,Class 5B,7,Mallesh Yadav,9544878324,Kazipet,2025-05-05,Yes
+DV1302,Tarun Chary,Boy,Class 5,B,Class 5B,7,Chandraiah Chary,7406796551,Hanamkonda,2021-05-17,No
+DV1287,Uday Shetty,Boy,Class 5,B,Class 5B,7,Chandraiah Shetty,8724982948,Hanamkonda,2026-05-20,No
+DV1339,Abhiram Kumar,Boy,Class 6,A,Class 6A,8,Srinivas Kumar,9895086594,Subedari,2020-04-16,No
+DV1326,Dinesh Sharma,Boy,Class 6,A,Class 6A,8,Srinivas Sharma,9605741610,Kazipet,2026-06-05,No
+DV1314,Keerthana Rao,Girl,Class 6,A,Class 6A,8,Mohan Rao,8130474245,Hanamkonda,2026-05-01,No
+DV1312,Lavanya Shetty,Girl,Class 6,A,Class 6A,8,Raju Shetty,8250098835,Kazipet,2020-04-19,No
+DV1319,Lokesh Patel,Boy,Class 6,A,Class 6A,8,Bhaskar Patel,8789401880,Kazipet,2019-06-04,No
+DV1323,Manasa Mudiraj,Girl,Class 6,A,Class 6A,8,Kumaraswamy Mudiraj,7830606386,Hunter Road,2023-04-12,No
+DV1315,Naveen Patel,Boy,Class 6,A,Class 6A,8,Ramesh Patel,9583220046,Kishanpura,2025-06-04,No
+DV1330,Pranathi Kumar,Girl,Class 6,A,Class 6A,8,Shankar Kumar,9765161557,Hanamkonda,2019-04-27,No
+DV1331,Praveen Shetty,Boy,Class 6,A,Class 6A,8,Mohan Shetty,9082775096,Hunter Road,2024-05-21,Yes
+DV1335,Rakesh Chowdary,Boy,Class 6,A,Class 6A,8,Prakash Chowdary,7398357443,Kazipet,2026-04-12,Yes
+DV1306,Rohith Netha,Boy,Class 6,A,Class 6A,8,Venkataiah Netha,8796723309,Subedari,2020-04-16,Yes
+DV1577,Sahithi Goud,Girl,Class 6,A,Class 6A,8,Ramulu Goud,7985437021,Kishanpura,2026-09-25,No
+DV1310,Shreya Varma,Girl,Class 6,A,Class 6A,8,Mallesh Varma,9159549675,Subedari,2024-04-10,No
+DV1320,Siddharth Sharma,Boy,Class 6,A,Class 6A,8,Venkataiah Sharma,7860145618,Nakkalagutta,2020-04-04,No
+DV1309,Sravani Shetty,Girl,Class 6,A,Class 6A,8,Ramulu Shetty,7320890811,Hunter Road,2026-05-12,Yes
+DV1324,Tarun Chowdary,Boy,Class 6,A,Class 6A,8,Prakash Chowdary,9134033022,Warangal Fort,2023-04-02,No
+DV1307,Vamshi Gupta,Boy,Class 6,A,Class 6A,8,Ravinder Gupta,9052022493,Hanamkonda,2025-06-15,No
+DV1313,Varshini Varma,Girl,Class 6,A,Class 6A,8,Kishan Varma,9824003508,Kazipet,2018-06-15,Yes
+DV1336,Varun Rao,Boy,Class 6,A,Class 6A,8,Srinivas Rao,7930034533,Subedari,2025-04-17,Yes
+DV1305,Aditya Achari,Boy,Class 6,B,Class 6B,8,Chandraiah Achari,7108920658,Hunter Road,2024-05-15,Yes
+DV1327,Aditya Raju,Boy,Class 6,B,Class 6B,8,Ramulu Raju,7248290255,Nakkalagutta,2019-04-07,Yes
+DV1334,Aditya Raju,Boy,Class 6,B,Class 6B,8,Suresh Raju,9988775907,Kazipet,2025-04-20,No
+DV1342,Bharath Kumar,Boy,Class 6,B,Class 6B,8,Ramulu Kumar,8247952666,Warangal Fort,2018-04-09,No
+DV1311,Bhargavi Chowdary,Girl,Class 6,B,Class 6B,8,Ravinder Chowdary,8342614974,Kishanpura,2026-04-23,No
+DV1322,Ganesh Babu,Boy,Class 6,B,Class 6B,8,Bhaskar Babu,7226490134,Subedari,2025-05-08,Yes
+DV1328,Harika Gupta,Girl,Class 6,B,Class 6B,8,Krishna Gupta,9303058499,Subedari,2019-04-28,No
+DV1561,Harish Varma,Boy,Class 6,B,Class 6B,8,Rajender Varma,9180522094,Hanamkonda,2026-07-07,No
+DV1325,Likhitha Achari,Girl,Class 6,B,Class 6B,8,Krishna Achari,9691095273,Nakkalagutta,2020-06-04,Yes
+DV1338,Lokesh Sharma,Boy,Class 6,B,Class 6B,8,Prakash Sharma,8979847276,Nakkalagutta,2021-05-07,No
+DV1542,Manasa Sharma,Girl,Class 6,B,Class 6B,8,Kishan Sharma,9748132233,Warangal Fort,2026-05-15,No
+DV1329,Mounika Babu,Girl,Class 6,B,Class 6B,8,Ravinder Babu,9035620560,Subedari,2025-04-27,No
+DV1341,Nandini Goud,Girl,Class 6,B,Class 6B,8,Srinivas Goud,9756717544,Kazipet,2018-04-27,Yes
+DV1534,Nandini Patel,Girl,Class 6,B,Class 6B,8,Sammaiah Patel,8096346224,Nakkalagutta,2026-04-25,Yes
+DV1318,Pooja Reddy,Girl,Class 6,B,Class 6B,8,Satyanarayana Reddy,9593157957,Subedari,2018-05-18,Yes
+DV1333,Raju Sharma,Boy,Class 6,B,Class 6B,8,Bhaskar Sharma,9687607745,Kazipet,2020-05-14,No
+DV1332,Rakesh Mudiraj,Boy,Class 6,B,Class 6B,8,Srinivas Mudiraj,9176511109,Nakkalagutta,2023-04-08,No
+DV1340,Rakesh Sharma,Boy,Class 6,B,Class 6B,8,Odelu Sharma,7889634726,Nakkalagutta,2022-05-20,No
+DV1343,Rishi Rathod,Boy,Class 6,B,Class 6B,8,Chandraiah Rathod,9552593778,Warangal Fort,2019-04-21,No
+DV1578,Sai Teja Raju,Boy,Class 6,B,Class 6B,8,Bhaskar Raju,9519330829,Kazipet,2026-10-21,No
+DV1308,Shiva Patel,Boy,Class 6,B,Class 6B,8,Kumaraswamy Patel,7728121975,Kazipet,2025-06-11,No
+DV1316,Sindhu Reddy,Girl,Class 6,B,Class 6B,8,Satyanarayana Reddy,8068652742,Hanamkonda,2025-04-29,No
+DV1556,Vaishnavi Achari,Girl,Class 6,B,Class 6B,8,Kishan Achari,7466621082,Hanamkonda,2026-06-29,Yes
+DV1337,Vaishnavi Kumar,Girl,Class 6,B,Class 6B,8,Ramulu Kumar,9131245908,Nakkalagutta,2022-05-22,Yes
+DV1321,Vamshi Netha,Boy,Class 6,B,Class 6B,8,Shankar Netha,8445470188,Subedari,2026-06-04,Yes
+DV1317,Vinay Sharma,Boy,Class 6,B,Class 6B,8,Kumaraswamy Sharma,9737600002,Kishanpura,2021-04-02,Yes
+DV1357,Ajay Goud,Boy,Class 7,A,Class 7A,9,Odelu Goud,8807230969,Kazipet,2018-04-26,Yes
+DV1365,Bharath Sharma,Boy,Class 7,A,Class 7A,9,Prakash Sharma,7396148277,Kazipet,2020-05-13,Yes
+DV1382,Chandana Goud,Girl,Class 7,A,Class 7A,9,Ramesh Goud,7220122788,Hunter Road,2025-05-07,No
+DV1351,Charan Shetty,Boy,Class 7,A,Class 7A,9,Mallesh Shetty,9515611872,Kishanpura,2020-04-18,No
+DV1379,Deepika Raju,Girl,Class 7,A,Class 7A,9,Sudhakar Raju,9872102365,Warangal Fort,2020-05-14,No
+DV1359,Harika Achari,Girl,Class 7,A,Class 7A,9,Anjaiah Achari,7838488439,Nakkalagutta,2021-06-06,Yes
+DV1376,Harika Chary,Girl,Class 7,A,Class 7A,9,Ramulu Chary,8043998753,Kishanpura,2022-05-21,No
+DV1378,Harshitha Kumar,Girl,Class 7,A,Class 7A,9,Sudhakar Kumar,9375037452,Hanamkonda,2024-05-19,Yes
+DV1368,Hemanth Kumar,Boy,Class 7,A,Class 7A,9,Ramulu Kumar,7993027163,Nakkalagutta,2026-03-24,No
+DV1362,Jyothi Netha,Girl,Class 7,A,Class 7A,9,Raju Netha,7534154709,Subedari,2017-05-05,No
+DV1345,Manikanta Chary,Boy,Class 7,A,Class 7A,9,Satyanarayana Chary,9952581558,Warangal Fort,2019-05-14,Yes
+DV1353,Manikanta Netha,Boy,Class 7,A,Class 7A,9,Ramulu Netha,7819534418,Kazipet,2026-03-13,Yes
+DV1356,Naveen Achari,Boy,Class 7,A,Class 7A,9,Ramulu Achari,8558479602,Subedari,2025-06-14,Yes
+DV1380,Navya Kumar,Girl,Class 7,A,Class 7A,9,Srinivas Kumar,7749994208,Subedari,2025-04-12,No
+DV1579,Nikhil Netha,Boy,Class 7,A,Class 7A,9,Mohan Netha,9712717490,Kishanpura,2026-11-07,No
+DV1366,Sathvik Patel,Boy,Class 7,A,Class 7A,9,Kumaraswamy Patel,8500813655,Hunter Road,2017-06-06,No
+DV1375,Shiva Babu,Boy,Class 7,A,Class 7A,9,Raju Babu,9235214763,Hanamkonda,2018-05-30,No
+DV1355,Shiva Varma,Boy,Class 7,A,Class 7A,9,Ravinder Varma,7782837829,Warangal Fort,2022-06-15,No
+DV1344,Sushma Patel,Girl,Class 7,A,Class 7A,9,Anjaiah Patel,7647042295,Kazipet,2021-05-24,No
+DV1346,Tarun Netha,Boy,Class 7,A,Class 7A,9,Sammaiah Netha,8881770769,Kishanpura,2017-04-23,Yes
+DV1374,Vaishnavi Chary,Girl,Class 7,A,Class 7A,9,Satyanarayana Chary,8936247618,Subedari,2017-05-19,No
+DV1532,Vamshi Goud,Boy,Class 7,A,Class 7A,9,Ramesh Goud,9678310108,Hunter Road,2026-04-18,No
+DV1360,Venkatesh Mudiraj,Boy,Class 7,A,Class 7A,9,Satyanarayana Mudiraj,9227816437,Warangal Fort,2023-05-06,Yes
+DV1372,Anusha Gupta,Girl,Class 7,B,Class 7B,9,Narsimha Gupta,9703365647,Warangal Fort,2026-05-30,Yes
+DV1347,Dinesh Varma,Boy,Class 7,B,Class 7B,9,Odelu Varma,9005091027,Subedari,2017-05-18,No
+DV1377,Harish Rao,Boy,Class 7,B,Class 7B,9,Mallesh Rao,9265399169,Hanamkonda,2021-04-17,No
+DV1361,Jyothi Babu,Girl,Class 7,B,Class 7B,9,Shankar Babu,8362507098,Hunter Road,2025-04-26,No
+DV1348,Jyothi Gupta,Girl,Class 7,B,Class 7B,9,Prakash Gupta,8737095515,Hunter Road,2019-05-11,No
+DV1367,Lavanya Shetty,Girl,Class 7,B,Class 7B,9,Sudhakar Shetty,8921122411,Hanamkonda,2018-04-06,No
+DV1363,Meghana Achari,Girl,Class 7,B,Class 7B,9,Ravinder Achari,8171683103,Kishanpura,2022-04-02,No
+DV1354,Naveen Reddy,Boy,Class 7,B,Class 7B,9,Bhaskar Reddy,9407067263,Subedari,2018-06-07,No
+DV1370,Pallavi Shetty,Girl,Class 7,B,Class 7B,9,Yadagiri Shetty,9836656034,Kishanpura,2020-05-17,No
+DV1373,Praveen Patel,Boy,Class 7,B,Class 7B,9,Shankar Patel,7913581132,Hunter Road,2025-06-10,Yes
+DV1352,Ravi Teja Rathod,Boy,Class 7,B,Class 7B,9,Narsimha Rathod,7913334542,Kishanpura,2026-04-16,Yes
+DV1381,Sathvik Chary,Boy,Class 7,B,Class 7B,9,Mallesh Chary,9435363692,Hanamkonda,2026-03-09,No
+DV1364,Shiva Rao,Boy,Class 7,B,Class 7B,9,Mallesh Rao,9320049263,Hanamkonda,2024-06-03,No
+DV1369,Sindhu Shetty,Girl,Class 7,B,Class 7B,9,Chandraiah Shetty,8124768047,Hunter Road,2018-05-07,Yes
+DV1358,Sneha Netha,Girl,Class 7,B,Class 7B,9,Satyanarayana Netha,7858534682,Nakkalagutta,2021-05-24,No
+DV1371,Sravya Sharma,Girl,Class 7,B,Class 7B,9,Narsimha Sharma,9751093363,Kazipet,2022-06-02,No
+DV1557,Vamshi Varma,Boy,Class 7,B,Class 7B,9,Chandraiah Varma,7631872564,Hunter Road,2026-06-28,No
+DV1508,Venkatesh Rathod,Boy,Class 7,B,Class 7B,9,Ramesh Rathod,7269000108,Nakkalagutta,2026-03-05,No
+DV1350,Venkatesh Shetty,Boy,Class 7,B,Class 7B,9,Anjaiah Shetty,7394512525,Kazipet,2021-05-09,No
+DV1349,Vinay Babu,Boy,Class 7,B,Class 7B,9,Yadagiri Babu,9995037728,Kazipet,2024-04-01,Yes
+DV1405,Anil Patel,Boy,Class 8,A,Class 8A,10,Krishna Patel,9272797114,Subedari,2022-05-11,No
+DV1401,Bhargavi Mudiraj,Girl,Class 8,A,Class 8A,10,Prakash Mudiraj,9784707063,Subedari,2019-05-30,No
+DV1400,Bhavana Varma,Girl,Class 8,A,Class 8A,10,Sudhakar Varma,8754450919,Subedari,2020-06-11,No
+DV1563,Charan Kumar,Boy,Class 8,A,Class 8A,10,Suresh Kumar,7409947002,Hanamkonda,2026-07-19,No
+DV1395,Jashwanth Patel,Boy,Class 8,A,Class 8A,10,Raju Patel,9496326294,Kazipet,2023-06-02,No
+DV1397,Jyothi Raju,Girl,Class 8,A,Class 8A,10,Srinivas Raju,9040298906,Kishanpura,2017-06-09,No
+DV1516,Lavanya Shetty,Girl,Class 8,A,Class 8A,10,Sammaiah Shetty,7162254638,Hanamkonda,2026-03-25,Yes
+DV1385,Mahesh Rao,Boy,Class 8,A,Class 8A,10,Venkataiah Rao,8416951359,Hunter Road,2025-04-22,No
+DV1408,Nandini Mudiraj,Girl,Class 8,A,Class 8A,10,Satyanarayana Mudiraj,9300045492,Hanamkonda,2021-04-26,No
+DV1411,Pavan Mudiraj,Boy,Class 8,A,Class 8A,10,Sammaiah Mudiraj,9789391329,Hanamkonda,2020-06-05,No
+DV1404,Rakesh Kumar,Boy,Class 8,A,Class 8A,10,Sudhakar Kumar,8776024033,Kazipet,2026-05-13,No
+DV1406,Ramya Netha,Girl,Class 8,A,Class 8A,10,Venkataiah Netha,7743466559,Hanamkonda,2016-05-07,No
+DV1407,Ravi Teja Raju,Boy,Class 8,A,Class 8A,10,Sammaiah Raju,7295939665,Hunter Road,2026-04-23,Yes
+DV1398,Sahithi Achari,Girl,Class 8,A,Class 8A,10,Suresh Achari,9099596070,Kazipet,2016-05-17,Yes
+DV1418,Siddharth Rathod,Boy,Class 8,A,Class 8A,10,Shankar Rathod,9276576329,Hanamkonda,2018-06-06,Yes
+DV1553,Sravya Reddy,Girl,Class 8,A,Class 8A,10,Yadagiri Reddy,8246430486,Nakkalagutta,2026-06-24,Yes
+DV1506,Teja Reddy,Boy,Class 8,A,Class 8A,10,Anjaiah Reddy,9340359775,Subedari,2026-02-19,No
+DV1388,Tejaswini Varma,Girl,Class 8,A,Class 8A,10,Odelu Varma,9654157059,Kishanpura,2018-05-18,Yes
+DV1386,Vaishnavi Gupta,Girl,Class 8,A,Class 8A,10,Ramesh Gupta,7043024938,Hunter Road,2025-06-06,No
+DV1414,Venkatesh Chary,Boy,Class 8,A,Class 8A,10,Srinivas Chary,9345837972,Kazipet,2017-05-15,No
+DV1384,Vinay Shetty,Boy,Class 8,A,Class 8A,10,Bhaskar Shetty,9566384218,Subedari,2018-04-23,Yes
+DV1410,Akhil Kumar,Boy,Class 8,B,Class 8B,10,Mallesh Kumar,8422227005,Hunter Road,2019-04-01,No
+DV1403,Charan Netha,Boy,Class 8,B,Class 8B,10,Sammaiah Netha,8986531706,Kishanpura,2022-06-03,No
+DV1383,Divya Achari,Girl,Class 8,B,Class 8B,10,Shankar Achari,9137525800,Nakkalagutta,2024-05-29,No
+DV1409,Divya Chary,Girl,Class 8,B,Class 8B,10,Anjaiah Chary,9059596047,Hanamkonda,2024-04-09,No
+DV1415,Harika Chary,Girl,Class 8,B,Class 8B,10,Chandraiah Chary,8402070693,Subedari,2025-04-29,Yes
+DV1391,Harika Rao,Girl,Class 8,B,Class 8B,10,Srinivas Rao,9086793755,Hanamkonda,2022-06-15,No
+DV1584,Harish Achari,Boy,Class 8,B,Class 8B,10,Chandraiah Achari,8727681682,Kazipet,2026-12-16,Yes
+DV1413,Likhitha Raju,Girl,Class 8,B,Class 8B,10,Ramesh Raju,8860258487,Kishanpura,2024-05-30,No
+DV1390,Manikanta Kumar,Boy,Class 8,B,Class 8B,10,Yadagiri Kumar,9517320732,Hanamkonda,2017-05-11,Yes
+DV1394,Naveen Sharma,Boy,Class 8,B,Class 8B,10,Kishan Sharma,8391617023,Hanamkonda,2024-05-14,Yes
+DV1396,Nikhil Netha,Boy,Class 8,B,Class 8B,10,Ramesh Netha,8662626689,Kazipet,2025-05-22,Yes
+DV1419,Pooja Rathod,Girl,Class 8,B,Class 8B,10,Sammaiah Rathod,9053639647,Nakkalagutta,2020-04-20,Yes
+DV1538,Pranathi Kumar,Girl,Class 8,B,Class 8B,10,Anjaiah Kumar,7598531138,Warangal Fort,2026-05-03,Yes
+DV1387,Praveen Patel,Boy,Class 8,B,Class 8B,10,Shankar Patel,9543452632,Nakkalagutta,2018-05-20,No
+DV1412,Praveen Raju,Boy,Class 8,B,Class 8B,10,Narsimha Raju,8357042004,Subedari,2023-05-18,No
+DV1402,Raju Varma,Boy,Class 8,B,Class 8B,10,Bhaskar Varma,8337416194,Hanamkonda,2019-04-14,No
+DV1417,Sathvik Achari,Boy,Class 8,B,Class 8B,10,Mohan Achari,9848617028,Kazipet,2023-05-25,Yes
+DV1416,Shreya Achari,Girl,Class 8,B,Class 8B,10,Satyanarayana Achari,9245922389,Warangal Fort,2024-05-11,No
+DV1392,Sneha Achari,Girl,Class 8,B,Class 8B,10,Mallesh Achari,8739687605,Nakkalagutta,2024-04-28,No
+DV1507,Sravani Rao,Girl,Class 8,B,Class 8B,10,Sudhakar Rao,8906166068,Hanamkonda,2026-03-03,Yes
+DV1393,Sravya Chary,Girl,Class 8,B,Class 8B,10,Suresh Chary,7469360805,Subedari,2021-05-25,Yes
+DV1399,Tarun Achari,Boy,Class 8,B,Class 8B,10,Anjaiah Achari,9016976340,Kishanpura,2017-05-31,No
+DV1389,Vamshi Achari,Boy,Class 8,B,Class 8B,10,Shankar Achari,9983384334,Subedari,2016-05-30,Yes
+DV1435,Akhil Rao,Boy,Class 9,A,Class 9A,11,Rajender Rao,7950892408,Warangal Fort,2021-05-07,No
+DV1453,Akshaya Rathod,Girl,Class 9,A,Class 9A,11,Bhaskar Rathod,9638629741,Nakkalagutta,2016-04-23,No
+DV1437,Anusha Chary,Girl,Class 9,A,Class 9A,11,Ravinder Chary,7144274738,Kishanpura,2019-04-15,No
+DV1446,Bhargavi Patel,Girl,Class 9,A,Class 9A,11,Chandraiah Patel,9476269496,Kishanpura,2024-06-11,No
+DV1547,Jyothi Kumar,Girl,Class 9,A,Class 9A,11,Prakash Kumar,7726257137,Hanamkonda,2026-05-27,Yes
+DV1424,Jyothi Reddy,Girl,Class 9,A,Class 9A,11,Suresh Reddy,7045910607,Kishanpura,2026-06-09,No
+DV1443,Karthik Naidu,Boy,Class 9,A,Class 9A,11,Bhaskar Naidu,9128940084,Subedari,2024-04-08,No
+DV1449,Lokesh Naidu,Boy,Class 9,A,Class 9A,11,Satyanarayana Naidu,9551232934,Warangal Fort,2017-04-19,No
+DV1432,Nikhil Goud,Boy,Class 9,A,Class 9A,11,Bhaskar Goud,9865588030,Nakkalagutta,2018-06-08,Yes
+DV1515,Praveen Yadav,Boy,Class 9,A,Class 9A,11,Chandraiah Yadav,9801176420,Nakkalagutta,2026-03-20,Yes
+DV1430,Rakesh Chary,Boy,Class 9,A,Class 9A,11,Raju Chary,9625551279,Subedari,2019-06-13,Yes
+DV1438,Ramya Patel,Girl,Class 9,A,Class 9A,11,Sammaiah Patel,9078740490,Hunter Road,2022-04-11,Yes
+DV1457,Sai Kiran Kumar,Boy,Class 9,A,Class 9A,11,Odelu Kumar,8680672576,Warangal Fort,2020-04-30,No
+DV1456,Sneha Rathod,Girl,Class 9,A,Class 9A,11,Shankar Rathod,9919230931,Hanamkonda,2018-05-28,Yes
+DV1518,Teja Shetty,Boy,Class 9,A,Class 9A,11,Raju Shetty,9487686345,Hunter Road,2026-03-24,No
+DV1441,Vishnu Mudiraj,Boy,Class 9,A,Class 9A,11,Mohan Mudiraj,9290415923,Kishanpura,2026-03-13,No
+DV1422,Aditya Raju,Boy,Class 9,B,Class 9B,11,Narsimha Raju,9568159402,Hunter Road,2023-05-05,Yes
+DV1447,Anil Yadav,Boy,Class 9,B,Class 9B,11,Suresh Yadav,9473312223,Kazipet,2026-04-12,No
+DV1433,Bharath Kumar,Boy,Class 9,B,Class 9B,11,Odelu Kumar,7594934631,Kishanpura,2024-05-30,No
+DV1444,Chandana Goud,Girl,Class 9,B,Class 9B,11,Raju Goud,9726407298,Nakkalagutta,2024-05-26,No
+DV1501,Divya Rao,Girl,Class 9,B,Class 9B,11,Ramulu Rao,9251415070,Warangal Fort,2026-01-24,No
+DV1425,Harish Rao,Boy,Class 9,B,Class 9B,11,Srinivas Rao,9637232274,Subedari,2025-04-26,No
+DV1448,Hasini Chary,Girl,Class 9,B,Class 9B,11,Raju Chary,7055256558,Nakkalagutta,2023-06-14,No
+DV1431,Hasini Mudiraj,Girl,Class 9,B,Class 9B,11,Ramesh Mudiraj,9688633424,Kishanpura,2018-05-17,Yes
+DV1429,Karthik Chary,Boy,Class 9,B,Class 9B,11,Odelu Chary,9057071260,Hanamkonda,2024-04-01,Yes
+DV1428,Kavya Varma,Girl,Class 9,B,Class 9B,11,Suresh Varma,9456638895,Hunter Road,2016-05-12,Yes
+DV1436,Navya Chowdary,Girl,Class 9,B,Class 9B,11,Kumaraswamy Chowdary,8706132052,Warangal Fort,2016-04-12,No
+DV1439,Navya Reddy,Girl,Class 9,B,Class 9B,11,Kishan Reddy,9672925469,Warangal Fort,2016-05-05,No
+DV1445,Nikhil Netha,Boy,Class 9,B,Class 9B,11,Chandraiah Netha,9792573233,Kazipet,2016-06-11,No
+DV1423,Pranathi Chary,Girl,Class 9,B,Class 9B,11,Mohan Chary,9618407743,Hanamkonda,2026-05-14,No
+DV1450,Praveen Achari,Boy,Class 9,B,Class 9B,11,Anjaiah Achari,9515109866,Nakkalagutta,2022-06-03,No
+DV1454,Rakesh Shetty,Boy,Class 9,B,Class 9B,11,Mohan Shetty,9478939733,Kishanpura,2026-05-13,Yes
+DV1420,Rishi Achari,Boy,Class 9,B,Class 9B,11,Raju Achari,9148511946,Hanamkonda,2015-05-17,No
+DV1455,Sahithi Varma,Girl,Class 9,B,Class 9B,11,Mallesh Varma,8125269369,Hanamkonda,2025-04-13,No
+DV1451,Sai Kiran Chary,Boy,Class 9,B,Class 9B,11,Narsimha Chary,9531993644,Hunter Road,2015-05-28,No
+DV1434,Sai Priya Gupta,Girl,Class 9,B,Class 9B,11,Chandraiah Gupta,7648158920,Hunter Road,2024-06-01,Yes
+DV1440,Sai Priya Varma,Girl,Class 9,B,Class 9B,11,Kumaraswamy Varma,9387580612,Subedari,2015-04-01,No
+DV1427,Shreya Varma,Girl,Class 9,B,Class 9B,11,Chandraiah Varma,7051399116,Hunter Road,2022-04-15,No
+DV1452,Sravani Raju,Girl,Class 9,B,Class 9B,11,Chandraiah Raju,9576724492,Hanamkonda,2025-05-18,No
+DV1546,Sravya Rathod,Girl,Class 9,B,Class 9B,11,Narsimha Rathod,9657611719,Hanamkonda,2026-05-25,No
+DV1426,Teja Achari,Boy,Class 9,B,Class 9B,11,Prakash Achari,9510798333,Nakkalagutta,2025-06-09,No
+DV1569,Varshini Raju,Girl,Class 9,B,Class 9B,11,Kishan Raju,9572187644,Kazipet,2026-08-10,No
+DV1421,Varun Sharma,Boy,Class 9,B,Class 9B,11,Shankar Sharma,8339842704,Hanamkonda,2023-04-20,Yes
+DV1442,Vinay Mudiraj,Boy,Class 9,B,Class 9B,11,Anjaiah Mudiraj,8266306571,Hunter Road,2024-05-10,No
+DV1482,Ajay Gupta,Boy,Class 10,A,Class 10A,12,Srinivas Gupta,9150239983,Subedari,2014-05-27,No
+DV1496,Bharath Babu,Boy,Class 10,A,Class 10A,12,Srinivas Babu,9542633414,Hanamkonda,2024-04-18,Yes
+DV1470,Bhargavi Netha,Girl,Class 10,A,Class 10A,12,Yadagiri Netha,8558699821,Warangal Fort,2016-05-03,No
+DV1468,Bhavana Yadav,Girl,Class 10,A,Class 10A,12,Mohan Yadav,9464152183,Hanamkonda,2017-04-15,No
+DV1465,Deepika Kumar,Girl,Class 10,A,Class 10A,12,Sammaiah Kumar,7253671100,Kishanpura,2022-05-22,No
+DV1459,Deepika Varma,Girl,Class 10,A,Class 10A,12,Rajender Varma,9848779735,Nakkalagutta,2017-05-26,No
+DV1486,Divya Rao,Girl,Class 10,A,Class 10A,12,Mohan Rao,9124549605,Hanamkonda,2026-04-23,No
+DV1488,Jashwanth Chary,Boy,Class 10,A,Class 10A,12,Bhaskar Chary,7121177680,Hanamkonda,2024-04-03,No
+DV1492,Jyothi Mudiraj,Girl,Class 10,A,Class 10A,12,Srinivas Mudiraj,9211640584,Kazipet,2014-05-02,Yes
+DV1463,Lokesh Goud,Boy,Class 10,A,Class 10A,12,Ramesh Goud,8907948728,Nakkalagutta,2017-05-03,No
+DV1528,Manasa Mudiraj,Girl,Class 10,A,Class 10A,12,Bhaskar Mudiraj,8348517557,Hanamkonda,2026-04-19,No
+DV1472,Manasa Sharma,Girl,Class 10,A,Class 10A,12,Anjaiah Sharma,9557525955,Hanamkonda,2018-05-20,Yes
+DV1464,Nikhil Patel,Boy,Class 10,A,Class 10A,12,Rajender Patel,8512262831,Subedari,2024-04-07,No
+DV1460,Rishi Mudiraj,Boy,Class 10,A,Class 10A,12,Raju Mudiraj,9903729799,Subedari,2025-05-19,Yes
+DV1495,Sahithi Patel,Girl,Class 10,A,Class 10A,12,Srinivas Patel,7755310601,Subedari,2016-04-20,Yes
+DV1491,Sai Charan Yadav,Boy,Class 10,A,Class 10A,12,Raju Yadav,9239366124,Nakkalagutta,2020-06-15,Yes
+DV1467,Sindhu Mudiraj,Girl,Class 10,A,Class 10A,12,Ramulu Mudiraj,7533134452,Subedari,2015-06-14,No
+DV1477,Swathi Goud,Girl,Class 10,A,Class 10A,12,Sammaiah Goud,7753768597,Hunter Road,2025-04-02,No
+DV1476,Teja Achari,Boy,Class 10,A,Class 10A,12,Shankar Achari,9884701232,Hunter Road,2020-05-28,No
+DV1461,Teja Mudiraj,Boy,Class 10,A,Class 10A,12,Chandraiah Mudiraj,9139713925,Warangal Fort,2015-05-22,Yes
+DV1485,Vaishnavi Sharma,Girl,Class 10,A,Class 10A,12,Mallesh Sharma,7256062260,Nakkalagutta,2014-05-31,Yes
+DV1497,Venkatesh Raju,Boy,Class 10,A,Class 10A,12,Prakash Raju,7073060315,Subedari,2019-05-25,Yes
+DV1540,Vinay Netha,Boy,Class 10,A,Class 10A,12,Mallesh Netha,7152191068,Subedari,2026-05-15,Yes
+DV1490,Anil Reddy,Boy,Class 10,B,Class 10B,12,Yadagiri Reddy,9096410462,Kazipet,2015-04-18,No
+DV1499,Bharath Reddy,Boy,Class 10,B,Class 10B,12,Suresh Reddy,9757307764,Nakkalagutta,2017-05-07,Yes
+DV1484,Bhargavi Achari,Girl,Class 10,B,Class 10B,12,Narsimha Achari,9254436894,Warangal Fort,2023-05-04,No
+DV1473,Bhargavi Mudiraj,Girl,Class 10,B,Class 10B,12,Ravinder Mudiraj,9374911776,Kazipet,2015-05-28,No
+DV1474,Chandana Chary,Girl,Class 10,B,Class 10B,12,Mallesh Chary,9137995091,Kishanpura,2026-03-13,Yes
+DV1494,Ganesh Sharma,Boy,Class 10,B,Class 10B,12,Kishan Sharma,7766113667,Hunter Road,2017-04-03,Yes
+DV1475,Keerthana Kumar,Girl,Class 10,B,Class 10B,12,Satyanarayana Kumar,8094656382,Subedari,2023-06-07,No
+DV1466,Nandini Reddy,Girl,Class 10,B,Class 10B,12,Yadagiri Reddy,9681480181,Kishanpura,2024-05-10,No
+DV1462,Navya Mudiraj,Girl,Class 10,B,Class 10B,12,Shankar Mudiraj,7823301392,Subedari,2018-05-19,No
+DV1469,Pallavi Rao,Girl,Class 10,B,Class 10B,12,Suresh Rao,8143407400,Subedari,2019-05-03,No
+DV1471,Ramya Achari,Girl,Class 10,B,Class 10B,12,Rajender Achari,9202869981,Hanamkonda,2025-05-09,Yes
+DV1481,Sahithi Sharma,Girl,Class 10,B,Class 10B,12,Chandraiah Sharma,8725640919,Warangal Fort,2026-05-22,Yes
+DV1479,Sai Teja Rathod,Boy,Class 10,B,Class 10B,12,Shankar Rathod,9256229583,Subedari,2015-05-16,No
+DV1478,Sathvik Goud,Boy,Class 10,B,Class 10B,12,Prakash Goud,7665011905,Hanamkonda,2014-06-08,Yes
+DV1487,Shiva Sharma,Boy,Class 10,B,Class 10B,12,Odelu Sharma,8640485702,Kishanpura,2022-05-29,No
+DV1480,Sneha Chary,Girl,Class 10,B,Class 10B,12,Sammaiah Chary,9195014623,Kishanpura,2021-04-01,No
+DV1489,Sneha Chowdary,Girl,Class 10,B,Class 10B,12,Srinivas Chowdary,7161166638,Kazipet,2016-04-14,No
+DV1483,Sneha Gupta,Girl,Class 10,B,Class 10B,12,Shankar Gupta,8275727813,Warangal Fort,2017-05-21,Yes
+DV1493,Sushma Gupta,Girl,Class 10,B,Class 10B,12,Mallesh Gupta,9462528000,Kishanpura,2015-04-06,Yes
+DV1498,Swathi Goud,Girl,Class 10,B,Class 10B,12,Bhaskar Goud,8549896311,Kazipet,2020-06-03,Yes
+DV1458,Venkatesh Naidu,Boy,Class 10,B,Class 10B,12,Odelu Naidu,7659699167,Kazipet,2025-05-28,No

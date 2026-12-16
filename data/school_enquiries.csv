@@ -1,0 +1,251 @@
+enquiry_id,date,child_name,gender,parent_name,phone,source,sought,status,visited,next_followup,student_id
+SE0001,2026-01-09,Shreya Rao,Girl,Anjaiah Rao,8889180453,Parent referral,UKG,Admitted,True,,DV1500
+SE0002,2026-01-13,Divya Rao,Girl,Ramulu Rao,9251415070,Walk-in,Class 9,Admitted,True,,DV1501
+SE0003,2026-01-16,Karthik Yadav,Boy,Anjaiah Yadav,8787850418,Pamphlet,Class 6,Lost,False,,
+SE0004,2026-01-18,Siddharth Naidu,Boy,Sammaiah Naidu,7581081049,Parent referral,Nursery,Admitted,True,,DV1502
+SE0005,2026-01-19,Keerthana Patel,Girl,Rajender Patel,8677185359,Instagram,Class 10,Lost,False,,
+SE0006,2026-01-19,Sai Teja Rathod,Boy,Prakash Rathod,9414623353,Pamphlet,UKG,Admitted,True,,DV1503
+SE0007,2026-01-20,Akhil Chowdary,Boy,Sudhakar Chowdary,7473459846,Pamphlet,UKG,Visited,True,2026-12-18,
+SE0008,2026-01-24,Likhitha Yadav,Girl,Kumaraswamy Yadav,8589196606,Pamphlet,UKG,Lost,True,,
+SE0009,2026-01-28,Bharath Patel,Boy,Chandraiah Patel,9797990275,Walk-in,Class 10,Lost,False,,
+SE0010,2026-01-30,Keerthana Reddy,Girl,Satyanarayana Reddy,8779754251,Walk-in,Class 4,Lost,False,,
+SE0011,2026-02-01,Sai Teja Gupta,Boy,Srinivas Gupta,7726737887,Walk-in,Class 5,Admitted,True,,DV1504
+SE0012,2026-02-01,Harish Achari,Boy,Srinivas Achari,7547317159,Parent referral,LKG,Admitted,True,,DV1505
+SE0013,2026-02-07,Lavanya Gupta,Girl,Krishna Gupta,9128861145,Parent referral,Class 10,Lost,False,,
+SE0014,2026-02-09,Teja Reddy,Boy,Anjaiah Reddy,9340359775,Parent referral,Class 8,Admitted,True,,DV1506
+SE0015,2026-02-17,Sravani Rao,Girl,Sudhakar Rao,8906166068,Parent referral,Class 8,Admitted,True,,DV1507
+SE0016,2026-02-18,Venkatesh Rathod,Boy,Ramesh Rathod,7269000108,Walk-in,Class 7,Admitted,True,,DV1508
+SE0017,2026-02-19,Pallavi Raju,Girl,Narsimha Raju,9786884042,WhatsApp,Nursery,Lost,False,,
+SE0018,2026-02-20,Naveen Rao,Boy,Venkataiah Rao,7701020759,WhatsApp,Class 5,Follow-up,False,2026-12-16,
+SE0019,2026-02-22,Chaitanya Chowdary,Boy,Bhaskar Chowdary,9130713954,Pamphlet,Nursery,Follow-up,False,2026-12-16,
+SE0020,2026-02-22,Chandana Netha,Girl,Ramulu Netha,9556264911,Pamphlet,LKG,Visited,True,2026-12-16,
+SE0021,2026-02-23,Raju Mudiraj,Boy,Chandraiah Mudiraj,9036476469,Parent referral,Nursery,Admitted,True,,DV1509
+SE0022,2026-02-25,Tarun Varma,Boy,Narsimha Varma,9444120535,Pamphlet,UKG,Admitted,True,,DV1510
+SE0023,2026-02-27,Kavya Raju,Girl,Raju Raju,9565395875,Pamphlet,UKG,Lost,False,,
+SE0024,2026-02-27,Jyothi Rathod,Girl,Yadagiri Rathod,9401008880,Pamphlet,Class 8,Lost,False,,
+SE0025,2026-02-28,Nikhil Goud,Boy,Mallesh Goud,7784371266,Walk-in,UKG,Lost,True,,
+SE0026,2026-02-28,Raju Rao,Boy,Anjaiah Rao,9773963062,Instagram,Class 7,Lost,False,,
+SE0027,2026-03-01,Bharath Chowdary,Boy,Sammaiah Chowdary,9889615483,Walk-in,Class 8,Visited,True,2026-12-23,
+SE0028,2026-03-02,Keerthana Sharma,Girl,Ramulu Sharma,9299062121,Parent referral,Class 3,Admitted,True,,DV1511
+SE0029,2026-03-03,Kavya Kumar,Girl,Krishna Kumar,8646776073,Walk-in,UKG,Lost,False,,
+SE0030,2026-03-03,Sathvik Chowdary,Boy,Shankar Chowdary,8493518335,WhatsApp,Class 3,Lost,False,,
+SE0031,2026-03-03,Tejaswini Kumar,Girl,Srinivas Kumar,9331206964,Parent referral,Class 9,Lost,True,,
+SE0032,2026-03-04,Divya Varma,Girl,Bhaskar Varma,7868497695,Walk-in,UKG,Lost,False,,
+SE0033,2026-03-05,Lavanya Patel,Girl,Kishan Patel,8596491912,WhatsApp,Nursery,Lost,False,,
+SE0034,2026-03-05,Nandini Babu,Girl,Yadagiri Babu,7948984392,Parent referral,LKG,Admitted,True,,DV1512
+SE0035,2026-03-05,Vaishnavi Varma,Girl,Mallesh Varma,7200390319,Pamphlet,Class 8,Visited,True,2026-12-13,
+SE0036,2026-03-07,Shreya Achari,Girl,Kishan Achari,7216284095,WhatsApp,Class 7,Lost,True,,
+SE0037,2026-03-07,Teja Naidu,Boy,Prakash Naidu,7537892754,Parent referral,Class 9,Lost,True,,
+SE0038,2026-03-07,Sathvik Varma,Boy,Sudhakar Varma,9748596274,Walk-in,Nursery,Admitted,True,,DV1513
+SE0039,2026-03-07,Sahithi Netha,Girl,Krishna Netha,7243113003,Instagram,Class 6,Lost,False,,
+SE0040,2026-03-08,Nikhil Yadav,Boy,Mallesh Yadav,7755923832,Pamphlet,Class 1,Lost,False,,
+SE0041,2026-03-08,Anusha Netha,Girl,Ramesh Netha,9822311380,Pamphlet,Class 7,Lost,False,,
+SE0042,2026-03-10,Akshaya Chary,Girl,Odelu Chary,8628692741,WhatsApp,Class 2,Lost,False,,
+SE0043,2026-03-10,Rishi Yadav,Boy,Venkataiah Yadav,9997120025,Pamphlet,Class 10,Lost,False,,
+SE0044,2026-03-10,Harish Goud,Boy,Yadagiri Goud,8370864293,Parent referral,Nursery,Admitted,True,,DV1514
+SE0045,2026-03-12,Sai Kiran Kumar,Boy,Srinivas Kumar,8240344574,Walk-in,Nursery,Lost,True,,
+SE0046,2026-03-13,Vamshi Babu,Boy,Ramulu Babu,8329404487,Walk-in,Class 3,Lost,True,,
+SE0047,2026-03-13,Praveen Yadav,Boy,Chandraiah Yadav,9801176420,Walk-in,Class 9,Admitted,True,,DV1515
+SE0048,2026-03-14,Ramya Netha,Girl,Mohan Netha,7798222954,Walk-in,Class 8,Lost,True,,
+SE0049,2026-03-15,Lavanya Shetty,Girl,Sammaiah Shetty,7162254638,Parent referral,Class 8,Admitted,True,,DV1516
+SE0050,2026-03-16,Hemanth Goud,Boy,Shankar Goud,9783181521,Walk-in,LKG,Lost,False,,
+SE0051,2026-03-18,Sahithi Chowdary,Girl,Ramesh Chowdary,7059553158,Walk-in,Class 3,Visited,True,2026-12-15,
+SE0052,2026-03-20,Bhargavi Goud,Girl,Mallesh Goud,8123698100,Pamphlet,UKG,Admitted,True,,DV1517
+SE0053,2026-03-20,Tarun Raju,Boy,Mohan Raju,7657752779,Walk-in,Class 5,Lost,False,,
+SE0054,2026-03-21,Pavan Rao,Boy,Chandraiah Rao,9786316413,Walk-in,Class 8,Lost,False,,
+SE0055,2026-03-21,Teja Shetty,Boy,Raju Shetty,9487686345,WhatsApp,Class 9,Admitted,True,,DV1518
+SE0056,2026-03-21,Nandini Goud,Girl,Kishan Goud,7688750024,WhatsApp,Class 4,Admitted,True,,DV1519
+SE0057,2026-03-24,Vamshi Chowdary,Boy,Anjaiah Chowdary,8336553406,Parent referral,Class 6,Lost,False,,
+SE0058,2026-03-27,Vishnu Netha,Boy,Kishan Netha,9313603097,Walk-in,Class 1,Admitted,True,,DV1520
+SE0059,2026-03-27,Ganesh Naidu,Boy,Kishan Naidu,7145044210,Instagram,UKG,Admitted,True,,DV1521
+SE0060,2026-03-27,Harshitha Reddy,Girl,Narsimha Reddy,9123738791,Pamphlet,Class 3,Admitted,True,,DV1522
+SE0061,2026-03-28,Sindhu Shetty,Girl,Chandraiah Shetty,9540887645,Walk-in,LKG,Admitted,True,,DV1523
+SE0062,2026-03-28,Karthik Kumar,Boy,Bhaskar Kumar,9838417070,Walk-in,Class 8,Lost,False,,
+SE0063,2026-03-28,Navya Yadav,Girl,Srinivas Yadav,8164041287,Instagram,Nursery,Lost,False,,
+SE0064,2026-03-30,Jyothi Rao,Girl,Ramulu Rao,9210908073,Parent referral,Class 4,Admitted,True,,DV1524
+SE0065,2026-04-02,Shiva Kumar,Boy,Yadagiri Kumar,9119048911,Pamphlet,Class 2,Admitted,True,,DV1525
+SE0066,2026-04-03,Sathvik Varma,Boy,Venkataiah Varma,7039604945,Walk-in,Nursery,Admitted,True,,DV1526
+SE0067,2026-04-04,Tarun Netha,Boy,Anjaiah Netha,7963509307,WhatsApp,Class 7,Lost,True,,
+SE0068,2026-04-04,Lavanya Achari,Girl,Mallesh Achari,9670592280,WhatsApp,LKG,Follow-up,False,2026-12-16,
+SE0069,2026-04-05,Shiva Varma,Boy,Venkataiah Varma,7634774366,Walk-in,Class 5,Admitted,True,,DV1527
+SE0070,2026-04-07,Chaitanya Raju,Boy,Chandraiah Raju,8094287729,Parent referral,LKG,Lost,False,,
+SE0071,2026-04-07,Manasa Mudiraj,Girl,Bhaskar Mudiraj,8348517557,Parent referral,Class 10,Admitted,True,,DV1528
+SE0072,2026-04-08,Rohith Gupta,Boy,Rajender Gupta,9180361676,Parent referral,Class 2,Admitted,True,,DV1529
+SE0073,2026-04-08,Sai Charan Chary,Boy,Sudhakar Chary,8118271222,Walk-in,Class 7,Lost,True,,
+SE0074,2026-04-09,Nandini Achari,Girl,Sammaiah Achari,8723603795,Pamphlet,Class 6,Visited,True,2026-12-14,
+SE0075,2026-04-09,Manasa Varma,Girl,Ramesh Varma,9988338574,Parent referral,Class 9,Lost,False,,
+SE0076,2026-04-11,Siddharth Mudiraj,Boy,Mohan Mudiraj,7907972714,Walk-in,Class 9,Follow-up,False,2026-12-15,
+SE0077,2026-04-11,Shiva Raju,Boy,Shankar Raju,9226828513,Pamphlet,UKG,Lost,False,,
+SE0078,2026-04-11,Shiva Reddy,Boy,Odelu Reddy,9349219104,WhatsApp,LKG,Lost,True,,
+SE0079,2026-04-12,Lavanya Varma,Girl,Kumaraswamy Varma,7224826417,Instagram,Nursery,Admitted,True,,DV1530
+SE0080,2026-04-13,Praveen Babu,Boy,Mallesh Babu,9909051067,Pamphlet,Class 3,Lost,False,,
+SE0081,2026-04-13,Jashwanth Rao,Boy,Shankar Rao,8733768989,Parent referral,Class 2,Admitted,True,,DV1531
+SE0082,2026-04-14,Ajay Varma,Boy,Ravinder Varma,9589031352,WhatsApp,Class 3,Follow-up,False,2026-12-18,
+SE0083,2026-04-14,Vamshi Goud,Boy,Ramesh Goud,9678310108,Parent referral,Class 7,Admitted,True,,DV1532
+SE0084,2026-04-16,Likhitha Chary,Girl,Kumaraswamy Chary,9372557743,WhatsApp,Nursery,Lost,False,,
+SE0085,2026-04-16,Chaitanya Sharma,Boy,Narsimha Sharma,9111080369,WhatsApp,Nursery,Admitted,True,,DV1533
+SE0086,2026-04-17,Sahithi Rathod,Girl,Chandraiah Rathod,7416246922,Parent referral,Class 2,Lost,False,,
+SE0087,2026-04-20,Nandini Patel,Girl,Sammaiah Patel,8096346224,WhatsApp,Class 6,Admitted,True,,DV1534
+SE0088,2026-04-21,Sai Priya Naidu,Girl,Venkataiah Naidu,9456680300,Pamphlet,Class 1,Lost,False,,
+SE0089,2026-04-22,Sai Priya Naidu,Girl,Rajender Naidu,7940324541,Walk-in,Class 9,Lost,False,,
+SE0090,2026-04-24,Teja Chary,Boy,Yadagiri Chary,9016813332,Walk-in,LKG,Admitted,True,,DV1535
+SE0091,2026-04-24,Akhil Goud,Boy,Ramesh Goud,7607101464,Pamphlet,LKG,Follow-up,False,2026-12-15,
+SE0092,2026-04-24,Pallavi Rao,Girl,Mallesh Rao,9240349059,WhatsApp,Class 4,Visited,True,2026-12-19,
+SE0093,2026-04-25,Vinay Babu,Boy,Chandraiah Babu,9837541632,Pamphlet,Class 3,Visited,True,2026-12-23,
+SE0094,2026-04-25,Vinay Yadav,Boy,Mohan Yadav,7639897373,Pamphlet,Class 1,Lost,False,,
+SE0095,2026-04-26,Spandana Chary,Girl,Shankar Chary,9930350315,Parent referral,Class 5,Admitted,True,,DV1536
+SE0096,2026-04-27,Lokesh Patel,Boy,Narsimha Patel,7915169069,Pamphlet,Class 7,Lost,False,,
+SE0097,2026-04-29,Mounika Rathod,Girl,Chandraiah Rathod,8950037182,Pamphlet,Nursery,Admitted,True,,DV1537
+SE0098,2026-05-01,Shiva Kumar,Boy,Anjaiah Kumar,9850261471,WhatsApp,Class 1,Follow-up,False,2026-12-12,
+SE0099,2026-05-01,Pranathi Kumar,Girl,Anjaiah Kumar,7598531138,Instagram,Class 8,Admitted,True,,DV1538
+SE0100,2026-05-02,Harshitha Kumar,Girl,Venkataiah Kumar,9118728027,Instagram,Class 5,Lost,False,,
+SE0101,2026-05-03,Sravya Chary,Girl,Ramesh Chary,8613761054,Pamphlet,Class 3,Lost,True,,
+SE0102,2026-05-04,Bharath Shetty,Boy,Raju Shetty,9591428492,Walk-in,LKG,Admitted,True,,DV1539
+SE0103,2026-05-05,Sushma Goud,Girl,Mohan Goud,9539496027,Pamphlet,Class 2,Lost,True,,
+SE0104,2026-05-06,Divya Netha,Girl,Ravinder Netha,9089175098,Walk-in,Class 10,Lost,True,,
+SE0105,2026-05-07,Vinay Netha,Boy,Mallesh Netha,7152191068,Walk-in,Class 10,Admitted,True,,DV1540
+SE0106,2026-05-07,Kavya Rao,Girl,Venkataiah Rao,7735359829,Instagram,Class 8,Visited,True,2026-12-17,
+SE0107,2026-05-07,Yashwanth Mudiraj,Boy,Raju Mudiraj,9107057741,Parent referral,Class 1,Admitted,True,,DV1541
+SE0108,2026-05-08,Keerthana Gupta,Girl,Odelu Gupta,9356989025,Walk-in,LKG,Visited,True,2026-12-12,
+SE0109,2026-05-08,Vishnu Reddy,Boy,Ravinder Reddy,8667258866,Walk-in,Class 4,Follow-up,False,2026-12-12,
+SE0110,2026-05-09,Sahithi Rathod,Girl,Shankar Rathod,7337154163,Walk-in,LKG,Lost,False,,
+SE0111,2026-05-09,Shreya Yadav,Girl,Bhaskar Yadav,7718154550,Parent referral,LKG,Lost,True,,
+SE0112,2026-05-10,Harish Kumar,Boy,Anjaiah Kumar,8522766059,Pamphlet,Class 3,Lost,True,,
+SE0113,2026-05-10,Spandana Reddy,Girl,Bhaskar Reddy,7944618763,Parent referral,Nursery,Lost,False,,
+SE0114,2026-05-11,Chandana Sharma,Girl,Satyanarayana Sharma,9507445257,Instagram,Class 1,Lost,False,,
+SE0115,2026-05-12,Naveen Sharma,Boy,Ravinder Sharma,8109812132,Pamphlet,Class 7,Follow-up,False,2026-12-18,
+SE0116,2026-05-13,Manasa Sharma,Girl,Kishan Sharma,9748132233,WhatsApp,Class 6,Admitted,True,,DV1542
+SE0117,2026-05-14,Amrutha Rao,Girl,Satyanarayana Rao,9824482233,Walk-in,Class 3,Lost,False,,
+SE0118,2026-05-14,Karthik Yadav,Boy,Raju Yadav,9310473839,Parent referral,UKG,Lost,False,,
+SE0119,2026-05-14,Sravya Naidu,Girl,Kumaraswamy Naidu,7464889573,Pamphlet,Class 5,Follow-up,False,2026-12-23,
+SE0120,2026-05-14,Yashwanth Mudiraj,Boy,Ramesh Mudiraj,9575689172,Parent referral,Class 3,Admitted,True,,DV1543
+SE0121,2026-05-15,Chandana Yadav,Girl,Ramulu Yadav,9472866943,Instagram,Class 9,Follow-up,False,2026-12-13,
+SE0122,2026-05-15,Sathvik Shetty,Boy,Rajender Shetty,7740806617,Walk-in,LKG,Admitted,True,,DV1544
+SE0123,2026-05-17,Sushma Yadav,Girl,Ravinder Yadav,9292395204,Instagram,LKG,Lost,False,,
+SE0124,2026-05-18,Pavan Shetty,Boy,Mohan Shetty,9605539802,WhatsApp,Class 7,Lost,False,,
+SE0125,2026-05-18,Hemanth Yadav,Boy,Odelu Yadav,9111544478,Walk-in,Class 2,Lost,False,,
+SE0126,2026-05-19,Vaishnavi Netha,Girl,Suresh Netha,9970790441,Instagram,Class 2,Lost,False,,
+SE0127,2026-05-19,Ravi Teja Yadav,Boy,Krishna Yadav,8262122109,Parent referral,Class 8,Lost,False,,
+SE0128,2026-05-21,Ravi Teja Kumar,Boy,Srinivas Kumar,9764712396,WhatsApp,Class 2,Admitted,True,,DV1545
+SE0129,2026-05-21,Sravya Rathod,Girl,Narsimha Rathod,9657611719,Walk-in,Class 9,Admitted,True,,DV1546
+SE0130,2026-05-22,Hemanth Rao,Boy,Venkataiah Rao,8624192356,WhatsApp,Class 4,Lost,False,,
+SE0131,2026-05-24,Jyothi Kumar,Girl,Prakash Kumar,7726257137,WhatsApp,Class 9,Admitted,True,,DV1547
+SE0132,2026-05-24,Pallavi Mudiraj,Girl,Rajender Mudiraj,9092054680,Instagram,Class 10,Lost,False,,
+SE0133,2026-05-25,Lavanya Chary,Girl,Prakash Chary,9326269890,Instagram,Class 9,Lost,False,,
+SE0134,2026-05-27,Bhavana Mudiraj,Girl,Mallesh Mudiraj,9887083498,Pamphlet,Class 3,Admitted,True,,DV1548
+SE0135,2026-06-01,Manasa Reddy,Girl,Ramulu Reddy,9554772724,WhatsApp,Class 7,Follow-up,False,2026-12-15,
+SE0136,2026-06-01,Varshini Reddy,Girl,Bhaskar Reddy,9406320888,Pamphlet,Class 7,Lost,False,,
+SE0137,2026-06-01,Anusha Goud,Girl,Chandraiah Goud,7381221011,Walk-in,Class 10,Follow-up,False,2026-12-18,
+SE0138,2026-06-01,Sravya Varma,Girl,Srinivas Varma,7064836459,Walk-in,LKG,Lost,False,,
+SE0139,2026-06-01,Yashwanth Patel,Boy,Shankar Patel,9172786396,Parent referral,LKG,Lost,True,,
+SE0140,2026-06-02,Tarun Achari,Boy,Mallesh Achari,8691295223,WhatsApp,UKG,Admitted,True,,DV1549
+SE0141,2026-06-02,Varshini Netha,Girl,Kumaraswamy Netha,8660740440,Pamphlet,LKG,Lost,False,,
+SE0142,2026-06-04,Vamshi Shetty,Boy,Ramesh Shetty,7945406799,WhatsApp,UKG,Lost,False,,
+SE0143,2026-06-05,Vaishnavi Kumar,Girl,Kumaraswamy Kumar,8934549954,WhatsApp,Nursery,Lost,False,,
+SE0144,2026-06-06,Karthik Raju,Boy,Shankar Raju,7577025911,Walk-in,Nursery,Admitted,True,,DV1550
+SE0145,2026-06-08,Ravi Teja Gupta,Boy,Rajender Gupta,9712299517,Parent referral,Class 5,Admitted,True,,DV1551
+SE0146,2026-06-08,Amrutha Kumar,Girl,Satyanarayana Kumar,9657909153,Walk-in,UKG,Admitted,True,,DV1552
+SE0147,2026-06-08,Navya Achari,Girl,Chandraiah Achari,7429499957,Walk-in,Class 4,Lost,False,,
+SE0148,2026-06-09,Harish Shetty,Boy,Prakash Shetty,9678343514,Pamphlet,Class 4,Lost,False,,
+SE0149,2026-06-10,Sushma Yadav,Girl,Mallesh Yadav,7311268260,Walk-in,Class 7,Lost,True,,
+SE0150,2026-06-11,Sravya Reddy,Girl,Yadagiri Reddy,8246430486,Walk-in,Class 8,Admitted,True,,DV1553
+SE0151,2026-06-12,Sathvik Rathod,Boy,Raju Rathod,7286171599,Instagram,Class 4,Admitted,True,,DV1554
+SE0152,2026-06-13,Raju Rathod,Boy,Bhaskar Rathod,9134730345,Parent referral,Class 1,Admitted,True,,DV1555
+SE0153,2026-06-14,Vaishnavi Achari,Girl,Kishan Achari,7466621082,WhatsApp,Class 6,Admitted,True,,DV1556
+SE0154,2026-06-15,Shiva Netha,Boy,Raju Netha,8950395950,Walk-in,Class 8,Follow-up,False,2026-12-16,
+SE0155,2026-06-21,Sai Priya Rathod,Girl,Suresh Rathod,7069644655,Instagram,Class 10,Lost,True,,
+SE0156,2026-06-22,Kavya Rao,Girl,Suresh Rao,8399170391,WhatsApp,Class 8,Lost,False,,
+SE0157,2026-06-22,Vamshi Varma,Boy,Chandraiah Varma,7631872564,Instagram,Class 7,Admitted,True,,DV1557
+SE0158,2026-06-23,Mahesh Gupta,Boy,Satyanarayana Gupta,8683304477,Instagram,LKG,Admitted,True,,DV1558
+SE0159,2026-06-23,Nikhil Rao,Boy,Odelu Rao,7261138642,WhatsApp,Class 3,Lost,False,,
+SE0160,2026-06-26,Rohith Rao,Boy,Satyanarayana Rao,9464552240,Walk-in,UKG,Admitted,True,,DV1559
+SE0161,2026-06-27,Chaitanya Patel,Boy,Mallesh Patel,9343378038,Pamphlet,Nursery,Admitted,True,,DV1560
+SE0162,2026-06-30,Sahithi Netha,Girl,Ramesh Netha,9789309627,Pamphlet,Class 1,Lost,True,,
+SE0163,2026-07-01,Swathi Gupta,Girl,Suresh Gupta,9495517309,Pamphlet,Class 9,Visited,True,2026-12-18,
+SE0164,2026-07-01,Sai Charan Yadav,Boy,Ravinder Yadav,9012079927,WhatsApp,Class 1,Lost,False,,
+SE0165,2026-07-01,Sathvik Kumar,Boy,Anjaiah Kumar,9857814124,Instagram,Class 3,Visited,True,2026-12-16,
+SE0166,2026-07-02,Akhil Rathod,Boy,Yadagiri Rathod,9352764156,Instagram,LKG,Lost,True,,
+SE0167,2026-07-02,Harish Varma,Boy,Rajender Varma,9180522094,Parent referral,Class 6,Admitted,True,,DV1561
+SE0168,2026-07-04,Rishi Sharma,Boy,Krishna Sharma,9899261747,Walk-in,UKG,Lost,True,,
+SE0169,2026-07-05,Uday Patel,Boy,Mallesh Patel,8300962209,Walk-in,Class 3,Lost,True,,
+SE0170,2026-07-06,Akhil Rao,Boy,Ravinder Rao,7343933330,Walk-in,UKG,Admitted,True,,DV1562
+SE0171,2026-07-09,Venkatesh Raju,Boy,Yadagiri Raju,7593070778,WhatsApp,Class 10,Follow-up,False,2026-12-12,
+SE0172,2026-07-11,Charan Kumar,Boy,Suresh Kumar,7409947002,WhatsApp,Class 8,Admitted,True,,DV1563
+SE0173,2026-07-11,Arjun Achari,Boy,Shankar Achari,9729480644,WhatsApp,Class 5,Follow-up,False,2026-12-19,
+SE0174,2026-07-17,Tarun Chary,Boy,Chandraiah Chary,9737504423,WhatsApp,UKG,Follow-up,False,2026-12-16,
+SE0175,2026-07-18,Dinesh Kumar,Boy,Anjaiah Kumar,9690749581,Pamphlet,Class 2,Follow-up,False,2026-12-16,
+SE0176,2026-07-19,Sneha Rao,Girl,Raju Rao,9991353720,WhatsApp,Class 4,Admitted,True,,DV1564
+SE0177,2026-07-20,Pooja Sharma,Girl,Suresh Sharma,8313928212,Walk-in,Class 3,Admitted,True,,DV1565
+SE0178,2026-07-20,Anusha Sharma,Girl,Bhaskar Sharma,8974382479,Parent referral,LKG,Admitted,True,,DV1566
+SE0179,2026-07-22,Rakesh Gupta,Boy,Satyanarayana Gupta,9743158824,Instagram,Class 10,Lost,False,,
+SE0180,2026-07-28,Varun Patel,Boy,Ramesh Patel,7987484183,Pamphlet,Class 1,Lost,True,,
+SE0181,2026-07-28,Sindhu Gupta,Girl,Sammaiah Gupta,9631162363,Parent referral,Nursery,Admitted,True,,DV1567
+SE0182,2026-07-30,Teja Varma,Boy,Yadagiri Varma,9519973074,WhatsApp,Class 1,Lost,False,,
+SE0183,2026-07-31,Ramya Shetty,Girl,Ramesh Shetty,9770507885,Parent referral,Nursery,Admitted,True,,DV1568
+SE0184,2026-08-02,Varshini Raju,Girl,Kishan Raju,9572187644,WhatsApp,Class 9,Admitted,True,,DV1569
+SE0185,2026-08-08,Rohith Reddy,Boy,Krishna Reddy,7770122191,Pamphlet,LKG,Admitted,True,,DV1570
+SE0186,2026-08-11,Bhavana Patel,Girl,Ramulu Patel,7097993724,Parent referral,Nursery,Lost,True,,
+SE0187,2026-08-12,Ganesh Naidu,Boy,Ramulu Naidu,8686980330,Parent referral,Class 3,Admitted,True,,DV1571
+SE0188,2026-08-13,Praveen Yadav,Boy,Ravinder Yadav,7090047022,Walk-in,Class 7,Lost,False,,
+SE0189,2026-08-18,Uday Varma,Boy,Venkataiah Varma,9383174062,Walk-in,Class 4,Lost,False,,
+SE0190,2026-08-18,Sathvik Rathod,Boy,Sammaiah Rathod,8792070098,Walk-in,LKG,Admitted,True,,DV1572
+SE0191,2026-08-19,Anil Patel,Boy,Krishna Patel,8742784058,Walk-in,Nursery,Lost,True,,
+SE0192,2026-08-21,Rishi Shetty,Boy,Srinivas Shetty,8967284033,Walk-in,Class 3,Follow-up,False,2026-12-19,
+SE0193,2026-08-23,Pavan Kumar,Boy,Ramulu Kumar,9188265146,Parent referral,UKG,Admitted,True,,DV1573
+SE0194,2026-08-25,Tarun Shetty,Boy,Ramulu Shetty,7192037108,Walk-in,Nursery,Admitted,True,,DV1574
+SE0195,2026-08-26,Amrutha Raju,Girl,Anjaiah Raju,9315135652,Walk-in,Class 5,Visited,True,2026-12-16,
+SE0196,2026-08-27,Spandana Babu,Girl,Sudhakar Babu,7359569944,WhatsApp,UKG,Lost,True,,
+SE0197,2026-08-28,Sathvik Yadav,Boy,Mohan Yadav,7710177801,Walk-in,UKG,Lost,True,,
+SE0198,2026-08-28,Lasya Gupta,Girl,Suresh Gupta,7785439619,Pamphlet,Class 5,Lost,False,,
+SE0199,2026-08-29,Pooja Goud,Girl,Venkataiah Goud,9265348500,Parent referral,Class 7,Visited,True,2026-12-16,
+SE0200,2026-08-30,Navya Kumar,Girl,Ravinder Kumar,7769506711,Pamphlet,Class 5,Lost,False,,
+SE0201,2026-08-31,Sushma Chary,Girl,Mohan Chary,9788359523,Pamphlet,Nursery,Lost,True,,
+SE0202,2026-08-31,Varshini Patel,Girl,Kishan Patel,9311399359,WhatsApp,Class 3,Lost,True,,
+SE0203,2026-09-01,Vamshi Naidu,Boy,Shankar Naidu,8196991410,WhatsApp,Class 1,Lost,False,,
+SE0204,2026-09-01,Hasini Shetty,Girl,Satyanarayana Shetty,9106679487,Pamphlet,Class 4,Lost,False,,
+SE0205,2026-09-06,Varun Chary,Boy,Chandraiah Chary,8481207238,Instagram,Class 4,Lost,False,,
+SE0206,2026-09-10,Praveen Sharma,Boy,Odelu Sharma,9762941990,Pamphlet,LKG,Lost,False,,
+SE0207,2026-09-10,Akshaya Gupta,Girl,Rajender Gupta,9995171330,Pamphlet,Class 5,Lost,True,,
+SE0208,2026-09-10,Raju Babu,Boy,Venkataiah Babu,8830941639,Parent referral,Class 1,Admitted,True,,DV1575
+SE0209,2026-09-12,Pranathi Chary,Girl,Krishna Chary,7022248086,Pamphlet,Class 10,Lost,False,,
+SE0210,2026-09-15,Ramya Raju,Girl,Bhaskar Raju,9460930656,Pamphlet,Class 5,Lost,True,,
+SE0211,2026-09-19,Sindhu Chowdary,Girl,Chandraiah Chowdary,9193028307,Pamphlet,Class 6,Follow-up,False,2026-12-16,
+SE0212,2026-09-21,Varun Yadav,Boy,Mallesh Yadav,9487687681,Parent referral,LKG,Admitted,True,,DV1576
+SE0213,2026-09-22,Swathi Babu,Girl,Chandraiah Babu,9486547740,Walk-in,Class 2,Follow-up,False,2026-12-16,
+SE0214,2026-09-22,Sahithi Goud,Girl,Ramulu Goud,7985437021,Walk-in,Class 6,Admitted,True,,DV1577
+SE0215,2026-09-23,Sai Kiran Kumar,Boy,Sudhakar Kumar,7325995147,WhatsApp,Class 9,Follow-up,False,2026-12-21,
+SE0216,2026-09-23,Srinivas Netha,Boy,Ravinder Netha,8665142462,Walk-in,Nursery,Lost,False,,
+SE0217,2026-09-24,Anil Naidu,Boy,Ravinder Naidu,9883797061,Pamphlet,Class 7,Lost,False,,
+SE0218,2026-09-24,Meghana Rathod,Girl,Mallesh Rathod,9345517238,WhatsApp,Class 7,Lost,False,,
+SE0219,2026-10-04,Ravi Teja Patel,Boy,Kumaraswamy Patel,9753436542,Walk-in,Class 3,Lost,False,,
+SE0220,2026-10-06,Abhiram Varma,Boy,Satyanarayana Varma,8036858210,Pamphlet,Class 3,Follow-up,False,2026-12-16,
+SE0221,2026-10-07,Sai Teja Raju,Boy,Bhaskar Raju,9519330829,Walk-in,Class 6,Admitted,True,,DV1578
+SE0222,2026-10-12,Lokesh Kumar,Boy,Mohan Kumar,8650378570,WhatsApp,Nursery,Lost,False,,
+SE0223,2026-10-15,Divya Mudiraj,Girl,Suresh Mudiraj,9328108923,Walk-in,Class 5,Visited,True,2026-12-14,
+SE0224,2026-10-23,Navya Kumar,Girl,Ramesh Kumar,8441278731,Pamphlet,Class 3,Lost,False,,
+SE0225,2026-10-23,Mounika Yadav,Girl,Sammaiah Yadav,9547105270,Walk-in,UKG,Lost,False,,
+SE0226,2026-10-24,Nikhil Netha,Boy,Mohan Netha,9712717490,Walk-in,Class 7,Admitted,True,,DV1579
+SE0227,2026-10-24,Pranathi Gupta,Girl,Odelu Gupta,7856565546,WhatsApp,Nursery,Follow-up,False,2026-12-16,
+SE0228,2026-10-26,Aditya Chowdary,Boy,Mallesh Chowdary,9608892127,Parent referral,Nursery,Follow-up,False,2026-12-16,
+SE0229,2026-10-29,Charan Naidu,Boy,Srinivas Naidu,9514171062,WhatsApp,Class 1,Lost,False,,
+SE0230,2026-11-01,Dinesh Sharma,Boy,Mallesh Sharma,9587047298,Pamphlet,Class 4,Visited,True,2026-12-18,
+SE0231,2026-11-05,Manasa Rathod,Girl,Rajender Rathod,9460456122,Parent referral,Class 6,Lost,False,,
+SE0232,2026-11-09,Anusha Achari,Girl,Raju Achari,7264040455,Walk-in,LKG,Admitted,True,,DV1580
+SE0233,2026-11-09,Akshaya Chary,Girl,Mallesh Chary,7999970422,Instagram,UKG,Lost,True,,
+SE0234,2026-11-10,Likhitha Babu,Girl,Kishan Babu,8369642536,Walk-in,Class 2,Lost,False,,
+SE0235,2026-11-10,Mounika Reddy,Girl,Mallesh Reddy,9582500773,Parent referral,UKG,Admitted,True,,DV1581
+SE0236,2026-11-13,Sai Kiran Raju,Boy,Krishna Raju,8941704946,WhatsApp,Class 1,Lost,False,,
+SE0237,2026-11-15,Bharath Kumar,Boy,Srinivas Kumar,8529207684,Parent referral,LKG,Admitted,True,,DV1582
+SE0238,2026-11-15,Sai Charan Reddy,Boy,Venkataiah Reddy,9355011103,Walk-in,LKG,Admitted,True,,DV1583
+SE0239,2026-11-15,Ganesh Netha,Boy,Prakash Netha,9711189566,Walk-in,Nursery,Follow-up,False,2026-12-16,
+SE0240,2026-11-23,Nandini Raju,Girl,Sammaiah Raju,9134931494,Instagram,LKG,Visited,True,2026-12-13,
+SE0241,2026-11-24,Swathi Varma,Girl,Kumaraswamy Varma,8815516143,Walk-in,Class 9,Visited,True,2026-12-23,
+SE0242,2026-11-26,Ajay Rao,Boy,Mohan Rao,7116601526,Walk-in,Class 6,Lost,True,,
+SE0243,2026-11-27,Varun Varma,Boy,Sammaiah Varma,8896747370,Pamphlet,Class 5,Follow-up,False,2026-12-21,
+SE0244,2026-11-30,Ajay Gupta,Boy,Rajender Gupta,9741357096,Instagram,LKG,Lost,True,,
+SE0245,2026-11-30,Mahesh Rathod,Boy,Raju Rathod,9615032691,Walk-in,Class 9,Visited,True,2026-12-19,
+SE0246,2026-12-01,Hasini Babu,Girl,Shankar Babu,9821591241,Pamphlet,UKG,Visited,True,2026-12-13,
+SE0247,2026-12-02,Harish Achari,Boy,Chandraiah Achari,8727681682,Pamphlet,Class 8,Admitted,True,,DV1584
+SE0248,2026-12-02,Keerthana Chowdary,Girl,Sammaiah Chowdary,7126679813,Walk-in,UKG,New,False,2026-12-23,
+SE0249,2026-12-04,Manasa Gupta,Girl,Anjaiah Gupta,7068654227,Parent referral,Class 5,Follow-up,False,2026-12-21,
+SE0250,2026-12-13,Keerthana Goud,Girl,Kishan Goud,9238474652,Pamphlet,Nursery,New,False,2026-12-19,

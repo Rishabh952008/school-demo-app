@@ -1,0 +1,6 @@
+batch,fee,start_date,timing,subjects,group_order
+EAMCET MPC,45000,2026-06-08,6:30 to 9:00 AM,"Maths, Physics, Chemistry",0
+NEET BiPC,60000,2026-06-08,6:30 to 9:30 AM,"Biology, Physics, Chemistry",1
+JEE Mains,55000,2026-06-15,5:00 to 8:00 PM,"Maths, Physics, Chemistry",2
+TSPSC Group-2,25000,2026-06-15,10:00 AM to 1:00 PM,"History, Polity, Economy, Telangana Movement",3
+Spoken English,9000,2026-06-08,7:00 to 8:00 PM,"Grammar, Speaking",4

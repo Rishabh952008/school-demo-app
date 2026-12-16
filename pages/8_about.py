@@ -36,8 +36,14 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+st.page_link("pages/9_health_check.py", label="Book a free Data Health Check", icon=":material/event:")
+st.markdown(
+    f"<style>a[data-testid='stPageLink-NavLink']{{background:{ui.ACCENT};border-radius:8px;justify-content:center;}}"
+    "a[data-testid='stPageLink-NavLink'] p, a[data-testid='stPageLink-NavLink'] span{color:white !important;"
+    "font-weight:600;}</style>", unsafe_allow_html=True)
+
 msg = f"Hi Rishabh, I saw the Rishabh.Data demo. I'd like to book a free Data Health Check for {'my school' if data.inst() == 'school' else 'my coaching centre'}."
-st.link_button("WhatsApp me", f"https://wa.me/919027961898?text={quote(msg)}", type="primary",
+st.link_button("WhatsApp me", f"https://wa.me/919027961898?text={quote(msg)}",
                icon=":material/chat:", width="stretch")
 st.link_button("Email rishabh16048@gmail.com",
                "mailto:rishabh16048@gmail.com?subject=" + quote("Free Data Health Check") + "&body=" + quote(msg),

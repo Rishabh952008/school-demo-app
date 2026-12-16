@@ -144,3 +144,45 @@ def new_id(prefix: str) -> str:
     """Unique id for a receipt or enquiry entered from the app, e.g. W261216-083015-1234."""
     now = dt.datetime.now()
     return f"{prefix}{now:%y%m%d-%H%M%S}-{now.microsecond // 100:04d}"
+
+
+# ---------------------------------------------------------------------------
+# Health Check requests (leads) — kept apart from school data
+# ---------------------------------------------------------------------------
+LEADS_TABLE = "health_check_requests"
+
+
+def leads_target() -> str | None:
+    """Where Health Check requests are saved, or None if nowhere is set up.
+
+    1. [connections.leads] url = "postgresql://..."  (your own Supabase; works even when backend = "csv")
+    2. otherwise the main Supabase connection, when backend = "postgres"
+    3. otherwise a 'health_check_requests' tab in the Google Sheet, when backend = "sheets"
+    """
+    conns = _secret("connections") or {}
+    if "leads" in conns and conns["leads"].get("url"):
+        return "leads"
+    if kind() == "postgres":
+        return "sql"
+    if kind() == "sheets":
+        return "sheets"
+    return None
+
+
+def save_lead(row: dict) -> None:
+    target = leads_target()
+    if target is None:
+        raise RuntimeError("No place to save requests is set up.")
+    if target == "sheets":
+        sh = _spreadsheet()
+        try:
+            ws = sh.worksheet(LEADS_TABLE)
+        except Exception:
+            ws = sh.add_worksheet(title=LEADS_TABLE, rows=1, cols=len(row))
+            ws.append_row(list(row.keys()), value_input_option="RAW")
+        header = ws.row_values(1)
+        ws.append_row([_cell(row.get(h, "")) for h in header], value_input_option="RAW")
+        return
+    conn = st.connection(target, type="sql")
+    with conn.engine.begin() as cx:
+        pd.DataFrame([row]).to_sql(LEADS_TABLE, cx, if_exists="append", index=False)

@@ -138,3 +138,17 @@ Every source uses the same tables, with the same columns as the CSV files in `da
 `school_attendance`, `school_exams`, `school_enquiries`, and `coaching_students`,
 `coaching_batches`, `coaching_fee_schedule`, `coaching_fee_payments`, `coaching_attendance`,
 `coaching_tests`, `coaching_enquiries`. Run a loader with `--empty` to see the exact headers.
+
+---
+
+## Health Check requests (the "Book a free Health Check" page)
+
+Requests are saved to a `health_check_requests` table, kept apart from school data:
+
+1. `[connections.leads]` in secrets, pointing to **your own** Supabase project (works while the public
+   demo stays on `backend = "csv"`), otherwise
+2. the main Supabase database when `backend = "postgres"`, otherwise
+3. a `health_check_requests` tab in the Google Sheet when `backend = "sheets"`.
+
+With none of these, the page still works: it opens WhatsApp to +91 90279 61898 with the answers filled in.
+The table is created automatically on the first request. See new requests in Supabase → Table Editor.

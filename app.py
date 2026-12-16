@@ -45,6 +45,7 @@ pages = {
     ],
     "Rishabh.Data": [
         st.Page("pages/8_about.py", title="About Rishabh.Data", icon=":material/info:"),
+        st.Page("pages/9_health_check.py", title="Book a free Health Check", icon=":material/event:"),
     ],
 }
 
